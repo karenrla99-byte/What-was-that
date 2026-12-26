@@ -14,7 +14,7 @@ const FIREBASE: FirebaseConfig | null = {
 };
 
 /** 개인정보 처리방침에 적는 개인정보 보호책임자. contact는 이메일처럼 실제로 연락되는 곳 */
-const OFFICER = null as Officer | null;
+const OFFICER: Officer | null = { name: '김정은', contact: 'karenrla99@gmail.com' };
 
 /** 시험할 때만: 가짜 구글 서버(에뮬레이터)로 연결 (.env.local에 VITE_FIREBASE_EMULATOR=1) */
 export const EMULATOR = import.meta.env.VITE_FIREBASE_EMULATOR === '1';
