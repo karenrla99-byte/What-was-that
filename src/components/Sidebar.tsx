@@ -1,7 +1,9 @@
 import { NavLink } from 'react-router-dom';
-import { Bookmark, LayoutGrid } from 'lucide-react';
+import { Bookmark, LayoutGrid, MessageSquarePlus } from 'lucide-react';
 import { GROUPS, subId, type GroupKey } from '../data/groups';
 import { savedTerms, useSavedIds } from '../lib/saved';
+import { CONTACT } from '../lib/loginConfig';
+import { openFeedback } from './FeedbackDialog';
 import GlassCard from './GlassCard';
 import s from './Sidebar.module.css';
 
@@ -80,6 +82,12 @@ export default function Sidebar({ current, activeSub, open, onClose }: Props) {
             })}
           </ul>
         </nav>
+        {CONTACT && (
+          <button type="button" className={`${s.item} ${s.feedback}`} onClick={() => { onClose(); openFeedback(); }}>
+            <MessageSquarePlus size={18} strokeWidth={2.2} aria-hidden="true" />
+            의견 보내기
+          </button>
+        )}
       </GlassCard>
     </>
   );

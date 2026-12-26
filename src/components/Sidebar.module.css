@@ -66,6 +66,13 @@
   box-shadow: var(--inset-shine);
 }
 
+/* 맨 아래 의견 보내기 */
+.feedback {
+  flex: none;
+  margin: 8px 12px 12px;
+  background: var(--gray-1);
+}
+
 /* 아코디언 */
 .acc {
   display: grid;

@@ -1,6 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
 import AccountDialog from './components/AccountDialog';
+import FeedbackDialog from './components/FeedbackDialog';
 import CardGrid from './components/CardGrid';
 import Detail from './components/Detail';
 import Footer from './components/Footer';
@@ -155,6 +156,7 @@ export default function App() {
       </div>
       <Splash />
       <AccountDialog />
+      <FeedbackDialog />
       {isDetail && (
         <Routes>
           <Route path="/t/:id" element={<Detail />} />
