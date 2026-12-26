@@ -14,6 +14,8 @@ import * as Le from './Learn';
 import * as M from './Media';
 import { MENU_ICONS, menuIcon } from './MenuIcons';
 import * as Mo from './Motion';
+import * as Mr from './More';
+import { MORE2 } from './More2';
 import * as Pm from './Perms';
 import * as N from './Nav';
 import { PROPERTY_IDS, propertyMorph } from './PropertyMorph';
@@ -541,4 +543,30 @@ export const ANIMS: Record<string, ComponentType<AnimProps>> = {
   'freeze': St.Freeze,
   'regression': St.Regression,
   'mobile-bug': St.MobileBug,
+  // 나중에 더한 용어 (여러 묶음)
+  'otp-input': Mr.OtpInput,
+  'character-counter': Mr.CharacterCounter,
+  'voice-input': Mr.VoiceInput,
+  'split-button': Mr.SplitButton,
+  'table-of-contents': Mr.TableOfContents,
+  'chat-bubble': Mr.ChatBubble,
+  'text-to-speech': Mr.TextToSpeech,
+  'gauge': Mr.Gauge,
+  'notification-center': Mr.NotificationCenter,
+  'morphing': Mr.Morphing,
+  'tracing': Mr.Tracing,
+  'listen-and-choose': Mr.ListenAndChoose,
+  'streak': Mr.Streak,
+  'experience-points': Mr.ExperiencePoints,
+  'webhook': Mr.Webhook,
+  'serverless-function': Mr.ServerlessFunction,
+  'rate-limiting': Mr.RateLimiting,
+  'gitignore': Mr.Gitignore,
+  'cors-error': Mr.CorsError,
+  'timeout': Mr.Timeout,
+  'skill': Mr.Skill,
+  'subagent': Mr.Subagent,
+  'slash-command': Mr.SlashCommand,
+  'knowledge-cutoff': Mr.KnowledgeCutoff,
+  ...MORE2,
 };

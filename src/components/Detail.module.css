@@ -69,6 +69,22 @@
   cursor: default;
 }
 
+.saveBtn[aria-pressed='true'] {
+  background: var(--blue-soft);
+  color: var(--blue-deep);
+}
+
+.saveBtn[aria-pressed='true'] svg {
+  fill: var(--blue);
+  color: var(--blue);
+}
+
+@media (max-width: 420px) {
+  .saveBtn span {
+    display: none;
+  }
+}
+
 .body {
   display: flex;
   align-items: flex-start;

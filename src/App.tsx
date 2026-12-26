@@ -1,9 +1,12 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Navigate, Route, Routes, useLocation, useNavigate, useParams } from 'react-router-dom';
+import AccountDialog from './components/AccountDialog';
 import CardGrid from './components/CardGrid';
 import Detail from './components/Detail';
 import Footer from './components/Footer';
 import IndexStrip, { indexId } from './components/IndexStrip';
+import Privacy from './components/Privacy';
+import SavedList from './components/SavedList';
 import SearchBar from './components/SearchBar';
 import SearchResults from './components/SearchResults';
 import Sidebar from './components/Sidebar';
@@ -20,7 +23,7 @@ import s from './App.module.css';
 const ALL_IDS = ALL_SECTIONS.map((x) => indexId(x.key));
 const AVAILABLE = new Set(ALL_SECTIONS.map((x) => x.key));
 
-function Home() {
+function Home({ saved = false }: { saved?: boolean }) {
   const { group: param } = useParams();
   const group: GroupKey | null = isGroupKey(param) ? param : null;
   const [drawer, setDrawer] = useState(false);
@@ -51,19 +54,20 @@ function Home() {
   }, [query, searching]);
 
   const sections = useMemo(() => (info ? sectionsOf(info) : []), [info]);
-  const spyIds = useMemo(() => (info ? sections.map((x) => subId(x.sub)) : ALL_IDS), [info, sections]);
+  const spyIds = useMemo(() => (saved ? [] : info ? sections.map((x) => subId(x.sub)) : ALL_IDS), [saved, info, sections]);
   const activeId = useScrollSpy(spyIds);
   const activeSub = info ? (sections.find((x) => subId(x.sub) === activeId)?.sub ?? null) : null;
   const activeKey = info ? null : (ALL_SECTIONS.find((x) => indexId(x.key) === activeId)?.key ?? null);
 
   // 다른 묶음으로 옮기면 맨 위로 + 검색어 지우기 (처음 열 때는 주소의 검색어를 그대로 둠)
-  const lastGroup = useRef<GroupKey | null | undefined>(undefined);
+  const view = saved ? 'saved' : group;
+  const lastGroup = useRef<typeof view | undefined>(undefined);
   useEffect(() => {
-    if (lastGroup.current === group) return;
+    if (lastGroup.current === view) return;
     window.scrollTo({ top: 0, behavior: 'instant' });
     if (lastGroup.current !== undefined) setText('');
-    lastGroup.current = group;
-  }, [group]);
+    lastGroup.current = view;
+  }, [view]);
 
   useEffect(() => {
     if (!drawer) return;
@@ -78,11 +82,13 @@ function Home() {
   return (
     <>
       <Sidebar current={group} activeSub={activeSub} open={drawer} onClose={() => setDrawer(false)} />
-      <div className={`${s.main} ${info || searching ? '' : s.withIndex}`}>
+      <div className={`${s.main} ${info || saved || searching ? '' : s.withIndex}`}>
         <SearchBar value={text} onChange={setText} onMenu={() => setDrawer(true)} />
         <main className={s.content}>
           {searching ? (
             <SearchResults query={query} hits={hits} suggestions={suggestions} onPick={setText} />
+          ) : saved ? (
+            <SavedList />
           ) : info && Icon ? (
             <>
               <h2 className={s.heading}>
@@ -125,7 +131,7 @@ function Home() {
         </main>
         <Footer linked />
       </div>
-      {!info && !searching && <IndexStrip available={AVAILABLE} active={activeKey} />}
+      {!info && !saved && !searching && <IndexStrip available={AVAILABLE} active={activeKey} />}
     </>
   );
 }
@@ -142,10 +148,13 @@ export default function App() {
         <Routes location={isDetail ? bg : location}>
           <Route path="/" element={<Home />} />
           <Route path="/c/:group" element={<Home />} />
+          <Route path="/saved" element={<Home saved />} />
+          <Route path="/privacy" element={<Privacy />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </div>
       <Splash />
+      <AccountDialog />
       {isDetail && (
         <Routes>
           <Route path="/t/:id" element={<Detail />} />

@@ -1,22 +1,16 @@
-import { useEffect, useRef, useState, type PointerEvent as RPE, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Check, ChevronDown, Minus, Plus, Star, Trash2, User, Volume2, VolumeX } from 'lucide-react';
+import { TRY_EASE } from './TryEase';
+import { TRY_LEARN } from './TryLearn';
+import { TRY_PARTS } from './TryParts';
+import { TRY_PROPS } from './TryProps';
+import { Phone, useDrag } from './TryKit';
 import s from './TryIt.module.css';
 
 /**
  * 직접 해보기: 상세 화면에서 진짜로 눌러 보는 작은 부품들.
  * 단위는 em (그림 칸 짧은 변의 1% = 1em). 진짜 버튼·입력 요소라 키보드로도 쓸 수 있어요.
  */
-
-function Phone({ children, hint }: { children: ReactNode; hint: string }) {
-  return (
-    <div className={s.root}>
-      <div className={s.unit}>
-        <p className={s.hint}>{hint}</p>
-        <div className={s.phone}><div className={s.screen}>{children}</div></div>
-      </div>
-    </div>
-  );
-}
 
 function Segmented() {
   const items = ['오늘', '이번 주', '이번 달'];
@@ -165,22 +159,6 @@ function StarRating() {
   );
 }
 
-/** 끌기 도우미: 누른 뒤 움직인 거리 */
-function useDrag(onEnd: (dx: number, dy: number) => void) {
-  const start = useRef<{ x: number; y: number } | null>(null);
-  const [d, setD] = useState({ x: 0, y: 0 });
-  return {
-    d,
-    dragging: start.current !== null,
-    bind: {
-      onPointerDown: (e: RPE) => { start.current = { x: e.clientX, y: e.clientY }; (e.currentTarget as Element).setPointerCapture(e.pointerId); },
-      onPointerMove: (e: RPE) => { if (start.current) setD({ x: e.clientX - start.current.x, y: e.clientY - start.current.y }); },
-      onPointerUp: () => { if (!start.current) return; start.current = null; onEnd(d.x, d.y); setD({ x: 0, y: 0 }); },
-      onPointerCancel: () => { start.current = null; setD({ x: 0, y: 0 }); },
-    },
-  };
-}
-
 function BottomSheet() {
   const [open, setOpen] = useState(false);
   const [size, setSize] = useState('보통');
@@ -296,6 +274,10 @@ const TRY: Record<string, () => ReactNode> = {
   modal: Modal,
   swipe: Swipe,
   drag: Drag,
+  ...TRY_PARTS,
+  ...TRY_PROPS,
+  ...TRY_LEARN,
+  ...TRY_EASE,
 };
 
 export const hasTry = (id: string) => id in TRY;

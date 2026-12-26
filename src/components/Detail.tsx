@@ -1,16 +1,19 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Check, ChevronDown, Hand, ChevronLeft, ChevronRight, Copy, KeyRound, MessageCircle, RotateCcw, Scale, X } from 'lucide-react';
+import { ArrowLeft, Bookmark, Check, ChevronDown, Hand, ChevronLeft, ChevronRight, Copy, KeyRound, MessageCircle, RotateCcw, Scale, X } from 'lucide-react';
 import TermAnim from '../anim/TermAnim';
 import TryIt, { hasTry } from '../try/TryIt';
 import { GROUP_MAP } from '../data/groups';
 import { sequenceFor } from '../data/lists';
 import { TERM_MAP, type Term } from '../data/terms';
+import { useAccount } from '../lib/account';
+import { toggleSaved, useSavedIds } from '../lib/saved';
 import Toast from './Toast';
 import s from './Detail.module.css';
 
 type Bg = { pathname: string; search?: string };
 type Rect = { x: number; y: number; w: number; h: number };
+const CANT_SAVE = '이 브라우저에서는 저장할 수 없어요';
 type NavState = { bg?: Bg; rect?: Rect } | null;
 
 /** 프롬프트 문장에서 핵심 용어를 찾아 강조 */
@@ -48,6 +51,7 @@ export default function Detail() {
   const [more, setMore] = useState(false);
   const [trying, setTrying] = useState(false);
 
+  const saved = useSavedIds().includes(id ?? '');
   const seq = useMemo(() => sequenceFor(bg.pathname, bg.search), [bg.pathname, bg.search]);
   const pos = term ? seq.indexOf(term) : -1;
   const prev = pos > 0 ? seq[pos - 1] : undefined;
@@ -112,7 +116,10 @@ export default function Detail() {
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      // 직접 해보기 안에서는 화살표가 슬라이더·글자 칸을 움직임
+      const inTry = e.target instanceof Element && !!e.target.closest('[data-try]');
       if (e.key === 'Escape') close();
+      else if (inTry && e.key.startsWith('Arrow')) return;
       else if (e.key === 'ArrowLeft' && prev) goTo(prev);
       else if (e.key === 'ArrowRight' && next) goTo(next);
       else if (e.key === 'Tab') {
@@ -128,6 +135,12 @@ export default function Detail() {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
+
+  // 저장을 눌렀는데 계정에 적지 못했을 때
+  const { error: accountError } = useAccount();
+  useEffect(() => {
+    if (accountError) setToast(accountError);
+  }, [accountError]);
 
   useEffect(() => {
     if (!toast) return;
@@ -154,6 +167,12 @@ export default function Detail() {
     setToast('복사됐어요');
   };
 
+  const save = () => {
+    if (!term) return;
+    const ok = toggleSaved(term.id);
+    setToast(!ok ? CANT_SAVE : saved ? '저장한 용어에서 뺐어요' : '저장했어요');
+  };
+
   const related = term ? term.related.map((x) => TERM_MAP.get(x)).filter((x): x is Term => !!x) : [];
   const rivals = term ? (term.vs ?? []).map((x) => TERM_MAP.get(x)).filter((x): x is Term => !!x) : [];
   const rival = rivals.find((x) => x.id === compare);
@@ -175,6 +194,10 @@ export default function Detail() {
           </button>
           {term && (
             <div className={s.pager}>
+              <button type="button" className={`${s.pillBtn} ${s.saveBtn}`} aria-pressed={saved} aria-label="저장" onClick={save}>
+                <Bookmark size={18} aria-hidden="true" />
+                <span>{saved ? '저장됨' : '저장'}</span>
+              </button>
               <button type="button" className={s.pillBtn} disabled={!prev} onClick={() => prev && goTo(prev)}>
                 <ChevronLeft size={18} aria-hidden="true" />
                 이전
@@ -336,7 +359,7 @@ export default function Detail() {
           </div>
         )}
       </div>
-      <Toast message={toast} />
+      <Toast message={toast} failed={toast === CANT_SAVE || (!!toast && toast === accountError)} />
     </div>
   );
 }

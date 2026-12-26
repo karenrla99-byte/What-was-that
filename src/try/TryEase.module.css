@@ -1,0 +1,36 @@
+.me, .you { margin: 0 0 0.3em; font-size: 0.85em; font-weight: 700; color: var(--ink-sub); }
+.me { color: var(--blue-text); }
+.lane { position: relative; height: 2.2em; border-bottom: 0.1em solid var(--gray-2); }
+.lane i { position: absolute; bottom: 0.15em; width: 1.7em; height: 1.7em; border-radius: 0.45em; background: var(--gray-3); transition-property: left; }
+.lane .blue { background: var(--blue); }
+.center { justify-content: center; font-size: 0.88em; }
+.rubber { display: grid; gap: 0.35em; height: 11em; align-content: center; overflow: hidden; cursor: grab; touch-action: none; user-select: none; }
+.rubber > div { height: 2em; display: flex; align-items: center; padding: 0 0.8em; border-radius: 0.6em; background: var(--gray-1); font-weight: 600; transition: transform 0.55s cubic-bezier(0.2, 1, 0.3, 1); }
+.react { align-self: center; display: flex; align-items: center; gap: 0.4em; height: 2.7em; padding: 0 1.1em; border: 0; border-radius: 999px; background: var(--gray-1); color: var(--ink-sub); }
+.react svg { width: 1.4em; height: 1.4em; }
+.reactOn { background: var(--blue-soft); color: var(--blue-deep); }
+.reactOn svg { fill: var(--blue); color: var(--blue); }
+.pop { animation: pop 0.4s cubic-bezier(0.3, 1.6, 0.5, 1); }
+@keyframes pop { from { transform: scale(0.3); } }
+.grow { flex: 1; }
+.iconOn { color: var(--blue); }
+.iconOn svg { fill: var(--blue); }
+.basket { display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 0.3em; min-height: 4.4em; padding: 0.4em; border: 0.12em dashed var(--gray-3); border-radius: 0.8em; font-size: 0.85em; font-weight: 600; color: var(--ink-sub); align-items: center; }
+.basket span { padding: 0.25em 0.6em; border-radius: 1em; background: var(--blue-soft); color: var(--blue-deep); }
+.hs { display: flex; gap: 0.5em; margin: 0 -1.1em; padding: 0.2em 1.1em; overflow-x: auto; scrollbar-width: none; cursor: grab; user-select: none; }
+.hs::-webkit-scrollbar { display: none; }
+.hs > div { flex: none; width: 5em; height: 7em; display: grid; place-items: center; border-radius: 0.7em; background: var(--blue-soft); font-weight: 700; color: var(--blue-deep); }
+.hs > div:nth-child(even) { background: var(--blue); color: #fff; }
+.alertIc { justify-self: center; width: 1.8em; height: 1.8em; color: var(--blue); }
+.pinDots { display: flex; justify-content: center; gap: 0.7em; }
+.pinDots i { width: 0.9em; height: 0.9em; border-radius: 50%; background: var(--gray-2); }
+.pinDots .pinOn { background: var(--blue); }
+.shake { animation: shake 0.35s; }
+@keyframes shake { 25% { transform: translateX(-0.4em); } 50% { transform: translateX(0.4em); } 75% { transform: translateX(-0.2em); } }
+.pad { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.35em; }
+.pad button { height: 2.2em; display: grid; place-items: center; padding: 0; border: 0; border-radius: 0.7em; background: var(--gray-1); font-size: 1.05em; font-weight: 700; color: var(--ink); }
+.pad button:active { background: var(--blue-soft); }
+.pad svg { width: 1.2em; height: 1.2em; }
+.clear { width: 1.4em; height: 1.4em; margin-right: 0; background: var(--gray-4); color: #fff; }
+.clear:hover { background: var(--ink-sub); }
+.clear svg { width: 0.8em; height: 0.8em; }

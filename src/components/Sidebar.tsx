@@ -1,6 +1,8 @@
 import { NavLink } from 'react-router-dom';
-import { LayoutGrid } from 'lucide-react';
+import { Bookmark, LayoutGrid, UserRound } from 'lucide-react';
 import { GROUPS, subId, type GroupKey } from '../data/groups';
+import { openAccount, useAccount } from '../lib/account';
+import { savedTerms, useSavedIds } from '../lib/saved';
 import GlassCard from './GlassCard';
 import s from './Sidebar.module.css';
 
@@ -13,6 +15,8 @@ type Props = {
 };
 
 export default function Sidebar({ current, activeSub, open, onClose }: Props) {
+  const { status, email } = useAccount();
+  const savedCount = savedTerms(useSavedIds()).length;
   const goSub = (sub: string) => {
     document.getElementById(subId(sub))?.scrollIntoView({ block: 'start' });
     onClose();
@@ -34,6 +38,13 @@ export default function Sidebar({ current, activeSub, open, onClose }: Props) {
               <NavLink to="/" end onClick={onClose} className={({ isActive }) => `${s.item} ${isActive ? s.active : ''}`}>
                 <LayoutGrid size={18} strokeWidth={2.2} aria-hidden="true" />
                 전체
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/saved" onClick={onClose} className={({ isActive }) => `${s.item} ${isActive ? s.active : ''}`}>
+                <Bookmark size={18} strokeWidth={2.2} aria-hidden="true" />
+                저장한 용어
+                {savedCount > 0 && <span className={s.badge}>{savedCount}</span>}
               </NavLink>
             </li>
             {GROUPS.map((g) => {
@@ -71,6 +82,12 @@ export default function Sidebar({ current, activeSub, open, onClose }: Props) {
             })}
           </ul>
         </nav>
+        {status !== 'off' && (
+          <button type="button" className={`${s.item} ${s.account}`} onClick={() => { onClose(); openAccount(); }}>
+            <UserRound size={18} strokeWidth={2.2} aria-hidden="true" />
+            <span>{status === 'out' ? '로그인' : '내 계정'}{email && <small>{email}</small>}</span>
+          </button>
+        )}
       </GlassCard>
     </>
   );

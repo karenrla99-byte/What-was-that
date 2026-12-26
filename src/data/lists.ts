@@ -1,6 +1,7 @@
 import { GROUP_MAP, isGroupKey, type Group } from './groups';
 import { TERMS, type Term } from './terms';
 import { INDEX_KEYS, compareKo, indexKeyOf, type IndexKey } from '../lib/hangul';
+import { savedTerms } from '../lib/saved';
 import { search } from '../lib/search';
 
 const byKo = (a: Term, b: Term) => compareKo(a.ko, b.ko);
@@ -27,6 +28,7 @@ export function sectionsOf(info: Group): { sub: string; terms: Term[] }[] {
 export function sequenceFor(pathname: string, query = ''): Term[] {
   const q = new URLSearchParams(query).get('q') ?? '';
   if (q.trim()) return search(TERMS, q).map((h) => h.term);
+  if (pathname === '/saved') return savedTerms();
   const key = pathname.match(/^\/c\/([^/]+)/)?.[1];
   const list = isGroupKey(key)
     ? sectionsOf(GROUP_MAP[key]).flatMap((x) => x.terms)

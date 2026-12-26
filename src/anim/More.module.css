@@ -1,0 +1,67 @@
+.ic { position: absolute; display: block; }
+.ic > svg { display: block; width: 100%; height: 100%; }
+.svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* 차례로 나타남 */
+.pop { animation: pop 4s var(--ease) infinite backwards; }
+@keyframes pop { 0%, 6% { opacity: 0; transform: scale(0.7); } 14%, 84% { opacity: 1; transform: none; } 90%, 100% { opacity: 0; transform: none; } }
+/* 한 글자씩 써짐 */
+.typing { position: absolute; inset: 0; animation: typing 3.6s steps(9) infinite; }
+@keyframes typing { 0%, 6% { clip-path: inset(0 100% 0 0); } 72%, 100% { clip-path: inset(0 0 0 0); } }
+/* 눌러서 펼쳐짐 */
+.menu { transform-origin: 80% 0; animation: menu 4s var(--ease) infinite; }
+@keyframes menu { 0%, 14% { opacity: 0; transform: scale(0.85); } 22%, 88% { opacity: 1; transform: none; } 95%, 100% { opacity: 0; transform: scale(0.95); } }
+/* 소리 물결 */
+.ring { position: absolute; width: 18em; height: 18em; margin: -9em; border-radius: 50%; background: var(--blue); animation: ring 1.6s ease-out infinite; }
+@keyframes ring { 0% { opacity: 0.35; transform: scale(1); } 100% { opacity: 0; transform: scale(1.7); } }
+.ringBell { transform-origin: 50% 0; animation: bell 4s ease-in-out infinite; }
+@keyframes bell { 0%, 12%, 100% { transform: none; } 3%, 9% { transform: rotate(14deg); } 6% { transform: rotate(-14deg); } }
+
+.tocPage { position: absolute; left: 33em; top: 0; animation: toc 4.5s var(--ease) infinite; }
+@keyframes toc { 0%, 32% { transform: none; } 38%, 65% { transform: translateY(-40em); } 71%, 97% { transform: translateY(-80em); } 100% { transform: none; } }
+
+.gaugeBg, .gaugeOn { fill: none; stroke-width: 10; stroke-linecap: round; stroke: var(--gray-2); }
+.gaugeOn { stroke: var(--blue); stroke-dasharray: 100 200; animation: gauge 3.6s ease-in-out infinite; }
+@keyframes gauge { 0%, 100% { stroke-dashoffset: 80; } 50%, 65% { stroke-dashoffset: 25; } }
+.needle { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; transform-origin: 50px 64px; animation: needle 3.6s ease-in-out infinite; }
+@keyframes needle { 0%, 100% { transform: rotate(36deg); } 50%, 65% { transform: rotate(135deg); } }
+
+.morph { width: 30em; height: 30em; background: var(--blue); animation: morph 4s var(--ease) infinite; }
+@keyframes morph { 0%, 18%, 100% { width: 26em; height: 26em; border-radius: 13em; } 32%, 52% { width: 62em; height: 40em; border-radius: 6em; } 66%, 84% { width: 60em; height: 16em; border-radius: 8em; } }
+
+.trBg, .trOn { fill: none; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round; stroke: var(--gray-2); }
+.trOn { stroke: var(--blue); stroke-dasharray: 100 200; animation: trace 4s linear infinite; }
+@keyframes trace { 0%, 8% { stroke-dashoffset: 100; } 70%, 95% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+.trFinger { animation: trFinger 4s linear infinite; }
+@keyframes trFinger { 0%, 8% { left: 26em; top: 26em; } 37.7% { left: 72em; top: 26em; } 70%, 100% { left: 72em; top: 76em; } }
+
+.choose { animation: choose 4s var(--ease) infinite; }
+@keyframes choose { 0%, 52% { border-color: var(--gray-2); background: #fff; } 57%, 94% { border-color: var(--blue); background: var(--blue-soft); } }
+.day4 { animation: day4 4.2s var(--ease) infinite; }
+.day5 { animation: day5 4.2s var(--ease) infinite; }
+@keyframes day4 { 0%, 33% { opacity: 0; transform: scale(0.4); } 40%, 99% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+@keyframes day5 { 0%, 66% { opacity: 0; transform: scale(0.4); } 73%, 99% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.xp { transform-origin: 0 50%; animation: xp 4s var(--ease) infinite; }
+@keyframes xp { 0% { transform: translateX(-60em); } 15% { transform: translateX(-40em); } 30% { transform: translateX(-20em); } 45%, 49.9% { transform: none; } 50% { transform: translateX(-72em); } 70%, 100% { transform: translateX(-54em); } }
+
+.pass { animation: pass 3.2s linear infinite backwards; }
+.blocked { animation: blocked 3.2s linear infinite backwards; }
+@keyframes pass { 0% { transform: none; opacity: 0; } 8% { opacity: 1; } 45% { transform: translateX(62em); opacity: 1; } 52%, 100% { transform: translateX(62em); opacity: 0; } }
+@keyframes blocked { 0% { transform: none; opacity: 0; } 8% { opacity: 1; } 28% { transform: translateX(39em); } 42% { transform: translateX(26em); opacity: 1; } 60%, 100% { transform: translateX(26em); opacity: 0; } }
+.shield { z-index: 2; }
+.fly { z-index: 2; animation: fly 4s var(--ease) infinite; }
+@keyframes fly { 0%, 20% { transform: none; opacity: 1; } 50% { transform: translate(52em, 6em) scale(0.4); opacity: 1; } 56%, 90% { transform: translate(52em, 6em) scale(0.4); opacity: 0; } 96%, 100% { transform: none; opacity: 1; } }
+.stay { animation: stay 4s ease-in-out infinite; }
+@keyframes stay { 0%, 45%, 65%, 100% { transform: none; } 50%, 60% { transform: translateX(-1em); } 55% { transform: translateX(1em); } }
+.bounce { animation: bounce 2.4s ease-in-out infinite; }
+@keyframes bounce { 0% { transform: none; opacity: 0; } 10% { opacity: 1; } 40% { transform: translateX(12em); } 65%, 90% { transform: translateX(-1em); opacity: 1; } 100% { opacity: 0; } }
+.sand { animation: sand 2.5s ease-in-out infinite; }
+@keyframes sand { 0%, 40% { transform: none; } 60%, 100% { transform: rotate(180deg); } }
+
+.wire { fill: none; stroke: var(--blue); stroke-width: 1; stroke-dasharray: 2 2; animation: wire 0.8s linear infinite; }
+@keyframes wire { to { stroke-dashoffset: -4; } }
+.worker { animation: worker 2s ease-in-out infinite; }
+@keyframes worker { 0%, 100% { transform: none; } 50% { transform: translateY(-2.4em); } }
+.today { position: absolute; top: 27em; width: 12em; height: 12em; padding: 2em; border-radius: 50%; color: var(--ink); animation: today 4s ease-in-out infinite; }
+.today svg { display: block; width: 100%; height: 100%; }
+@keyframes today { 0%, 10% { left: 40em; } 70%, 100% { left: 78em; } }

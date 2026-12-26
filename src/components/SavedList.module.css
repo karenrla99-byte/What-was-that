@@ -1,0 +1,27 @@
+.note {
+  margin: -4px 0 16px;
+  font-size: 15px;
+  color: var(--ink-sub);
+}
+
+.go {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  margin-top: 16px;
+  padding: 0 20px;
+  border-radius: var(--r-pill);
+  background: var(--blue-text);
+  color: #fff;
+  font-weight: 600;
+}
+
+.login {
+  display: inline-block;
+  min-height: 40px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--blue-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

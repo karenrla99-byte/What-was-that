@@ -505,8 +505,8 @@
   "prompt": "브라우저를 닫았다 열어도 로그인이 유지되도록 쿠키에 로그인 정보를 기억해줘",
   "related": [
    "browser",
-   "popup-blocker",
-   "incognito-window"
+   "remember-me",
+   "popup-blocker"
   ],
   "anim": {
    "type": "BrowserWindow",
@@ -2304,7 +2304,9 @@
   "id": "glitch",
   "ko": "글리치",
   "en": "Glitch",
-  "aliases": [],
+  "aliases": [
+   "글리치 텍스트"
+  ],
   "groups": [
    {
     "group": "look",
@@ -2905,7 +2907,9 @@
   "id": "grid-layout",
   "ko": "그리드 레이아웃",
   "en": "Grid Layout",
-  "aliases": [],
+  "aliases": [
+   "그리드"
+  ],
   "groups": [
    {
     "group": "look",
@@ -3192,7 +3196,7 @@
   "related": [
    "centered-layout",
    "full-bleed",
-   "z-pattern"
+   "single-column-layout"
   ],
   "anim": {
    "type": "LayoutSketch",
@@ -3220,6 +3224,7 @@
   "easy": "내용을 화면 가운데 좁은 폭으로 모아 읽기 편하게 하는 배치예요.",
   "prompt": "읽기 화면은 본문을 가운데 좁은 폭으로 모으는 센터 정렬 배치로 만들어줘",
   "related": [
+   "single-column-layout",
    "f-pattern",
    "full-bleed"
   ],
@@ -3233,6 +3238,37 @@
   "draft": true
  },
  {
+  "id": "single-column-layout",
+  "ko": "싱글 컬럼 레이아웃",
+  "en": "Single Column Layout",
+  "aliases": [
+   "한 줄 배치"
+  ],
+  "groups": [
+   {
+    "group": "look",
+    "sub": "화면 배치",
+    "order": 106
+   }
+  ],
+  "short": "모든 내용을 한 줄로 위에서 아래로 쌓는 배치예요",
+  "meaning": "내용을 한 줄로 위에서 아래로 쌓는 배치.",
+  "easy": "모든 내용을 한 줄로 위에서 아래로 쌓는 배치예요. 휴대폰 화면이 대부분 이래요.",
+  "prompt": "신청서를 한 칸씩 위에서 아래로 채우는 싱글 컬럼 레이아웃으로 만들어줘",
+  "related": [
+   "centered-layout",
+   "f-pattern"
+  ],
+  "anim": {
+   "type": "LayoutSketch",
+   "params": {
+    "variant": "single-column-layout"
+   }
+  },
+  "more": "모든 내용을 한 줄로 위에서 아래로 쌓는 배치예요. 휴대폰 화면이 대부분 이래요. // 눈이 아래로만 움직이면 돼서 순서를 놓치지 않고 읽기 쉬워요. // 글 읽기, 신청서 쓰기, 한 문제씩 풀기에 잘 어울려요.",
+  "draft": true
+ },
+ {
   "id": "padding",
   "ko": "안쪽 여백",
   "en": "Padding",
@@ -3243,7 +3279,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 106
+    "order": 107
    }
   ],
   "short": "상자 테두리와 안의 내용 사이 빈 공간이에요",
@@ -3260,6 +3296,7 @@
     "variant": "padding"
    }
   },
+  "tryIt": true,
   "vs": [
    "margin"
   ],
@@ -3280,7 +3317,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 107
+    "order": 108
    }
   ],
   "short": "상자와 옆 상자 사이를 띄우는 바깥쪽 빈 공간이에요",
@@ -3315,7 +3352,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 108
+    "order": 109
    }
   ],
   "short": "나란히 놓인 것들 사이를 똑같이 벌리는 거리예요",
@@ -3333,6 +3370,7 @@
     "variant": "gap"
    }
   },
+  "tryIt": true,
   "more": "나란히 놓인 여러 요소 사이를 똑같이 벌리는 거리예요. 갭이라고도 해요. // 카드 사이, 버튼 사이를 한꺼번에 같은 거리로 맞출 때 써요. // \"카드 간격을 16px로\"처럼 숫자로 말하면 정확해요.",
   "draft": true
  },
@@ -3340,12 +3378,14 @@
   "id": "border-radius",
   "ko": "모서리 둥글기",
   "en": "Border Radius",
-  "aliases": [],
+  "aliases": [
+   "라운드"
+  ],
   "groups": [
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 109
+    "order": 110
    }
   ],
   "short": "상자 모서리를 얼마나 둥글게 깎을지예요",
@@ -3363,6 +3403,7 @@
     "variant": "border-radius"
    }
   },
+  "tryIt": true,
   "more": "상자 모서리를 얼마나 둥글게 깎을지예요. // 0이면 각진 네모, 조금 주면 부드러운 네모, 끝까지 주면 알약이나 동그라미가 돼요. // 둥글수록 친근하고 부드러워 보여요.",
   "draft": true
  },
@@ -3375,7 +3416,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 110
+    "order": 111
    }
   ],
   "short": "상자 가장자리에 두르는 선이에요",
@@ -3393,6 +3434,7 @@
     "variant": "border"
    }
   },
+  "tryIt": true,
   "more": "상자 가장자리에 두르는 선이에요. // 두께, 색, 실선·점선을 정할 수 있어요. // 선택된 칸을 파란 테두리로 표시하는 것처럼 상태를 보여 줄 때도 써요.",
   "draft": true
  },
@@ -3405,7 +3447,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 111
+    "order": 112
    }
   ],
   "short": "상자 아래에 깔아서 붕 떠 보이게 하는 그림자예요",
@@ -3423,6 +3465,7 @@
     "variant": "drop-shadow"
    }
   },
+  "tryIt": true,
   "more": "상자 아래에 그림자를 깔아서 바닥에서 붕 떠 보이게 하는 효과예요. // 그림자가 진하고 넓을수록 더 높이 떠 보여요. // 마우스를 올렸을 때 그림자를 키우면 '누를 수 있다'는 느낌이 나요.",
   "draft": true
  },
@@ -3435,7 +3478,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 112
+    "order": 113
    }
   ],
   "short": "얼마나 비쳐 보일지예요",
@@ -3453,6 +3496,7 @@
     "variant": "opacity"
    }
   },
+  "tryIt": true,
   "more": "얼마나 비쳐 보일지를 정해요. 0이면 완전히 안 보이고, 1이면 꽉 차 보여요. // 0.5면 반쯤 비쳐서 뒤가 보여요. // 지금 못 누르는 버튼을 흐리게 보여 줄 때 자주 써요.",
   "draft": true
  },
@@ -3465,7 +3509,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 113
+    "order": 114
    }
   ],
   "short": "뿌옇게 흐리게 만드는 효과예요",
@@ -3483,6 +3527,7 @@
     "variant": "blur"
    }
   },
+  "tryIt": true,
   "more": "뿌옇게 흐리게 만드는 효과예요. // 김 서린 유리처럼 뒤를 흐리게 하면 앞의 내용이 더 잘 보여요. // 팝업 뒤 배경을 흐리게 하거나, 유리 느낌을 낼 때 써요.",
   "draft": true
  },
@@ -3495,7 +3540,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 114
+    "order": 115
    }
   ],
   "short": "한 색에서 다른 색으로 스르르 바뀌는 칠하기예요",
@@ -3505,7 +3550,7 @@
   "related": [
    "divider",
    "blur",
-   "opacity"
+   "gutter"
   ],
   "anim": {
    "type": "PropertyMorph",
@@ -3525,7 +3570,7 @@
    {
     "group": "look",
     "sub": "꾸밈 속성",
-    "order": 115
+    "order": 116
    }
   ],
   "short": "내용 사이를 나누는 가는 선이에요",
@@ -3533,8 +3578,9 @@
   "easy": "내용 사이를 나누는 가는 선이에요.",
   "prompt": "목록 항목 사이사이에 연한 회색 구분선을 넣어줘",
   "related": [
+   "gutter",
    "gradient",
-   "blur"
+   "section-spacing"
   ],
   "anim": {
    "type": "PropertyMorph",
@@ -3546,15 +3592,106 @@
   "draft": true
  },
  {
-  "id": "primary-color",
-  "ko": "주요색",
-  "en": "Primary Color",
+  "id": "gutter",
+  "ko": "거터",
+  "en": "Gutter",
   "aliases": [],
   "groups": [
    {
     "group": "look",
+    "sub": "꾸밈 속성",
+    "order": 117
+   }
+  ],
+  "short": "화면을 나눈 칸과 칸 사이의 빈칸이에요",
+  "meaning": "여러 단이나 칸 사이를 띄우는 세로 빈칸.",
+  "easy": "화면을 나눈 칸과 칸 사이의 빈칸이에요. 신문 단 사이의 틈 같아요.",
+  "prompt": "카드를 세 칸 그리드로 놓고 칸 사이 거터는 24px로 해줘",
+  "related": [
+   "section-spacing",
+   "divider",
+   "container-width"
+  ],
+  "anim": {
+   "type": "PropertyMorph",
+   "params": {
+    "variant": "gutter"
+   }
+  },
+  "more": "화면을 나눈 칸과 칸 사이의 빈칸이에요. 신문 단 사이의 틈 같아요. // 간격은 어디에나 쓰는 말이고, 거터는 그리드의 칸 사이를 말할 때 써요. // 휴대폰은 16px, 컴퓨터는 24px쯤을 많이 써요.",
+  "draft": true
+ },
+ {
+  "id": "section-spacing",
+  "ko": "섹션 간격",
+  "en": "Section Spacing",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "look",
+    "sub": "꾸밈 속성",
+    "order": 118
+   }
+  ],
+  "short": "페이지 속 큰 덩어리와 덩어리 사이의 넓은 빈칸이에요",
+  "meaning": "페이지의 큰 덩어리와 덩어리 사이의 위아래 여백.",
+  "easy": "페이지 속 큰 덩어리와 덩어리 사이의 넓은 빈칸이에요.",
+  "prompt": "소개, 활동 사진, 문의 부분이 확실히 나뉘어 보이게 섹션 간격을 80px로 넓혀줘",
+  "related": [
+   "white-space",
+   "container-width",
+   "gutter"
+  ],
+  "anim": {
+   "type": "PropertyMorph",
+   "params": {
+    "variant": "section-spacing"
+   }
+  },
+  "more": "페이지 속 큰 덩어리와 덩어리 사이의 넓은 빈칸이에요. 글에서 문단을 띄우는 것과 같아요. // 덩어리 안의 간격보다 확실히 넓어야 \"여기부터 다른 이야기\"라는 걸 알 수 있어요. // 보통 카드 사이가 16px이면 섹션 사이는 64px 넘게 줘요.",
+  "draft": true
+ },
+ {
+  "id": "container-width",
+  "ko": "컨테이너 폭",
+  "en": "Container Width",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "look",
+    "sub": "꾸밈 속성",
+    "order": 119
+   }
+  ],
+  "short": "화면이 아무리 넓어도 내용이 이만큼까지만 넓어지게 정한 너비예요",
+  "meaning": "넓은 화면에서도 내용이 퍼지지 않게 정한 가운데 영역의 최대 너비.",
+  "easy": "화면이 아무리 넓어도 내용이 이만큼까지만 넓어지게 정한 너비예요.",
+  "prompt": "큰 화면에서도 글이 너무 길게 퍼지지 않게 컨테이너 폭을 최대 720px로 정하고 가운데에 놓아줘",
+  "related": [
+   "section-spacing",
+   "gutter"
+  ],
+  "anim": {
+   "type": "PropertyMorph",
+   "params": {
+    "variant": "container-width"
+   }
+  },
+  "more": "화면이 아무리 넓어도 내용이 이만큼까지만 넓어지게 정한 너비예요. // 전자칠판에서 글 한 줄이 끝에서 끝까지 이어지면 읽기 힘들어요. 폭을 정해 두면 가운데에 알맞게 모여요. // 글은 700px, 카드 화면은 1200px쯤을 많이 써요.",
+  "draft": true
+ },
+ {
+  "id": "primary-color",
+  "ko": "주요색",
+  "en": "Primary Color",
+  "aliases": [
+   "프라이머리 컬러"
+  ],
+  "groups": [
+   {
+    "group": "look",
     "sub": "색과 글자",
-    "order": 116
+    "order": 120
    }
   ],
   "short": "사이트를 대표하는 색이에요",
@@ -3578,12 +3715,14 @@
   "id": "accent-color",
   "ko": "강조색",
   "en": "Accent Color",
-  "aliases": [],
+  "aliases": [
+   "악센트 컬러"
+  ],
   "groups": [
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 117
+    "order": 121
    }
   ],
   "short": "꼭 눈에 띄어야 할 곳에만 조금 쓰는 색이에요",
@@ -3613,7 +3752,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 118
+    "order": 122
    }
   ],
   "short": "이 사이트에서 쓸 색을 미리 정해 둔 물감 세트예요",
@@ -3643,7 +3782,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 119
+    "order": 123
    }
   ],
   "short": "#0095FF처럼 색을 숫자로 적은 이름이에요",
@@ -3674,7 +3813,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 120
+    "order": 124
    }
   ],
   "short": "글자와 배경의 밝기 차이예요",
@@ -3699,12 +3838,14 @@
   "id": "font-weight",
   "ko": "글자 굵기",
   "en": "Font Weight",
-  "aliases": [],
+  "aliases": [
+   "폰트 굵기"
+  ],
   "groups": [
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 121
+    "order": 125
    }
   ],
   "short": "글자가 얼마나 굵은지예요",
@@ -3722,6 +3863,7 @@
     "variant": "font-weight"
    }
   },
+  "tryIt": true,
   "more": "글자가 얼마나 굵은지예요. 숫자로 100(아주 가늘게)부터 900(아주 굵게)까지 있어요. // 보통 본문은 400, 제목은 700을 써요. // 굵기 차이로 중요한 것과 덜 중요한 것을 나눠요.",
   "draft": true
  },
@@ -3734,7 +3876,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 122
+    "order": 126
    }
   ],
   "short": "글자가 얼마나 큰지예요",
@@ -3752,6 +3894,7 @@
     "variant": "font-size"
    }
   },
+  "tryIt": true,
   "sprout": true,
   "more": "글자가 얼마나 큰지예요. 보통 px 단위로 말해요. // 휴대폰 본문은 16px 이상이 읽기 편하고, 어린 학생이나 프로젝터는 더 크게 해요. // \"제목은 32px, 본문은 18px\"처럼 숫자로 말하면 정확해요.",
   "draft": true
@@ -3760,12 +3903,14 @@
   "id": "line-height",
   "ko": "줄 간격",
   "en": "Line Height",
-  "aliases": [],
+  "aliases": [
+   "행간"
+  ],
   "groups": [
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 123
+    "order": 127
    }
   ],
   "short": "윗줄과 아랫줄 사이 거리예요",
@@ -3783,6 +3928,7 @@
     "variant": "line-height"
    }
   },
+  "tryIt": true,
   "more": "윗줄과 아랫줄 사이의 거리예요. // 너무 좁으면 줄이 붙어서 읽기 힘들고, 글자 크기의 1.5배쯤이면 편해요. // 글이 많은 화면이라면 줄 간격을 넉넉하게 해 달라고 해요.",
   "draft": true
  },
@@ -3795,7 +3941,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 124
+    "order": 128
    }
   ],
   "short": "글자와 글자 사이 거리예요",
@@ -3813,6 +3959,7 @@
     "variant": "letter-spacing"
    }
   },
+  "tryIt": true,
   "more": "글자와 글자 사이의 거리예요. // 큰 제목은 살짝 좁히면 단단해 보이고, 작은 영어 대문자는 살짝 넓히면 읽기 쉬워요. // 한글 본문은 보통 그대로 두는 게 좋아요.",
   "draft": true
  },
@@ -3825,7 +3972,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 125
+    "order": 129
    }
   ],
   "short": "글이 길어 칸을 넘으면 뒤를 \"…\"로 줄이는 거예요",
@@ -3835,7 +3982,7 @@
   "related": [
    "web-font",
    "letter-spacing",
-   "line-height"
+   "secondary-color"
   ],
   "anim": {
    "type": "PropertyMorph",
@@ -3855,7 +4002,7 @@
    {
     "group": "look",
     "sub": "색과 글자",
-    "order": 126
+    "order": 130
    }
   ],
   "short": "인터넷에서 불러와 쓰는 글꼴이에요",
@@ -3863,8 +4010,9 @@
   "easy": "인터넷에서 불러와 쓰는 글꼴이에요. 어느 컴퓨터에서나 같은 글꼴로 보여요.",
   "prompt": "모든 글자에 웹폰트 Pretendard를 불러와서 적용해줘",
   "related": [
+   "secondary-color",
    "text-truncation-ellipsis",
-   "letter-spacing"
+   "neutral-color"
   ],
   "anim": {
    "type": "PropertyMorph",
@@ -3876,6 +4024,103 @@
   "draft": true
  },
  {
+  "id": "secondary-color",
+  "ko": "세컨더리 컬러",
+  "en": "Secondary Color",
+  "aliases": [
+   "보조색"
+  ],
+  "groups": [
+   {
+    "group": "look",
+    "sub": "색과 글자",
+    "order": 131
+   }
+  ],
+  "short": "주요색을 옆에서 도와주는 두 번째 색이에요",
+  "meaning": "주요색을 도와 덜 중요한 버튼이나 배경에 쓰는 두 번째 색.",
+  "easy": "주요색을 옆에서 도와주는 두 번째 색이에요.",
+  "prompt": "주요색은 파랑, 세컨더리 컬러는 연한 하늘색으로 정하고 취소 버튼과 메뉴 배경에 써줘",
+  "related": [
+   "primary-color",
+   "neutral-color",
+   "web-font"
+  ],
+  "anim": {
+   "type": "PropertyMorph",
+   "params": {
+    "variant": "secondary-color"
+   }
+  },
+  "more": "주요색을 옆에서 도와주는 두 번째 색이에요. 주인공 옆의 조연 같아요. // 보조 버튼, 선택된 메뉴 배경처럼 덜 중요한 곳에 써요. // 주요색과 비슷한 계열의 연한 색으로 고르면 실패가 적어요.",
+  "draft": true
+ },
+ {
+  "id": "neutral-color",
+  "ko": "뉴트럴 컬러",
+  "en": "Neutral Color",
+  "aliases": [
+   "중립색",
+   "무채색"
+  ],
+  "groups": [
+   {
+    "group": "look",
+    "sub": "색과 글자",
+    "order": 132
+   }
+  ],
+  "short": "글자와 배경, 선에 쓰는 흰색·회색·검정 같은 차분한 색이에요",
+  "meaning": "글자·배경·선에 쓰는 흰색, 회색, 검정 계열의 색.",
+  "easy": "글자와 배경, 선에 쓰는 흰색·회색·검정 같은 차분한 색이에요.",
+  "prompt": "배경, 테두리, 보조 글자에 쓸 뉴트럴 컬러를 연한 회색부터 진한 회색까지 5단계로 만들어줘",
+  "related": [
+   "semantic-color",
+   "secondary-color",
+   "web-font"
+  ],
+  "anim": {
+   "type": "PropertyMorph",
+   "params": {
+    "variant": "neutral-color"
+   }
+  },
+  "more": "글자와 배경, 선에 쓰는 흰색·회색·검정 같은 차분한 색이에요. // 화면의 대부분은 사실 이 색이에요. 바탕이 차분해야 주요색이 돋보여요. // 연한 회색부터 진한 회색까지 5단계쯤 정해 두면 편해요.",
+  "draft": true
+ },
+ {
+  "id": "semantic-color",
+  "ko": "시맨틱 컬러",
+  "en": "Semantic Color",
+  "aliases": [
+   "의미색"
+  ],
+  "groups": [
+   {
+    "group": "look",
+    "sub": "색과 글자",
+    "order": 133
+   }
+  ],
+  "short": "성공은 초록, 오류는 빨강처럼 뜻을 정해 두고 쓰는 색이에요",
+  "meaning": "성공·경고·오류처럼 뜻에 따라 정해 두고 쓰는 색.",
+  "easy": "성공은 초록, 오류는 빨강처럼 뜻을 정해 두고 쓰는 색이에요.",
+  "prompt": "성공, 경고, 오류, 안내에 쓸 시맨틱 컬러를 정하고, 색과 함께 아이콘도 붙여줘",
+  "related": [
+   "console-warning",
+   "success",
+   "error"
+  ],
+  "anim": {
+   "type": "PropertyMorph",
+   "params": {
+    "variant": "semantic-color"
+   }
+  },
+  "more": "성공은 초록, 경고는 노랑, 오류는 빨강처럼 뜻을 정해 두고 쓰는 색이에요. 신호등과 같아요. // 같은 뜻에는 늘 같은 색을 써야 보는 사람이 바로 알아들어요. // 색을 구분하기 어려운 사람도 있으니 아이콘이나 글자를 꼭 같이 써요.",
+  "draft": true
+ },
+ {
   "id": "png",
   "ko": "PNG",
   "en": "PNG",
@@ -3884,7 +4129,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 127
+    "order": 134
    }
   ],
   "short": "배경을 투명하게 할 수 있는 그림 파일이에요",
@@ -3914,7 +4159,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 128
+    "order": 135
    }
   ],
   "short": "사진에 맞는 가벼운 그림 파일이에요",
@@ -3944,7 +4189,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 129
+    "order": 136
    }
   ],
   "short": "선과 도형으로 저장해서 아무리 키워도 깨지지 않는 그림 파일이에요",
@@ -3974,7 +4219,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 130
+    "order": 137
    }
   ],
   "short": "화질은 비슷한데 용량이 더 작은 인터넷용 그림 파일이에요",
@@ -4004,7 +4249,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 131
+    "order": 138
    }
   ],
   "short": "선과 도형 정보로 그린 그림이에요",
@@ -4040,7 +4285,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 132
+    "order": 139
    }
   ],
   "short": "작은 점을 모아 만든 그림이에요",
@@ -4076,7 +4321,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 133
+    "order": 140
    }
   ],
   "short": "그림 뒤가 비어 있어서 어떤 바탕 위에 올려도 자연스러운 거예요",
@@ -4106,7 +4351,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 134
+    "order": 141
    }
   ],
   "short": "그림을 이루는 점의 개수예요",
@@ -4136,7 +4381,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 135
+    "order": 142
    }
   ],
   "short": "가로와 세로의 비예요",
@@ -4166,7 +4411,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 136
+    "order": 143
    }
   ],
   "short": "칸을 꽉 채우려고 그림 가장자리를 잘라 내요",
@@ -4202,7 +4447,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 137
+    "order": 144
    }
   ],
   "short": "그림이 잘리지 않게 다 보여 줘요",
@@ -4238,7 +4483,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 138
+    "order": 145
    }
   ],
   "short": "앱에 쓰는 그림, 소리, 글꼴 같은 재료 파일들이에요",
@@ -4268,7 +4513,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 139
+    "order": 146
    }
   ],
   "short": "움직이는 그림의 장면 조각들을 한 장에 모아 둔 거예요",
@@ -4298,7 +4543,7 @@
    {
     "group": "look",
     "sub": "그림과 파일 형식",
-    "order": 140
+    "order": 147
    }
   ],
   "short": "글자처럼 입력하는 작은 그림 문자예요",
@@ -4327,7 +4572,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 141
+    "order": 148
    }
   ],
   "short": "입력 칸의 여러 모습이에요",
@@ -4357,7 +4602,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 142
+    "order": 149
    }
   ],
   "short": "누르면 목록이 펼쳐지고 하나를 고르는 칸이에요",
@@ -4375,6 +4620,7 @@
     "variant": "select"
    }
   },
+  "tryIt": true,
   "more": "누르면 목록이 펼쳐지고 그중 하나를 고르는 칸이에요. 드롭다운이라고도 불러요. // 학년, 반, 과목처럼 고를 것이 정해져 있고 4개 이상일 때 좋아요. // 선택지가 2~3개뿐이면 라디오나 세그먼트가 더 빨라요.",
   "draft": true
  },
@@ -4387,7 +4633,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 143
+    "order": 150
    }
   ],
   "short": "붙어 있는 버튼 몇 개 중 하나를 고르는 부품이에요",
@@ -4426,7 +4672,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 144
+    "order": 151
    }
   ],
   "short": "전등 스위치처럼 켜고 끄는 부품이에요",
@@ -4463,7 +4709,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 145
+    "order": 152
    }
   ],
   "short": "네모 칸에 체크해서 여러 개를 고를 수 있는 부품이에요",
@@ -4501,7 +4747,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 146
+    "order": 153
    }
   ],
   "short": "동그라미 중 딱 하나만 고를 수 있는 부품이에요",
@@ -4538,7 +4784,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 147
+    "order": 154
    }
   ],
   "short": "손잡이를 좌우로 밀어서 값을 정하는 부품이에요",
@@ -4577,7 +4823,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 148
+    "order": 155
    }
   ],
   "short": "− + 버튼으로 숫자를 하나씩 줄이고 늘리는 부품이에요",
@@ -4614,12 +4860,12 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 149
+    "order": 156
    },
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 259.5
+    "order": 289.5
    }
   ],
   "short": "달력 같은 것으로 날짜를 고르는 부품이에요",
@@ -4637,6 +4883,12 @@
     "variant": "date-picker"
    }
   },
+  "vs": [
+   "manual-input"
+  ],
+  "vsNote": {
+   "manual-input": "숫자로 날짜를 쳐서 넣으면 직접 입력, 달력에서 누르면 날짜 선택."
+  },
   "more": "달력 같은 것을 띄워 날짜를 고르는 부품이에요. // 직접 쓰면 \"3/2\", \"3월 2일\"처럼 제각각이 되는데, 고르게 하면 틀릴 일이 없어요. // 생일처럼 먼 날짜는 연도를 빨리 바꿀 수 있게 해 주면 좋아요.",
   "draft": true
  },
@@ -4649,7 +4901,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 150
+    "order": 157
    }
   ],
   "short": "날짜, 시간, 색처럼 정해진 것 중 하나를 고르는 부품이에요",
@@ -4667,6 +4919,12 @@
     "variant": "picker"
    }
   },
+  "vs": [
+   "dropdown-menu"
+  ],
+  "vsNote": {
+   "dropdown-menu": "드롭다운은 눌러서 펼친 목록에서 고르기, 피커는 휠을 굴려 고르기."
+  },
   "more": "날짜, 시간, 색처럼 정해진 것 중 하나를 고르게 해 주는 부품을 통틀어 부르는 말이에요. // 바퀴를 돌리는 모양, 달력 모양, 색판 모양 등 여러 가지가 있어요. // \"날짜 피커\", \"시간 피커\"처럼 앞에 무엇을 고르는지 붙여 말하면 정확해요.",
   "draft": true
  },
@@ -4679,7 +4937,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 151
+    "order": 158
    }
   ],
   "short": "입력 칸이 비어 있을 때 흐리게 보이는 예시 글이에요",
@@ -4687,15 +4945,21 @@
   "easy": "입력 칸이 비어 있을 때 흐리게 보이는 예시 글이에요. 쓰기 시작하면 사라져요.",
   "prompt": "이름 입력란이 비어 있을 때 \"예: 김은티\"라고 흐리게 보이는 플레이스홀더를 넣어줘",
   "related": [
-   "label",
    "textarea",
-   "picker"
+   "picker",
+   "date-picker"
   ],
   "anim": {
    "type": "MiniPhone",
    "params": {
     "variant": "placeholder"
    }
+  },
+  "vs": [
+   "label"
+  ],
+  "vsNote": {
+   "label": "플레이스홀더는 글을 쓰면 사라지는 예시, 라벨은 늘 보이는 칸 이름."
   },
   "more": "입력 칸이 비어 있을 때 흐리게 보이는 예시 글이에요. \"예: 홍길동\"처럼요. // 쓰기 시작하면 사라져요. // 사라지면 무엇을 쓰는 칸이었는지 잊을 수 있어서, 중요한 설명은 라벨로 따로 둬요.",
   "draft": true
@@ -4704,12 +4968,14 @@
   "id": "textarea",
   "ko": "텍스트 영역",
   "en": "Textarea",
-  "aliases": [],
+  "aliases": [
+   "여러 줄 입력"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 152
+    "order": 159
    }
   ],
   "short": "여러 줄을 쓸 수 있는 큰 입력 칸이에요",
@@ -4727,6 +4993,12 @@
     "variant": "textarea"
    }
   },
+  "vs": [
+   "text-input"
+  ],
+  "vsNote": {
+   "text-input": "짧은 글 한 줄이면 한 줄 입력, 줄을 바꿔 길게 쓰면 텍스트 영역."
+  },
   "more": "여러 줄을 쓸 수 있는 큰 입력 칸이에요. // 소감, 일기, 건의 사항처럼 긴 글을 쓸 때 써요. // 글자 수 제한이 있다면 \"120/200\"처럼 남은 글자 수를 보여 주면 친절해요.",
   "draft": true
  },
@@ -4739,7 +5011,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 153
+    "order": 160
    }
   ],
   "short": "입력 칸 위에 붙은 이름표예요",
@@ -4757,6 +5029,12 @@
     "variant": "label"
    }
   },
+  "vs": [
+   "placeholder"
+  ],
+  "vsNote": {
+   "placeholder": "플레이스홀더는 글을 쓰면 사라지는 예시, 라벨은 늘 보이는 칸 이름."
+  },
   "more": "입력 칸 위나 옆에 붙은 이름표예요. \"이름\", \"학년\"처럼요. // 무엇을 쓰는 칸인지 늘 보여 줘서 헷갈리지 않아요. // 화면 읽기 프로그램도 라벨을 읽어 주기 때문에 접근성에도 꼭 필요해요.",
   "draft": true
  },
@@ -4764,12 +5042,14 @@
   "id": "helper-text",
   "ko": "도움말 문구",
   "en": "Helper Text",
-  "aliases": [],
+  "aliases": [
+   "안내 문구"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 154
+    "order": 161
    }
   ],
   "short": "입력 칸 아래에 작게 쓰는 방법을 알려 주는 글이에요",
@@ -4787,6 +5067,12 @@
     "variant": "helper-text"
    }
   },
+  "vs": [
+   "inline-error"
+  ],
+  "vsNote": {
+   "inline-error": "쓰기 전부터 방법을 알려 주면 도움말(안내) 문구, 잘못 썼을 때 나타나면 오류 문구."
+  },
   "more": "입력 칸 아래에 작게 적어 쓰는 방법을 알려 주는 글이에요. // \"숫자만 4자리로 써 주세요\"처럼 미리 알려 주면 실수가 줄어요. // 틀렸을 때는 같은 자리에 오류 문구로 바꿔 보여 주기도 해요.",
   "draft": true
  },
@@ -4799,7 +5085,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 155
+    "order": 162
    }
   ],
   "short": "빈칸이나 잘못 쓴 곳을 찾아서 알려 주는 기능이에요",
@@ -4817,6 +5103,7 @@
     "variant": "form-validation"
    }
   },
+  "tryIt": true,
   "more": "빈칸이나 잘못 쓴 곳을 찾아서 알려 주는 기능이에요. 유효성 검사라고도 해요. // \"이메일 형식이 아니에요\", \"이름을 써 주세요\"처럼 무엇을 고치면 되는지 알려 줘요. // 다 쓴 뒤 한꺼번에보다, 칸을 벗어날 때 바로 알려 주면 더 편해요.",
   "draft": true
  },
@@ -4829,7 +5116,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 156
+    "order": 163
    }
   ],
   "short": "꼭 채워야 하는 칸에 붙이는 별표(*)예요",
@@ -4847,6 +5134,12 @@
     "variant": "required-field"
    }
   },
+  "vs": [
+   "optional-field"
+  ],
+  "vsNote": {
+   "optional-field": "꼭 채워야 하면 필수, 비워 둬도 되면 선택."
+  },
   "more": "꼭 채워야 하는 칸에 붙이는 별표(*)예요. // 별표가 있으면 비워 두면 안 된다는 뜻이에요. // 필수 칸이 대부분이라면 반대로 '선택' 칸에만 표시하기도 해요.",
   "draft": true
  },
@@ -4859,7 +5152,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 157
+    "order": 164
    }
   ],
   "short": "사진이나 파일을 골라 올리는 칸이에요",
@@ -4889,7 +5182,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 158
+    "order": 165
    }
   ],
   "short": "색을 골라 정하는 부품이에요",
@@ -4919,7 +5212,7 @@
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 159
+    "order": 166
    }
   ],
   "short": "낱말을 쓰고 엔터를 누르면 알약 모양으로 하나씩 쌓이는 입력 칸이에요",
@@ -4929,7 +5222,7 @@
   "related": [
    "password-visibility-toggle",
    "color-picker",
-   "calendar"
+   "otp-input"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -4937,6 +5230,7 @@
     "variant": "tag-input"
    }
   },
+  "tryIt": true,
   "more": "낱말을 쓰고 엔터를 누르면 알약 모양으로 하나씩 쌓이는 입력 칸이에요. // 키워드, 모둠원 이름처럼 여러 개를 하나씩 넣을 때 편해요. // 알약 옆의 X를 누르면 하나씩 지울 수 있어요.",
   "draft": true
  },
@@ -4944,12 +5238,14 @@
   "id": "password-visibility-toggle",
   "ko": "비밀번호 보기 토글",
   "en": "Password Visibility Toggle",
-  "aliases": [],
+  "aliases": [
+   "비밀번호 보기"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 160
+    "order": 167
    }
   ],
   "short": "눈 아이콘을 눌러 입력한 비밀번호를 보였다 숨겼다 하는 버튼이에요",
@@ -4958,7 +5254,7 @@
   "prompt": "비밀번호 입력란 오른쪽에 눈 아이콘으로 된 비밀번호 보기 토글을 넣어줘",
   "related": [
    "icon",
-   "calendar",
+   "otp-input",
    "tag-input"
   ],
   "anim": {
@@ -4967,7 +5263,389 @@
     "variant": "password-visibility-toggle"
    }
   },
+  "tryIt": true,
+  "vs": [
+   "clear-button"
+  ],
+  "vsNote": {
+   "clear-button": "×는 쓴 글을 비우고, 눈 모양은 가려진 글자를 보여 줌."
+  },
   "more": "비밀번호 칸 옆 눈 아이콘을 눌러 입력한 글자를 보였다 숨겼다 하는 버튼이에요. // 평소엔 ●●●로 가려지지만, 잘못 쳤는지 확인하고 싶을 때 잠깐 볼 수 있어요. // 휴대폰에서 오타가 많은 학생들에게 특히 도움이 돼요.",
+  "draft": true
+ },
+ {
+  "id": "otp-input",
+  "ko": "인증번호 입력",
+  "en": "OTP Input",
+  "aliases": [
+   "인증번호 칸",
+   "인증 코드",
+   "입장 코드"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 168
+   },
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 405
+   }
+  ],
+  "short": "문자로 받은 숫자를 한 칸에 하나씩 넣는 입력란이에요",
+  "meaning": "문자로 받은 짧은 숫자를 한 칸에 하나씩 넣는 입력란.",
+  "easy": "문자로 받은 숫자를 한 칸에 하나씩 넣는 입력란이에요.",
+  "prompt": "수업 입장 화면에 네 자리 코드를 한 칸에 하나씩 넣는 인증번호 입력 칸을 만들고, 숫자를 넣으면 다음 칸으로 저절로 넘어가게 해줘",
+  "related": [
+   "character-counter",
+   "password-visibility-toggle",
+   "voice-input"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "otp-input"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "password-input"
+  ],
+  "vsNote": {
+   "password-input": "내가 정해서 외우는 것은 비밀번호, 그때 한 번 받아 쓰는 것은 인증번호."
+  },
+  "more": "문자나 메일로 받은 4~6자리 숫자를 한 칸에 하나씩 넣는 입력란이에요. // 숫자를 하나 넣으면 다음 칸으로 저절로 넘어가서 편해요. // 학급 입장 코드처럼 짧은 번호로 들어오게 할 때도 잘 어울려요.",
+  "draft": true
+ },
+ {
+  "id": "character-counter",
+  "ko": "글자 수 표시",
+  "en": "Character Counter",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 169
+   }
+  ],
+  "short": "지금 몇 글자를 썼는지, 몇 글자까지 쓸 수 있는지 보여 주는 숫자예요",
+  "meaning": "입력란에 지금 몇 글자를 썼고 몇 글자까지 쓸 수 있는지 보여 주는 숫자.",
+  "easy": "지금 몇 글자를 썼는지, 몇 글자까지 쓸 수 있는지 보여 주는 숫자예요. \"12/50\"처럼요.",
+  "prompt": "한 줄 소감 입력란 오른쪽 아래에 \"12/50\"처럼 글자 수 표시를 넣고, 50자가 넘으면 더 써지지 않게 해줘",
+  "related": [
+   "voice-input",
+   "otp-input",
+   "text-input"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "character-counter"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "max-length"
+  ],
+  "vsNote": {
+   "max-length": "몇 자인지 알려 주기만 하면 글자 수 표시, 넘으면 못 쓰게 막으면 입력 제한."
+  },
+  "more": "입력란 아래에 \"12/50\"처럼 쓴 글자 수와 최대 글자 수를 보여 주는 숫자예요. // 다 쓰고 나서야 \"너무 길어요\"라고 들으면 속상하니까, 쓰는 동안 미리 알려 줘요. // 끝에 가까워지면 색을 진하게 바꿔 주면 더 알아보기 쉬워요.",
+  "draft": true
+ },
+ {
+  "id": "voice-input",
+  "ko": "말로 입력",
+  "en": "Voice Input",
+  "aliases": [
+   "음성 인식",
+   "음성 입력"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 170
+   }
+  ],
+  "short": "마이크에 대고 말하면 글자로 바꿔서 써 주는 기능이에요",
+  "meaning": "마이크에 말하면 글자로 바뀌어 입력되는 기능.",
+  "easy": "마이크에 대고 말하면 글자로 바꿔서 써 주는 기능이에요.",
+  "prompt": "답 쓰는 칸 옆에 마이크 버튼을 넣고, 누르고 말하면 글자로 바뀌는 말로 입력 기능을 만들어줘",
+  "related": [
+   "text-input",
+   "character-counter",
+   "password-input"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "voice-input"
+   }
+  },
+  "more": "마이크에 대고 말하면 글자로 바꿔서 써 주는 기능이에요. 음성 인식이라고도 해요. // 글자 쓰기가 어려운 학생도 말로 대답할 수 있어요. // 마이크 권한이 필요하고, 시끄러운 교실에서는 잘못 알아들을 수 있어서 고칠 수 있게 해 둬요.",
+  "draft": true
+ },
+ {
+  "id": "text-input",
+  "ko": "한 줄 입력",
+  "en": "Text Input",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 171
+   }
+  ],
+  "short": "이름이나 제목처럼 짧은 글을 한 줄만 쓰는 입력란이에요",
+  "meaning": "이름이나 제목처럼 짧은 글을 한 줄로 쓰는 입력란.",
+  "easy": "이름이나 제목처럼 짧은 글을 한 줄만 쓰는 입력란이에요.",
+  "prompt": "이름을 쓰는 칸은 한 줄 입력으로 만들고, Enter를 누르면 다음 칸으로 넘어가게 해줘",
+  "related": [
+   "password-input",
+   "voice-input",
+   "clear-button"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "text-input"
+   }
+  },
+  "vs": [
+   "textarea"
+  ],
+  "vsNote": {
+   "textarea": "짧은 글 한 줄이면 한 줄 입력, 줄을 바꿔 길게 쓰면 텍스트 영역."
+  },
+  "more": "이름이나 제목처럼 짧은 글을 한 줄만 쓰는 입력란이에요. // Enter를 누르면 줄이 바뀌지 않고 보통 '확인'이나 '다음'으로 넘어가요. // 소감처럼 길게 쓰는 글은 여러 줄을 쓸 수 있는 텍스트 영역을 써요.",
+  "draft": true
+ },
+ {
+  "id": "password-input",
+  "ko": "비밀번호 입력",
+  "en": "Password Input",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 172
+   }
+  ],
+  "short": "쓴 글자가 점(●)으로 가려져서 옆 사람이 볼 수 없는 입력란이에요",
+  "meaning": "쓴 글자가 점으로 가려지는 입력란.",
+  "easy": "쓴 글자가 점(●)으로 가려져서 옆 사람이 볼 수 없는 입력란이에요.",
+  "prompt": "로그인 화면에 글자가 점으로 가려지는 비밀번호 입력 칸을 넣고, 눈 아이콘으로 확인할 수 있게 해줘",
+  "related": [
+   "clear-button",
+   "text-input",
+   "max-length"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "password-input"
+   }
+  },
+  "vs": [
+   "otp-input"
+  ],
+  "vsNote": {
+   "otp-input": "내가 정해서 외우는 것은 비밀번호, 그때 한 번 받아 쓰는 것은 인증번호."
+  },
+  "more": "쓴 글자가 점(●)으로 가려져서 옆 사람이 볼 수 없는 입력란이에요. // 비밀번호는 내가 정해서 외우는 것이고, 인증번호는 그때 한 번만 쓰는 번호예요. // 눈 아이콘을 같이 두면 잘못 쓴 글자를 확인하기 쉬워요.",
+  "draft": true
+ },
+ {
+  "id": "clear-button",
+  "ko": "지우기 버튼",
+  "en": "Clear Button",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 173
+   }
+  ],
+  "short": "입력란 오른쪽 끝의 × 버튼이에요",
+  "meaning": "입력란에 쓴 내용을 한 번에 비우는 × 모양 버튼.",
+  "easy": "입력란 오른쪽 끝의 × 버튼이에요. 누르면 쓴 글이 한 번에 지워져요.",
+  "prompt": "검색창에 글을 쓰면 오른쪽 끝에 × 모양 지우기 버튼이 나타나고, 누르면 한 번에 비워지게 해줘",
+  "related": [
+   "max-length",
+   "password-input",
+   "numeric-keypad"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "clear-button"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "password-visibility-toggle"
+  ],
+  "vsNote": {
+   "password-visibility-toggle": "×는 쓴 글을 비우고, 눈 모양은 가려진 글자를 보여 줌."
+  },
+  "more": "입력란 오른쪽 끝의 × 버튼이에요. 누르면 쓴 글이 한 번에 지워져요. // 휴대폰에서 한 글자씩 지우지 않아도 돼서 검색창에 특히 편해요. // 글을 쓰기 시작했을 때만 보이게 하면 깔끔해요.",
+  "draft": true
+ },
+ {
+  "id": "max-length",
+  "ko": "입력 제한",
+  "en": "Max Length",
+  "aliases": [
+   "최대 글자 수"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 174
+   }
+  ],
+  "short": "정한 글자 수가 되면 더 써지지 않게 막는 거예요",
+  "meaning": "정한 글자 수를 넘으면 더 써지지 않게 막는 것.",
+  "easy": "정한 글자 수가 되면 더 써지지 않게 막는 거예요.",
+  "prompt": "별명은 8자까지만 써지게 입력 제한을 걸고, 다 차면 \"8자까지 쓸 수 있어요\"라고 알려줘",
+  "related": [
+   "numeric-keypad",
+   "clear-button",
+   "on-screen-keyboard"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "max-length"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "character-counter"
+  ],
+  "vsNote": {
+   "character-counter": "몇 자인지 알려 주기만 하면 글자 수 표시, 넘으면 못 쓰게 막으면 입력 제한."
+  },
+  "more": "정한 글자 수가 되면 더 써지지 않게 막는 거예요. // 글자 수 표시는 몇 자인지 알려 주기만 하고, 입력 제한은 실제로 막아요. // 말없이 막으면 고장 난 줄 아니까 글자 수 표시와 같이 쓰는 게 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "numeric-keypad",
+  "ko": "숫자 키패드",
+  "en": "Numeric Keypad",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 175
+   }
+  ],
+  "short": "숫자만 큼직하게 모아 둔 화면 자판이에요",
+  "meaning": "숫자만 크게 보여 주는 화면 자판.",
+  "easy": "숫자만 큼직하게 모아 둔 화면 자판이에요. 계산기처럼 생겼어요.",
+  "prompt": "수학 답을 쓰는 칸을 누르면 글자 자판 대신 숫자 키패드가 뜨게 해줘",
+  "related": [
+   "max-length",
+   "optional-field",
+   "clear-button"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "numeric-keypad"
+   }
+  },
+  "vs": [
+   "on-screen-keyboard"
+  ],
+  "vsNote": {
+   "on-screen-keyboard": "숫자만 쓰면 숫자 키패드, 글자를 쓰면 화면 키보드."
+  },
+  "more": "숫자만 큼직하게 모아 둔 화면 자판이에요. 계산기처럼 생겼어요. // 전화번호나 인증번호를 쓸 때 이걸 띄우면 잘못 누를 일이 줄어요. // 휴대폰에서는 입력란에 \"숫자용\"이라고 정해 주면 저절로 떠요.",
+  "draft": true
+ },
+ {
+  "id": "on-screen-keyboard",
+  "ko": "화면 키보드",
+  "en": "On-screen Keyboard",
+  "aliases": [
+   "키보드",
+   "가상 키보드"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 176
+   }
+  ],
+  "short": "입력란을 누르면 화면 아래에서 올라오는 글자 자판이에요",
+  "meaning": "입력란을 누르면 화면 아래에서 올라오는 글자 자판.",
+  "easy": "입력란을 누르면 화면 아래에서 올라오는 글자 자판이에요.",
+  "prompt": "휴대폰에서 화면 키보드가 올라와도 글 쓰는 칸과 보내기 버튼이 가려지지 않게 해줘",
+  "related": [
+   "optional-field",
+   "calendar",
+   "max-length"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "on-screen-keyboard"
+   }
+  },
+  "vs": [
+   "numeric-keypad"
+  ],
+  "vsNote": {
+   "numeric-keypad": "숫자만 쓰면 숫자 키패드, 글자를 쓰면 화면 키보드."
+  },
+  "more": "입력란을 누르면 화면 아래에서 올라오는 글자 자판이에요. // 화면의 반쯤을 덮어서 입력란이나 버튼이 가려지는 일이 많아요. // 만든 뒤에는 꼭 휴대폰에서 글을 써 보면서 가려지는 곳이 없는지 확인해요.",
+  "draft": true
+ },
+ {
+  "id": "optional-field",
+  "ko": "선택 표시",
+  "en": "Optional Field",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "입력 폼",
+    "order": 177
+   }
+  ],
+  "short": "비워 둬도 되는 칸에 \"(선택)\"이라고 붙여 주는 거예요",
+  "meaning": "채우지 않아도 되는 칸에 '(선택)'이라고 붙이는 것.",
+  "easy": "비워 둬도 되는 칸에 \"(선택)\"이라고 붙여 주는 거예요.",
+  "prompt": "이름은 꼭 쓰게 하고, 메모 칸 이름 옆에는 \"(선택)\"이라고 선택 표시를 붙여줘",
+  "related": [
+   "calendar",
+   "on-screen-keyboard",
+   "date-range-picker"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "optional-field"
+   }
+  },
+  "vs": [
+   "required-field"
+  ],
+  "vsNote": {
+   "required-field": "꼭 채워야 하면 필수, 비워 둬도 되면 선택."
+  },
+  "more": "비워 둬도 되는 칸에 \"(선택)\"이라고 붙여 주는 거예요. // 필수 표시는 꼭 써야 하는 칸, 선택 표시는 안 써도 되는 칸이에요. // 거의 다 필수라면 선택인 칸에만 붙이는 게 덜 복잡해 보여요.",
   "draft": true
  },
  {
@@ -4981,7 +5659,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 161
+    "order": 178
    }
   ],
   "short": "아무것도 안 한 평소 버튼 모습이에요",
@@ -5017,7 +5695,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 162
+    "order": 179
    }
   ],
   "short": "마우스를 버튼 위에 올렸을 때 모습이에요",
@@ -5047,7 +5725,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 163
+    "order": 180
    }
   ],
   "short": "버튼을 꾹 누르고 있는 동안의 모습이에요",
@@ -5077,7 +5755,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 164
+    "order": 181
    }
   ],
   "short": "키보드 Tab으로 버튼을 골랐을 때 테두리가 생긴 모습이에요",
@@ -5107,7 +5785,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 165
+    "order": 182
    }
   ],
   "short": "지금은 누를 수 없어서 흐리게 보이는 버튼이에요",
@@ -5137,7 +5815,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 166
+    "order": 183
    }
   ],
   "short": "누른 뒤 일이 끝나길 기다리는 동안 빙글빙글 도는 버튼이에요",
@@ -5167,7 +5845,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 167
+    "order": 184
    }
   ],
   "short": "일이 잘 끝났다고 체크로 바뀐 버튼이에요",
@@ -5197,7 +5875,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 168
+    "order": 185
    }
   ],
   "short": "일이 실패했다고 빨갛게 바뀐 버튼이에요",
@@ -5227,7 +5905,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 169
+    "order": 186
    }
   ],
   "short": "여러 개 중 골라 놓은 상태로 남아 있는 버튼이에요",
@@ -5257,7 +5935,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 170
+    "order": 187
    }
   ],
   "short": "가장 중요한 행동을 하는 진하게 칠한 버튼이에요",
@@ -5287,7 +5965,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 171
+    "order": 188
    }
   ],
   "short": "덜 중요한 행동을 하는, 테두리만 있거나 연한 버튼이에요",
@@ -5317,7 +5995,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 172
+    "order": 189
    }
   ],
   "short": "배경 없이 글자만 있다가 마우스를 올리면 살짝 칠해지는 버튼이에요",
@@ -5347,7 +6025,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 173
+    "order": 190
    }
   ],
   "short": "글자 없이 그림(아이콘)만 있는 버튼이에요",
@@ -5372,12 +6050,14 @@
   "id": "floating-action-button-fab",
   "ko": "플로팅 버튼",
   "en": "Floating Action Button, FAB",
-  "aliases": [],
+  "aliases": [
+   "플로팅"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 174
+    "order": 191
    }
   ],
   "short": "화면 구석에 동그랗게 떠 있는 버튼이에요",
@@ -5395,6 +6075,12 @@
     "variant": "floating-action-button-fab"
    }
   },
+  "vs": [
+   "sticky-bottom-button"
+  ],
+  "vsNote": {
+   "sticky-bottom-button": "구석에 동그랗게 떠 있으면 플로팅 버튼, 아래를 넓게 차지하면 하단 고정 버튼."
+  },
   "more": "화면 구석에 동그랗게 떠 있는 버튼이에요. FAB라고도 해요. // 스크롤해도 같은 자리에 있어서 \"글쓰기 +\"처럼 자주 쓰는 행동에 좋아요. // 내용을 가리지 않게 위치를 조심해요.",
   "draft": true
  },
@@ -5407,7 +6093,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 175
+    "order": 192
    }
   ],
   "short": "\"시작하기\"처럼 사용자가 꼭 눌러 주길 바라는 핵심 버튼이에요",
@@ -5437,7 +6123,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 176
+    "order": 193
    }
   ],
   "short": "누를 때마다 켜짐과 꺼짐이 번갈아 바뀌는 버튼이에요",
@@ -5447,7 +6133,7 @@
   "related": [
    "button-group",
    "call-to-action",
-   "floating-action-button-fab"
+   "split-button"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -5467,7 +6153,7 @@
    {
     "group": "parts",
     "sub": "버튼",
-    "order": 177
+    "order": 194
    }
   ],
   "short": "관련된 버튼 몇 개를 붙여서 한 묶음으로 둔 거예요",
@@ -5475,8 +6161,9 @@
   "easy": "관련된 버튼 몇 개를 붙여서 한 묶음으로 둔 거예요.",
   "prompt": "왼쪽·가운데·오른쪽 정렬 버튼 세 개를 붙여서 버튼 그룹으로 만들어줘",
   "related": [
+   "split-button",
    "toggle-button",
-   "call-to-action"
+   "like-button"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -5488,6 +6175,183 @@
   "draft": true
  },
  {
+  "id": "split-button",
+  "ko": "분할 버튼",
+  "en": "Split Button",
+  "aliases": [
+   "스플릿 버튼"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "버튼",
+    "order": 195
+   }
+  ],
+  "short": "자주 쓰는 일은 바로 누르고, 옆의 화살표로 다른 방법도 고르는 버튼이에요",
+  "meaning": "바로 실행하는 부분과 다른 선택지를 여는 화살표가 붙어 있는 버튼.",
+  "easy": "자주 쓰는 일은 바로 누르고, 옆의 화살표로 다른 방법도 고르는 버튼이에요.",
+  "prompt": "저장 버튼을 분할 버튼으로 만들어서, 왼쪽을 누르면 바로 저장되고 오른쪽 화살표를 누르면 \"그림으로 저장\"과 \"인쇄하기\"가 나오게 해줘",
+  "related": [
+   "run",
+   "like-button",
+   "button-group"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "split-button"
+   }
+  },
+  "tryIt": true,
+  "more": "버튼 하나가 둘로 나뉘어서, 왼쪽은 바로 실행되고 오른쪽 화살표는 다른 선택지를 펼쳐 줘요. // \"저장\" 옆 화살표를 누르면 \"다른 이름으로 저장\"이 나오는 식이에요. // 자주 쓰는 일 하나와 가끔 쓰는 일 몇 개가 있을 때 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "like-button",
+  "ko": "좋아요 버튼",
+  "en": "Like Button",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "버튼",
+    "order": 196
+   }
+  ],
+  "short": "마음에 든다고 표시하는 하트나 엄지 모양 버튼이에요",
+  "meaning": "마음에 든다는 표시를 남기는 하트나 엄지 모양 버튼.",
+  "easy": "마음에 든다고 표시하는 하트나 엄지 모양 버튼이에요.",
+  "prompt": "친구 작품 아래에 하트 모양 좋아요 버튼을 넣고, 누르면 색이 차면서 숫자가 1 올라가게 해줘",
+  "related": [
+   "split-button",
+   "wishlist-button",
+   "button-group"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "like-button"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "bookmark"
+  ],
+  "vsNote": {
+   "bookmark": "좋아요는 마음에 든다는 표현, 북마크는 나중에 보려는 나만의 저장."
+  },
+  "more": "마음에 든다고 표시하는 하트나 엄지 모양 버튼이에요. // 누르면 색이 차고 숫자가 1 올라가고, 다시 누르면 취소돼요. // 교실에서는 숫자를 비교하게 될 수 있으니, 개수를 숨기는 것도 좋은 방법이에요.",
+  "draft": true
+ },
+ {
+  "id": "bookmark",
+  "ko": "북마크",
+  "en": "Bookmark",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "버튼",
+    "order": 197
+   }
+  ],
+  "short": "나중에 다시 보려고 책갈피를 꽂아 두는 버튼이에요",
+  "meaning": "나중에 다시 보려고 표시해 두는 책갈피 모양 버튼.",
+  "easy": "나중에 다시 보려고 책갈피를 꽂아 두는 버튼이에요.",
+  "prompt": "용어 카드 오른쪽 위에 북마크 버튼을 넣고, 저장한 카드만 모아 보는 화면도 만들어줘",
+  "related": [
+   "wishlist-button",
+   "sticky-bottom-button",
+   "split-button"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "bookmark"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "like-button"
+  ],
+  "vsNote": {
+   "like-button": "좋아요는 마음에 든다는 표현, 북마크는 나중에 보려는 나만의 저장."
+  },
+  "more": "나중에 다시 보려고 책갈피를 꽂아 두는 버튼이에요. // 좋아요는 \"마음에 들어요\"라는 표현이고, 북마크는 나만 보는 저장이에요. // 모아 둔 것을 다시 볼 수 있는 화면도 같이 있어야 쓸모가 있어요.",
+  "draft": true
+ },
+ {
+  "id": "wishlist-button",
+  "ko": "찜 버튼",
+  "en": "Wishlist Button",
+  "aliases": [
+   "위시리스트"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "버튼",
+    "order": 198
+   }
+  ],
+  "short": "갖고 싶은 것, 하고 싶은 것을 골라 모아 두는 하트 버튼이에요",
+  "meaning": "갖고 싶거나 하고 싶은 것을 골라 모아 두는 하트 모양 버튼.",
+  "easy": "갖고 싶은 것, 하고 싶은 것을 골라 모아 두는 하트 버튼이에요.",
+  "prompt": "체험 활동 카드마다 찜 버튼을 넣고, 누르면 '내가 고른 활동' 목록에 담기게 해줘",
+  "related": [
+   "sticky-bottom-button",
+   "bookmark",
+   "like-button"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "wishlist-button"
+   }
+  },
+  "tryIt": true,
+  "more": "갖고 싶은 것, 하고 싶은 것을 골라 모아 두는 하트 버튼이에요. 쇼핑 앱에서 자주 봐요. // 모양은 좋아요와 비슷하지만, 누르면 내 찜 목록에 담겨요. // 책 고르기, 체험 활동 고르기에도 쓸 수 있어요.",
+  "draft": true
+ },
+ {
+  "id": "sticky-bottom-button",
+  "ko": "하단 고정 버튼",
+  "en": "Sticky Bottom Button",
+  "aliases": [
+   "하단 고정"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "버튼",
+    "order": 199
+   }
+  ],
+  "short": "스크롤해도 화면 맨 아래에 늘 붙어 있는 넓은 버튼이에요",
+  "meaning": "스크롤해도 화면 맨 아래에 늘 붙어 있는 넓은 버튼.",
+  "easy": "스크롤해도 화면 맨 아래에 늘 붙어 있는 넓은 버튼이에요.",
+  "prompt": "안내문을 스크롤해도 '신청하기'가 화면 아래에 늘 보이게 하단 고정 버튼으로 만들어줘",
+  "related": [
+   "wishlist-button",
+   "bookmark"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "sticky-bottom-button"
+   }
+  },
+  "vs": [
+   "floating-action-button-fab"
+  ],
+  "vsNote": {
+   "floating-action-button-fab": "구석에 동그랗게 떠 있으면 플로팅 버튼, 아래를 넓게 차지하면 하단 고정 버튼."
+  },
+  "more": "스크롤해도 화면 맨 아래에 늘 붙어 있는 넓은 버튼이에요. '다음'이나 '신청하기'에 많이 써요. // 플로팅 버튼은 구석에 동그랗게 떠 있고, 하단 고정 버튼은 아래를 넓게 차지해요. // 마지막 내용이 버튼에 가리지 않게 아래쪽 여백을 줘요.",
+  "draft": true
+ },
+ {
   "id": "hamburger-menu",
   "ko": "햄버거",
   "en": "Hamburger Menu",
@@ -5496,7 +6360,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 178
+    "order": 200
    }
   ],
   "short": "가로줄 세 개(☰) 메뉴 버튼이에요",
@@ -5526,7 +6390,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 179
+    "order": 201
    }
   ],
   "short": "세로 점 세 개(⋮) 버튼이에요",
@@ -5556,7 +6420,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 180
+    "order": 202
    }
   ],
   "short": "가로 점 세 개(⋯) 버튼이에요",
@@ -5586,7 +6450,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 181
+    "order": 203
    }
   ],
   "short": "점 9개가 바둑판처럼 놓인 버튼이에요",
@@ -5616,7 +6480,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 182
+    "order": 204
    }
   ],
   "short": "작은 네모 9개가 바둑판처럼 놓인 메뉴 버튼이에요",
@@ -5646,7 +6510,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 183
+    "order": 205
    }
   ],
   "short": "길이가 점점 짧아지는 가로줄 버튼이에요",
@@ -5676,7 +6540,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 184
+    "order": 206
    }
   ],
   "short": "길이가 서로 다른 가로줄로 만든 햄버거 버튼의 변형이에요",
@@ -5706,7 +6570,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 185
+    "order": 207
    }
   ],
   "short": "줄이 계단처럼 한 칸씩 어긋난 메뉴 버튼이에요",
@@ -5736,7 +6600,7 @@
    {
     "group": "parts",
     "sub": "메뉴 버튼 모양",
-    "order": 186
+    "order": 208
    }
   ],
   "short": "조절 손잡이 모양의 버튼이에요",
@@ -5761,12 +6625,14 @@
   "id": "header",
   "ko": "헤더",
   "en": "Header",
-  "aliases": [],
+  "aliases": [
+   "상단 바"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 187
+    "order": 209
    }
   ],
   "short": "화면 맨 위 띠예요",
@@ -5783,6 +6649,12 @@
     "variant": "header"
    }
   },
+  "vs": [
+   "tab-bar"
+  ],
+  "vsNote": {
+   "tab-bar": "헤더(상단 바)는 위에서 지금 화면의 이름을, 탭 바는 아래에서 갈 곳을 보여 줌."
+  },
   "more": "화면 맨 위의 띠예요. 로고, 사이트 이름, 메뉴, 로그인 버튼이 들어가요. // 어느 화면에서나 같은 모양으로 있어서 \"여기는 어느 사이트\"인지 알려 줘요. // 스크롤해도 위에 붙어 있게(스티키) 만들기도 해요.",
   "draft": true
  },
@@ -5795,7 +6667,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 188
+    "order": 210
    }
   ],
   "short": "화면 맨 아래 띠예요",
@@ -5825,7 +6697,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 189
+    "order": 211
    }
   ],
   "short": "주요 메뉴를 가로로 늘어놓은 막대예요",
@@ -5855,7 +6727,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 190
+    "order": 212
    }
   ],
   "short": "휴대폰 화면 맨 아래 아이콘 메뉴 막대예요",
@@ -5873,6 +6745,12 @@
     "variant": "tab-bar"
    }
   },
+  "vs": [
+   "header"
+  ],
+  "vsNote": {
+   "header": "헤더(상단 바)는 위에서 지금 화면의 이름을, 탭 바는 아래에서 갈 곳을 보여 줌."
+  },
   "more": "휴대폰 화면 맨 아래에 있는 아이콘 메뉴 막대예요. // 홈, 검색, 알림, 내 정보처럼 3~5개의 가장 중요한 곳으로 엄지로 바로 갈 수 있어요. // 아이콘 아래에 짧은 이름을 같이 쓰면 더 알기 쉬워요.",
   "draft": true
  },
@@ -5885,7 +6763,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 191
+    "order": 213
    }
   ],
   "short": "공책 색인표처럼 이름표를 눌러 같은 자리의 내용을 바꿔 보는 부품이에요",
@@ -5922,7 +6800,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 192
+    "order": 214
    }
   ],
   "short": "서랍처럼 화면 옆에서 스르륵 나오는 메뉴판이에요",
@@ -5947,12 +6825,14 @@
   "id": "dropdown-menu",
   "ko": "드롭다운 메뉴",
   "en": "Dropdown Menu",
-  "aliases": [],
+  "aliases": [
+   "드롭다운"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 193
+    "order": 215
    }
   ],
   "short": "버튼을 누르면 아래로 펼쳐지는 메뉴 목록이에요",
@@ -5970,6 +6850,13 @@
     "variant": "dropdown-menu"
    }
   },
+  "tryIt": true,
+  "vs": [
+   "picker"
+  ],
+  "vsNote": {
+   "picker": "드롭다운은 눌러서 펼친 목록에서 고르기, 피커는 휠을 굴려 고르기."
+  },
   "more": "버튼을 누르면 아래로 펼쳐지는 메뉴 목록이에요. // 자리를 적게 차지하면서 여러 메뉴를 담을 수 있어요. // 메뉴 바깥을 누르거나 Esc를 누르면 닫히게 해요.",
   "draft": true
  },
@@ -5982,7 +6869,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 194
+    "order": 216
    }
   ],
   "short": "오른쪽 클릭이나 길게 누르면 그 자리에 뜨는 메뉴예요",
@@ -6012,7 +6899,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 195
+    "order": 217
    }
   ],
   "short": "\"홈 > 수업자료 > 국어\"처럼 지금 어디 있는지 지나온 길을 보여 주는 표시예요",
@@ -6037,12 +6924,14 @@
   "id": "pagination",
   "ko": "페이지네이션",
   "en": "Pagination",
-  "aliases": [],
+  "aliases": [
+   "페이징"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 196
+    "order": 218
    }
   ],
   "short": "1, 2, 3 번호를 눌러 쪽을 넘기는 부품이에요",
@@ -6060,6 +6949,7 @@
     "variant": "pagination"
    }
   },
+  "tryIt": true,
   "vs": [
    "infinite-scroll"
   ],
@@ -6078,7 +6968,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 197
+    "order": 219
    }
   ],
   "short": "이전 화면으로 돌아가는 버튼이에요",
@@ -6108,7 +6998,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 198
+    "order": 220
    }
   ],
   "short": "누르면 화면 맨 위로 슝 올라가는 버튼이에요",
@@ -6118,7 +7008,7 @@
   "related": [
    "link",
    "back-button",
-   "pagination"
+   "table-of-contents"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -6138,7 +7028,7 @@
    {
     "group": "parts",
     "sub": "이동 부품",
-    "order": 199
+    "order": 221
    }
   ],
   "short": "누르면 다른 곳으로 이동하는 글자예요",
@@ -6146,6 +7036,7 @@
   "easy": "누르면 다른 곳으로 이동하는 글자예요. 보통 파란색이나 밑줄이 있어요.",
   "prompt": "출처 글자는 밑줄 있는 파란 링크로 만들어, 누르면 새 탭에서 열리게 해줘",
   "related": [
+   "table-of-contents",
    "back-to-top",
    "back-button"
   ],
@@ -6159,6 +7050,35 @@
   "draft": true
  },
  {
+  "id": "table-of-contents",
+  "ko": "목차",
+  "en": "Table of Contents",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "이동 부품",
+    "order": 222
+   }
+  ],
+  "short": "긴 글의 제목을 모아 둔 목록이에요",
+  "meaning": "긴 글의 제목들을 모아 놓고, 누르면 그 자리로 이동하는 목록.",
+  "easy": "긴 글의 제목을 모아 둔 목록이에요. 누르면 그 부분으로 바로 가요.",
+  "prompt": "긴 안내문 왼쪽에 제목만 모은 목차를 붙이고, 누르면 그 부분으로 스크롤되면서 지금 읽는 제목이 파랗게 표시되게 해줘",
+  "related": [
+   "link",
+   "back-to-top"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "table-of-contents"
+   }
+  },
+  "more": "긴 글의 제목을 모아 둔 목록이에요. 누르면 그 부분으로 바로 가요. // 책 맨 앞의 차례와 같아요. // 화면 옆에 붙여 두고 지금 읽는 부분을 색으로 표시하면, 어디쯤 읽고 있는지도 알 수 있어요.",
+  "draft": true
+ },
+ {
   "id": "avatar-group",
   "ko": "아바타 그룹",
   "en": "Avatar Group",
@@ -6167,7 +7087,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 200
+    "order": 223
    }
   ],
   "short": "여러 사람의 프로필 사진을 살짝 겹쳐 나란히 보여 주는 거예요",
@@ -6196,7 +7116,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 201
+    "order": 224
    }
   ],
   "short": "사진, 제목, 짧은 설명을 한 상자에 담은 단위예요",
@@ -6226,7 +7146,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 202
+    "order": 225
    }
   ],
   "short": "항목을 한 줄씩 위에서 아래로 늘어놓은 목록이에요",
@@ -6256,7 +7176,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 203
+    "order": 226
    }
   ],
   "short": "가로줄(행)과 세로줄(열)로 정리한 정보예요",
@@ -6286,7 +7206,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 204
+    "order": 227
    }
   ],
   "short": "제목을 누르면 아래 내용이 펼쳐지고 다시 누르면 접히는 부품이에요",
@@ -6305,6 +7225,12 @@
    }
   },
   "tryIt": true,
+  "vs": [
+   "load-more"
+  ],
+  "vsNote": {
+   "load-more": "제목을 눌러 펼치고 다시 접으면 아코디언, 다음 내용을 이어서 불러오면 더보기."
+  },
   "more": "제목을 누르면 아래 내용이 펼쳐지고, 다시 누르면 접히는 부품이에요. // 악기 아코디언처럼 접었다 폈다 해요. // 자주 묻는 질문처럼 제목만 먼저 보고 필요한 것만 열어 볼 때 좋아요.",
   "draft": true
  },
@@ -6317,7 +7243,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 205
+    "order": 228
    }
   ],
   "short": "옆으로 넘겨 보는 슬라이드 묶음이에요",
@@ -6335,6 +7261,12 @@
     "variant": "carousel"
    }
   },
+  "vs": [
+   "horizontal-scroll"
+  ],
+  "vsNote": {
+   "horizontal-scroll": "한 장씩 딱 멈추며 넘기면 캐러셀, 원하는 만큼 자유롭게 밀면 가로 스크롤."
+  },
   "more": "옆으로 넘겨 보는 슬라이드 묶음이에요. 회전목마처럼 돌아가요. // 좁은 자리에 여러 장의 사진이나 소식을 담을 수 있어요. // 자동으로 넘어가면 읽기 전에 넘어갈 수 있어서, 멈춤 버튼이나 직접 넘기기가 좋아요.",
   "draft": true
  },
@@ -6347,7 +7279,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 206
+    "order": 229
    }
   ],
   "short": "고르거나 걸러 볼 때 누르는 작은 알약 모양 버튼이에요",
@@ -6365,6 +7297,7 @@
     "variant": "chip"
    }
   },
+  "tryIt": true,
   "vs": [
    "badge"
   ],
@@ -6383,7 +7316,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 207
+    "order": 230
    }
   ],
   "short": "\"국어\", \"3학년\"처럼 분류를 붙이는 작은 글자 상자예요",
@@ -6413,7 +7346,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 208
+    "order": 231
    }
   ],
   "short": "사용자 사진이나 이름 첫 글자를 담은 동그라미예요",
@@ -6443,7 +7376,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 209
+    "order": 232
    }
   ],
   "short": "큰 사진이나 영상을 작게 줄인 미리보기 그림이에요",
@@ -6473,7 +7406,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 210
+    "order": 233
    }
   ],
   "short": "아래로 내리면 내용이 끝없이 이어서 나오는 방식이에요",
@@ -6483,7 +7416,7 @@
   "related": [
    "load-more",
    "thumbnail",
-   "avatar"
+   "chat-bubble"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -6509,7 +7442,7 @@
    {
     "group": "parts",
     "sub": "콘텐츠 담기",
-    "order": 211
+    "order": 234
    }
   ],
   "short": "버튼을 눌러야 다음 내용을 더 불러오는 방식이에요",
@@ -6517,8 +7450,9 @@
   "easy": "버튼을 눌러야 다음 내용을 더 불러오는 방식이에요.",
   "prompt": "처음엔 10개만 보여 주고, 아래 더보기 버튼을 누르면 10개씩 더 나오게 해줘",
   "related": [
+   "chat-bubble",
    "infinite-scroll",
-   "thumbnail"
+   "horizontal-scroll"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -6526,7 +7460,80 @@
     "variant": "load-more"
    }
   },
+  "tryIt": true,
+  "vs": [
+   "accordion"
+  ],
+  "vsNote": {
+   "accordion": "제목을 눌러 펼치고 다시 접으면 아코디언, 다음 내용을 이어서 불러오면 더보기."
+  },
   "more": "처음엔 일부만 보여 주고, 버튼을 눌러야 다음 내용을 더 불러오는 방식이에요. // 무한 스크롤과 달리 사용자가 원할 때만 더 볼 수 있어요. // \"더보기 (12개 남음)\"처럼 얼마나 남았는지 알려 주면 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "chat-bubble",
+  "ko": "말풍선",
+  "en": "Chat Bubble",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "콘텐츠 담기",
+    "order": 235
+   }
+  ],
+  "short": "대화 한 마디를 담는 둥근 상자예요",
+  "meaning": "대화 내용을 담는 둥근 상자. 보낸 사람에 따라 왼쪽·오른쪽으로 나뉨.",
+  "easy": "대화 한 마디를 담는 둥근 상자예요. 내 말은 오른쪽, 상대 말은 왼쪽에 보여요.",
+  "prompt": "이야기 속 두 친구의 대화를 말풍선으로 보여 주고, 누를 때마다 다음 말이 하나씩 나오게 해줘",
+  "related": [
+   "horizontal-scroll",
+   "load-more",
+   "infinite-scroll"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "chat-bubble"
+   }
+  },
+  "more": "대화 한 마디를 담는 둥근 상자예요. 카톡 대화창을 떠올리면 돼요. // 보통 내 말은 오른쪽에 색을 넣고, 상대 말은 왼쪽에 회색으로 보여 줘요. // 역할극이나 이야기 속 인물의 대화를 보여 줄 때도 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "horizontal-scroll",
+  "ko": "가로 스크롤",
+  "en": "Horizontal Scroll",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "콘텐츠 담기",
+    "order": 236
+   }
+  ],
+  "short": "카드를 옆으로 쭉 밀어서 보는 줄이에요",
+  "meaning": "내용을 옆으로 자유롭게 밀어서 보는 줄.",
+  "easy": "카드를 옆으로 쭉 밀어서 보는 줄이에요.",
+  "prompt": "추천 책 카드를 한 줄로 놓고 옆으로 밀어서 보는 가로 스크롤로 만들어줘",
+  "related": [
+   "chat-bubble",
+   "load-more"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "horizontal-scroll"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "carousel"
+  ],
+  "vsNote": {
+   "carousel": "한 장씩 딱 멈추며 넘기면 캐러셀, 원하는 만큼 자유롭게 밀면 가로 스크롤."
+  },
+  "more": "카드를 옆으로 쭉 밀어서 보는 줄이에요. // 캐러셀은 한 장씩 딱딱 멈추고 점으로 위치를 알려 주는데, 가로 스크롤은 원하는 만큼 자유롭게 밀어요. // 마지막 카드를 살짝 잘라 보여 주면 옆에 더 있다는 걸 알 수 있어요.",
   "draft": true
  },
  {
@@ -6538,7 +7545,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 212
+    "order": 237
    }
   ],
   "short": "여러 사진을 바둑판처럼 모아 보여 주는 거예요",
@@ -6567,7 +7574,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 213
+    "order": 238
    }
   ],
   "short": "사진을 누르면 뒤를 어둡게 하고 크게 띄워 보여 주는 창이에요",
@@ -6597,7 +7604,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 214
+    "order": 239
    }
   ],
   "short": "재생, 멈춤, 진행 바, 소리 버튼이 있는 영상 상자예요",
@@ -6627,7 +7634,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 215
+    "order": 240
    }
   ],
   "short": "소리를 재생하는 부품이에요",
@@ -6657,7 +7664,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 216
+    "order": 241
    }
   ],
   "short": "유튜브 영상이나 지도를 내 화면 안에 끼워 넣는 거예요",
@@ -6687,7 +7694,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 217
+    "order": 242
    }
   ],
   "short": "위치를 핀으로 찍어 보여 주는 부품이에요",
@@ -6697,7 +7704,7 @@
   "related": [
    "icon",
    "embed",
-   "audio-player"
+   "text-to-speech"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -6717,7 +7724,7 @@
    {
     "group": "parts",
     "sub": "미디어",
-    "order": 218
+    "order": 243
    }
   ],
   "short": "뜻을 작은 그림으로 줄여 나타낸 기호예요",
@@ -6725,6 +7732,7 @@
   "easy": "뜻을 작은 그림으로 줄여 나타낸 기호예요. 돋보기가 검색인 것처럼요.",
   "prompt": "메뉴마다 글자 왼쪽에 뜻이 통하는 Lucide 아이콘을 넣어줘",
   "related": [
+   "text-to-speech",
    "map",
    "embed"
   ],
@@ -6738,6 +7746,38 @@
   "draft": true
  },
  {
+  "id": "text-to-speech",
+  "ko": "글자 읽어 주기",
+  "en": "Text to Speech",
+  "aliases": [
+   "TTS",
+   "음성 합성"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "미디어",
+    "order": 244
+   }
+  ],
+  "short": "화면에 있는 글을 컴퓨터 목소리로 읽어 주는 기능이에요",
+  "meaning": "화면의 글을 컴퓨터 목소리로 읽어 주는 기능.",
+  "easy": "화면에 있는 글을 컴퓨터 목소리로 읽어 주는 기능이에요.",
+  "prompt": "문장 옆에 스피커 버튼을 넣고, 누르면 천천히 소리 내어 글자 읽어 주기를 하면서 지금 읽는 낱말을 파랗게 표시해줘",
+  "related": [
+   "icon",
+   "map"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "text-to-speech"
+   }
+  },
+  "more": "화면에 있는 글을 컴퓨터 목소리로 읽어 주는 기능이에요. 영어 앞 글자를 따서 TTS라고도 해요. // 글 읽기가 어려운 학생도 귀로 듣고 이해할 수 있어요. // 읽는 속도를 고르게 하고, 지금 읽는 낱말을 색으로 표시하면 더 도움이 돼요.",
+  "draft": true
+ },
+ {
   "id": "bar-chart",
   "ko": "막대그래프",
   "en": "Bar Chart",
@@ -6746,7 +7786,7 @@
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 219
+    "order": 245
    }
   ],
   "short": "막대 길이로 양을 비교하는 그래프예요",
@@ -6770,12 +7810,14 @@
   "id": "line-chart",
   "ko": "꺾은선그래프",
   "en": "Line Chart",
-  "aliases": [],
+  "aliases": [
+   "선 그래프"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 220
+    "order": 246
    }
   ],
   "short": "시간에 따라 어떻게 변했는지 선으로 이어 보여 주는 그래프예요",
@@ -6800,12 +7842,14 @@
   "id": "pie-donut-chart",
   "ko": "원그래프",
   "en": "Pie / Donut Chart",
-  "aliases": [],
+  "aliases": [
+   "도넛 차트"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 221
+    "order": 247
    }
   ],
   "short": "전체를 피자 조각처럼 나눠 비율을 보여 주는 그래프예요",
@@ -6830,12 +7874,14 @@
   "id": "stat-card",
   "ko": "통계 카드",
   "en": "Stat Card",
-  "aliases": [],
+  "aliases": [
+   "KPI 카드"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 222
+    "order": 248
    }
   ],
   "short": "큰 숫자 하나와 짧은 설명을 담은 카드예요",
@@ -6865,7 +7911,7 @@
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 223
+    "order": 249
    }
   ],
   "short": "일이 일어난 순서를 선 위에 차례로 늘어놓은 거예요",
@@ -6895,7 +7941,7 @@
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 224
+    "order": 250
    }
   ],
   "short": "할 일·하는 중·끝남 칸 사이로 카드를 옮기며 일을 관리하는 판이에요",
@@ -6925,7 +7971,7 @@
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 225
+    "order": 251
    }
   ],
   "short": "폴더처럼 눌러서 아래 단계를 펼쳐 보는 목록이에요",
@@ -6935,7 +7981,7 @@
   "related": [
    "heatmap",
    "kanban-board",
-   "timeline"
+   "gauge"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -6955,7 +8001,7 @@
    {
     "group": "parts",
     "sub": "데이터 보여주기",
-    "order": 226
+    "order": 252
    }
   ],
   "short": "값이 클수록 진한 색으로 칸을 칠한 표예요",
@@ -6963,8 +8009,9 @@
   "easy": "값이 클수록 진한 색으로 칸을 칠한 표예요. 잔디 심기 달력처럼요.",
   "prompt": "한 달 출석 기록을 달력 칸의 색 진하기로 보여 주는 히트맵으로 만들어줘",
   "related": [
+   "gauge",
    "tree-view",
-   "kanban-board"
+   "sparkline"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -6973,6 +8020,95 @@
    }
   },
   "more": "값이 클수록 진한 색으로 칸을 칠한 표예요. // 깃허브의 잔디 심기 달력처럼, 어느 날 많이 했는지 색 진하기로 바로 보여요. // 독서 기록, 출석 기록을 보여 주면 동기 부여가 돼요.",
+  "draft": true
+ },
+ {
+  "id": "gauge",
+  "ko": "게이지",
+  "en": "Gauge",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "데이터 보여주기",
+    "order": 253
+   }
+  ],
+  "short": "자동차 계기판처럼 바늘이나 반원으로 지금 값이 어느 정도인지 보여 줘요",
+  "meaning": "자동차 계기판처럼 반원 눈금으로 지금 값이 어느 정도인지 보여 주는 그림.",
+  "easy": "자동차 계기판처럼 바늘이나 반원으로 지금 값이 어느 정도인지 보여 줘요.",
+  "prompt": "교실 소음 크기를 반원 모양 게이지로 보여 주고, 시끄러울수록 바늘이 오른쪽으로 움직이게 해줘",
+  "related": [
+   "sparkline",
+   "heatmap",
+   "stacked-bar-chart"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "gauge"
+   }
+  },
+  "more": "자동차 계기판처럼 바늘이나 반원으로 지금 값이 어느 정도인지 보여 줘요. // 숫자만 볼 때보다 \"거의 다 찼다\", \"아직 낮다\"를 한눈에 느낄 수 있어요. // 교실 소음 정도나 목표 달성률처럼 값이 하나일 때 잘 어울려요.",
+  "draft": true
+ },
+ {
+  "id": "sparkline",
+  "ko": "스파크라인",
+  "en": "Sparkline",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "데이터 보여주기",
+    "order": 254
+   }
+  ],
+  "short": "글자 옆에 쏙 들어가는 아주 작은 선 그래프예요",
+  "meaning": "축과 숫자 없이 흐름만 보여 주는 아주 작은 선 그래프.",
+  "easy": "글자 옆에 쏙 들어가는 아주 작은 선 그래프예요.",
+  "prompt": "통계 카드의 숫자 아래에 지난 7일 흐름을 보여 주는 작은 스파크라인을 넣어줘",
+  "related": [
+   "stacked-bar-chart",
+   "gauge",
+   "heatmap"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "sparkline"
+   }
+  },
+  "more": "글자 옆에 쏙 들어가는 아주 작은 선 그래프예요. 눈금도 숫자도 없이 오르내리는 흐름만 보여 줘요. // 표의 한 칸이나 통계 카드 안에 넣어 \"요즘 늘고 있네\"를 한눈에 알게 해요. // 정확한 값을 읽어야 하면 보통 그래프를 써요.",
+  "draft": true
+ },
+ {
+  "id": "stacked-bar-chart",
+  "ko": "누적 막대",
+  "en": "Stacked Bar Chart",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "데이터 보여주기",
+    "order": 255
+   }
+  ],
+  "short": "막대 하나에 여러 조각을 쌓아서 전체와 속 내용을 같이 보여 주는 그래프예요",
+  "meaning": "막대 하나를 여러 조각으로 쌓아 전체와 구성을 함께 보여 주는 그래프.",
+  "easy": "막대 하나에 여러 조각을 쌓아서 전체와 속 내용을 같이 보여 주는 그래프예요.",
+  "prompt": "반별로 읽은 책 수를 책 종류마다 조각을 나눠 누적 막대 그래프로 보여줘",
+  "related": [
+   "sparkline",
+   "gauge"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "stacked-bar-chart"
+   }
+  },
+  "more": "막대 하나에 여러 조각을 쌓아서 전체와 속 내용을 같이 보여 주는 그래프예요. 블록 쌓기 같아요. // 반마다 읽은 책 수를 동화, 과학, 역사로 나눠 쌓으면 전체 권수와 종류를 함께 볼 수 있어요. // 조각이 네댓 개를 넘으면 알아보기 어려워요.",
   "draft": true
  },
  {
@@ -6986,12 +8122,12 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 227
+    "order": 256
    },
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 311
+    "order": 369
    }
   ],
   "short": "얼마나 진행됐는지 막대가 차오르며 보여 주는 표시예요",
@@ -6999,7 +8135,6 @@
   "easy": "얼마나 진행됐는지 막대가 차오르며 보여 주는 표시예요.",
   "prompt": "문제를 풀 때마다 화면 위의 프로그레스 바가 한 칸씩 차오르게 해줘",
   "related": [
-   "step-indicator",
    "page-indicator"
   ],
   "anim": {
@@ -7007,6 +8142,12 @@
    "params": {
     "variant": "progress-bar"
    }
+  },
+  "vs": [
+   "step-indicator"
+  ],
+  "vsNote": {
+   "step-indicator": "얼마나 찼는지 보여 주면 프로그레스 바, 몇 번째 단계인지 보여 주면 스텝 인디케이터."
   },
   "more": "일이 얼마나 진행됐는지 막대가 차오르며 보여 주는 표시예요. 진행 바라고도 해요. // 파일 올리기, 문제 풀이 진행처럼 끝까지 얼마나 남았는지 알려 줘요. // 퍼센트 숫자를 같이 보여 주면 더 정확해요.",
   "draft": true
@@ -7022,12 +8163,12 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 228
+    "order": 257
    },
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 313
+    "order": 371
    }
   ],
   "short": "여러 단계 중 지금 몇 번째 단계인지 점과 선으로 보여 주는 표시예요",
@@ -7036,7 +8177,6 @@
   "prompt": "가입 화면 위에 '1 정보 → 2 확인 → 3 완료'를 보여 주는 스텝 인디케이터를 넣어줘",
   "related": [
    "page-indicator",
-   "progress-bar",
    "story-progress-bar"
   ],
   "anim": {
@@ -7044,6 +8184,12 @@
    "params": {
     "variant": "step-indicator"
    }
+  },
+  "vs": [
+   "progress-bar"
+  ],
+  "vsNote": {
+   "progress-bar": "얼마나 찼는지 보여 주면 프로그레스 바, 몇 번째 단계인지 보여 주면 스텝 인디케이터."
   },
   "more": "여러 단계 중 지금 몇 번째 단계인지 점과 선으로 보여 주는 표시예요. // \"1 정보 입력 → 2 확인 → 3 완료\"처럼 앞으로 몇 단계 남았는지 알려 줘요. // 끝난 단계는 체크로 바꿔 보여 주면 좋아요.",
   "draft": true
@@ -7057,7 +8203,7 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 229
+    "order": 258
    }
   ],
   "short": "넘기는 화면에서 지금 몇 번째 장인지 점으로 보여 주는 표시예요",
@@ -7087,7 +8233,7 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 230
+    "order": 259
    }
   ],
   "short": "인스타 스토리처럼 맨 위 막대가 차례로 차오르며 진행을 보여 줘요",
@@ -7117,7 +8263,7 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 231
+    "order": 260
    }
   ],
   "short": "긴 글을 얼마나 읽었는지 화면 맨 위 막대로 보여 줘요",
@@ -7144,18 +8290,19 @@
   "en": "Circular Progress Indicator",
   "aliases": [
    "프로그레스 바 서큘러",
+   "원형 진행",
    "진행 링"
   ],
   "groups": [
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 232
+    "order": 261
    },
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 312
+    "order": 370
    }
   ],
   "short": "동그라미 선이 차오르며 진행 정도를 보여 주는 표시예요",
@@ -7185,7 +8332,7 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 233
+    "order": 262
    }
   ],
   "short": "비밀번호가 약한지 강한지 칸이 채워지며 알려 주는 표시예요",
@@ -7215,7 +8362,7 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 234
+    "order": 263
    }
   ],
   "short": "지금 고른 탭 아래 밑줄이 따라다니며 알려 주는 표시예요",
@@ -7225,7 +8372,7 @@
   "related": [
    "home-indicator",
    "strength-indicator",
-   "circular-progress-indicator"
+   "indicator"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -7245,7 +8392,7 @@
    {
     "group": "parts",
     "sub": "인디케이터",
-    "order": 235
+    "order": 264
    }
   ],
   "short": "아이폰 화면 맨 아래 가로 막대예요",
@@ -7253,8 +8400,9 @@
   "easy": "아이폰 화면 맨 아래 가로 막대예요. 밀어 올리면 홈으로 가요.",
   "prompt": "화면 맨 아래 버튼이 아이폰 홈 인디케이터에 가리지 않게 아래 여백을 띄워줘",
   "related": [
+   "indicator",
    "tab-indicator",
-   "strength-indicator"
+   "typing-indicator"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -7266,6 +8414,38 @@
   "draft": true
  },
  {
+  "id": "indicator",
+  "ko": "인디케이터",
+  "en": "Indicator",
+  "aliases": [
+   "표시기"
+  ],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "인디케이터",
+    "order": 265
+   }
+  ],
+  "short": "\"지금 여기예요\", \"이만큼 됐어요\"를 알려 주는 작은 표시를 모두 부르는 말이에요",
+  "meaning": "지금 상태나 위치를 알려 주는 작은 표시를 모두 부르는 말.",
+  "easy": "\"지금 여기예요\", \"이만큼 됐어요\"를 알려 주는 작은 표시를 모두 부르는 말이에요.",
+  "prompt": "지금 몇 번째 문제인지 알 수 있게 화면 위에 작은 점으로 된 인디케이터를 넣어줘",
+  "related": [
+   "state",
+   "typing-indicator",
+   "home-indicator"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "indicator"
+   }
+  },
+  "more": "\"지금 여기예요\", \"이만큼 됐어요\"를 알려 주는 작은 표시를 모두 부르는 말이에요. 우리말로 하면 '표시기'예요. // 엘리베이터의 층수 불빛, 자동차의 기름 눈금, 휴대폰의 배터리 그림이 모두 인디케이터예요. // 앞에 붙는 말로 무엇을 알려 주는지 구분해요. 페이지 인디케이터는 몇 번째 장인지, 스텝 인디케이터는 몇 단계인지, 강도 표시기는 얼마나 센지를 알려 줘요.",
+  "draft": true
+ },
+ {
   "id": "star-rating",
   "ko": "별점",
   "en": "Star Rating",
@@ -7274,7 +8454,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 236
+    "order": 266
    }
   ],
   "short": "별 다섯 개 중 몇 개를 칠하는지로 점수를 매기는 거예요",
@@ -7305,7 +8485,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 237
+    "order": 267
    }
   ],
   "short": "별을 반 개 단위까지 칠해 4.5점처럼 보여 주는 거예요",
@@ -7335,7 +8515,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 238
+    "order": 268
    }
   ],
   "short": "\"친구에게 추천하고 싶나요?\"를 0~10점 중에 고르게 하는 평가예요",
@@ -7365,7 +8545,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 239
+    "order": 269
    }
   ],
   "short": "웃는 얼굴부터 우는 얼굴까지 표정을 골라 기분을 알려 주는 평가예요",
@@ -7383,6 +8563,7 @@
     "variant": "emoji-rating"
    }
   },
+  "tryIt": true,
   "more": "웃는 얼굴부터 우는 얼굴까지 표정 중에 골라 기분을 알려 주는 평가예요. // 숫자보다 쉽고 직관적이라 어린 학생도 바로 할 수 있어요. // 오늘의 기분, 활동 난이도 묻기에 좋아요.",
   "draft": true
  },
@@ -7395,7 +8576,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 240
+    "order": 270
    }
   ],
   "short": "엄지 위·아래 두 가지로 간단히 평가하는 거예요",
@@ -7413,6 +8594,7 @@
     "variant": "thumbs-up-thumbs-down"
    }
   },
+  "tryIt": true,
   "more": "엄지 위·아래 두 가지로 간단히 평가하는 거예요. // 고민할 필요 없이 한 번에 누를 수 있어서 응답이 많이 모여요. // 자세한 이유가 궁금하면 누른 뒤 짧은 질문을 이어서 물어요.",
   "draft": true
  },
@@ -7425,7 +8607,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 241
+    "order": 271
    }
   ],
   "short": "손잡이를 밀어 점수를 고르는 평가예요",
@@ -7455,7 +8637,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 242
+    "order": 272
    }
   ],
   "short": "평균 점수와 점수별 개수를 막대로 한눈에 보여 주는 거예요",
@@ -7485,7 +8667,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 243
+    "order": 273
    }
   ],
   "short": "\"재미있어요\", \"쉬워요\"처럼 이유를 골라 누르는 평가예요",
@@ -7515,7 +8697,7 @@
    {
     "group": "parts",
     "sub": "평점 UI",
-    "order": 244
+    "order": 274
    }
   ],
   "short": "카드 구석에 \"★ 4.8\"처럼 점수를 작게 붙인 표시예요",
@@ -7545,7 +8727,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 245
+    "order": 275
    }
   ],
   "short": "화면 안에 항상 펼쳐져 있는 달력이에요",
@@ -7575,7 +8757,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 246
+    "order": 276
    }
   ],
   "short": "날짜 칸을 누르면 그 아래에 작게 튀어나오는 달력이에요",
@@ -7607,12 +8789,12 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 360
+    "order": 429
    },
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 247
+    "order": 277
    }
   ],
   "short": "화면 아래에서 쑥 올라오는 판이에요",
@@ -7650,7 +8832,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 248
+    "order": 278
    }
   ],
   "short": "1월부터 12월까지 바둑판으로 보여 주고 달을 고르는 거예요",
@@ -7680,7 +8862,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 249
+    "order": 279
    }
   ],
   "short": "연·월·일을 위아래로 돌려서 고르는 바퀴예요",
@@ -7705,12 +8887,14 @@
   "id": "manual-input",
   "ko": "직접 입력",
   "en": "Manual Input",
-  "aliases": [],
+  "aliases": [
+   "날짜 입력"
+  ],
   "groups": [
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 250
+    "order": 280
    }
   ],
   "short": "날짜를 2026-03-02처럼 직접 타자로 치는 방법이에요",
@@ -7728,6 +8912,12 @@
     "variant": "manual-input"
    }
   },
+  "vs": [
+   "date-picker"
+  ],
+  "vsNote": {
+   "date-picker": "숫자로 날짜를 쳐서 넣으면 직접 입력, 달력에서 누르면 날짜 선택."
+  },
   "more": "날짜를 2026-03-02처럼 직접 타자로 치는 방법이에요. // 이미 날짜를 알고 있다면 고르는 것보다 빠를 수 있어요. // 형식을 예시로 보여 주고, 잘못 쓰면 바로 알려 줘야 해요.",
   "draft": true
  },
@@ -7740,12 +8930,12 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 251
+    "order": 281
    },
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 160.5
+    "order": 177.5
    }
   ],
   "short": "일정을 달력 모양으로 보여 주는 화면이에요",
@@ -7775,7 +8965,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 252
+    "order": 282
    }
   ],
   "short": "날짜 없이 연도와 달만 고르는 거예요",
@@ -7805,7 +8995,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 253
+    "order": 283
    }
   ],
   "short": "달력에서 시작 날과 끝 날을 누르면 그 사이가 칠해지는 거예요",
@@ -7835,12 +9025,12 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 254
+    "order": 284
    },
    {
     "group": "parts",
     "sub": "입력 폼",
-    "order": 161
+    "order": 178
    }
   ],
   "short": "시작 날과 끝 날을 골라 기간을 정하는 거예요",
@@ -7870,7 +9060,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 255
+    "order": 285
    }
   ],
   "short": "숙소에 들어가는 날과 나오는 날을 고르는 달력이에요",
@@ -7900,7 +9090,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 256
+    "order": 286
    }
   ],
   "short": "예약할 수 있는 시간을 버튼으로 늘어놓은 거예요",
@@ -7930,7 +9120,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 257
+    "order": 287
    }
   ],
   "short": "매일, 매주, 매월처럼 일정이 되풀이되는 규칙을 고르는 거예요",
@@ -7960,7 +9150,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 258
+    "order": 288
    }
   ],
   "short": "\"오늘, 내일, 다음 주\"처럼 자주 쓰는 날짜를 한 번에 고르는 기능이에요",
@@ -7990,7 +9180,7 @@
    {
     "group": "parts",
     "sub": "날짜 고르는 UI",
-    "order": 259
+    "order": 289
    }
   ],
   "short": "빠른 선택을 작은 알약 버튼으로 늘어놓은 거예요",
@@ -8020,7 +9210,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 260
+    "order": 290
    }
   ],
   "short": "찾고 싶은 낱말을 쓰는 칸이에요",
@@ -8050,7 +9240,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 261
+    "order": 291
    }
   ],
   "short": "글자를 치는 동안 아래에 추천 낱말이 뜨는 기능이에요",
@@ -8068,6 +9258,13 @@
     "variant": "autocomplete"
    }
   },
+  "tryIt": true,
+  "vs": [
+   "search-suggestions"
+  ],
+  "vsNote": {
+   "search-suggestions": "쓰던 말의 뒤를 채워 주면 자동완성, 관련 있는 다른 말을 권하면 추천 검색어."
+  },
   "more": "글자를 치는 동안 아래에 추천 낱말이 뜨는 기능이에요. // 끝까지 다 치지 않아도 고를 수 있고, 맞춤법이 헷갈려도 찾아 줘요. // 키보드 화살표로도 고를 수 있게 만들면 좋아요.",
   "draft": true
  },
@@ -8080,7 +9277,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 262
+    "order": 292
    }
   ],
   "short": "내가 전에 찾았던 낱말을 다시 보여 주는 거예요",
@@ -8110,7 +9307,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 263
+    "order": 293
    }
   ],
   "short": "다른 사람들이 많이 찾는 낱말을 순위로 보여 주는 거예요",
@@ -8140,7 +9337,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 264
+    "order": 294
    }
   ],
   "short": "조건을 골라 결과를 걸러 보는 기능이에요",
@@ -8170,7 +9367,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 265
+    "order": 295
    }
   ],
   "short": "결과를 최신순, 이름순처럼 순서대로 줄 세우는 기능이에요",
@@ -8200,7 +9397,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 266
+    "order": 296
    }
   ],
   "short": "결과 속에서 내가 친 낱말을 색칠해 보여 주는 거예요",
@@ -8232,12 +9429,12 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 267
+    "order": 297
    },
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 347
+    "order": 416
    }
   ],
   "short": "찾는 게 없을 때 보이는 화면이에요",
@@ -8267,7 +9464,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 268
+    "order": 298
    }
   ],
   "short": "\"전체, 사진, 글\"처럼 무엇을 찾을지 나누는 탭이에요",
@@ -8277,7 +9474,7 @@
   "related": [
    "initial-consonant-search",
    "no-results",
-   "search-term-highlighting"
+   "search-suggestions"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -8297,7 +9494,7 @@
    {
     "group": "parts",
     "sub": "검색 화면",
-    "order": 269
+    "order": 299
    }
   ],
   "short": "\"ㅂㅌㅅㅌ\"처럼 첫소리만 쳐도 '바텀시트'를 찾아 주는 검색이에요",
@@ -8305,6 +9502,7 @@
   "easy": "\"ㅂㅌㅅㅌ\"처럼 첫소리만 쳐도 '바텀시트'를 찾아 주는 검색이에요.",
   "prompt": "검색창에 \"ㅂㅌㅅㅌ\"처럼 초성만 쳐도 '바텀시트'가 나오는 초성 검색을 넣어줘",
   "related": [
+   "search-suggestions",
    "search-scope-tabs",
    "no-results"
   ],
@@ -8314,7 +9512,43 @@
     "variant": "initial-consonant-search"
    }
   },
+  "tryIt": true,
   "more": "\"ㅂㅌㅅㅌ\"처럼 첫소리(초성)만 쳐도 '바텀시트'를 찾아 주는 한글 검색 기능이에요. // 철자가 헷갈리거나 빨리 찾고 싶을 때 편해요. // 이 사전의 검색창에서도 초성으로 찾을 수 있어요.",
+  "draft": true
+ },
+ {
+  "id": "search-suggestions",
+  "ko": "추천 검색어",
+  "en": "Search Suggestions",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "parts",
+    "sub": "검색 화면",
+    "order": 300
+   }
+  ],
+  "short": "\"이런 건 어때요?\" 하고 관련 있는 다른 검색어를 권해 주는 목록이에요",
+  "meaning": "쓰고 있는 말과 관련 있어 보이는 다른 검색어를 권해 주는 목록.",
+  "easy": "\"이런 건 어때요?\" 하고 관련 있는 다른 검색어를 권해 주는 목록이에요.",
+  "prompt": "검색창에 '공룡'을 쓰면 아래에 '화석', '티라노사우루스' 같은 추천 검색어가 칩으로 나오게 해줘",
+  "related": [
+   "initial-consonant-search",
+   "search-scope-tabs"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "search-suggestions"
+   }
+  },
+  "vs": [
+   "autocomplete"
+  ],
+  "vsNote": {
+   "autocomplete": "쓰던 말의 뒤를 채워 주면 자동완성, 관련 있는 다른 말을 권하면 추천 검색어."
+  },
+  "more": "\"이런 건 어때요?\" 하고 관련 있는 다른 검색어를 권해 주는 목록이에요. // 자동완성은 내가 쓰던 말의 뒤를 채워 주고, 추천 검색어는 다른 말까지 제안해요. '캠핑'을 쓰면 '텐트', '랜턴'을 권하는 식이에요. // 무엇을 찾아야 할지 잘 모를 때 도움이 돼요.",
   "draft": true
  },
  {
@@ -8326,7 +9560,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 270
+    "order": 301
    }
   ],
   "short": "천천히 출발해서 점점 빨라지는 움직임이에요",
@@ -8343,6 +9577,7 @@
     "variant": "ease-in"
    }
   },
+  "tryIt": true,
   "more": "처음엔 천천히 출발했다가 점점 빨라지는 움직임이에요. // 정지해 있던 자동차가 출발하는 것과 같아요. // 화면 밖으로 나가는 것(닫히는 창)에 쓰면 자연스러워요.",
   "draft": true
  },
@@ -8355,7 +9590,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 271
+    "order": 302
    }
   ],
   "short": "빠르게 출발해서 천천히 멈추는 움직임이에요",
@@ -8373,6 +9608,7 @@
     "variant": "ease-out"
    }
   },
+  "tryIt": true,
   "more": "빠르게 출발해서 끝에서 천천히 멈추는 움직임이에요. // 브레이크를 밟아 부드럽게 서는 자동차처럼요. // 화면에 들어오는 것(열리는 창, 나타나는 카드)에 가장 많이 써요. 이 사전의 기본 움직임이에요.",
   "draft": true
  },
@@ -8385,7 +9621,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 272
+    "order": 303
    }
   ],
   "short": "용수철처럼 살짝 넘쳤다가 제자리로 돌아오는 움직임이에요",
@@ -8403,6 +9639,7 @@
     "variant": "spring"
    }
   },
+  "tryIt": true,
   "more": "용수철처럼 목표를 살짝 지나쳤다가 제자리로 돌아오며 멈추는 움직임이에요. // 딱딱하지 않고 살아 있는 느낌을 줘요. // 카드 열기, 버튼 누르기처럼 손으로 만지는 반응에 잘 어울려요.",
   "draft": true
  },
@@ -8415,7 +9652,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 273
+    "order": 304
    }
   ],
   "short": "공처럼 통통 튀다가 멈추는 움직임이에요",
@@ -8440,17 +9677,19 @@
   "id": "staggered-entrance",
   "ko": "순차 등장",
   "en": "Staggered Entrance",
-  "aliases": [],
+  "aliases": [
+   "스태거"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 274
+    "order": 305
    },
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 296
+    "order": 350
    }
   ],
   "short": "여러 개가 한꺼번에 말고 하나씩 차례로 나타나는 거예요",
@@ -8480,7 +9719,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 275
+    "order": 306
    }
   ],
   "short": "서서히 나타나거나 서서히 사라지는 거예요",
@@ -8510,7 +9749,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 276
+    "order": 307
    }
   ],
   "short": "한쪽에서 미끄러지듯 들어오거나 나가는 거예요",
@@ -8542,12 +9781,12 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 277
+    "order": 308
    },
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 295
+    "order": 349
    }
   ],
   "short": "누른 것이 그 자리에서 점점 커지며 다음 화면이 되는 거예요",
@@ -8579,12 +9818,12 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 278
+    "order": 309
    },
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 293
+    "order": 347
    }
   ],
   "short": "앞 화면의 그림이 다음 화면의 그림으로 그대로 이어지며 커지는 거예요",
@@ -8614,7 +9853,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 279
+    "order": 310
    }
   ],
   "short": "천천히 출발해서 빨라졌다가 다시 천천히 멈추는 움직임이에요",
@@ -8632,6 +9871,7 @@
     "variant": "ease-in-out"
    }
   },
+  "tryIt": true,
   "more": "천천히 출발해서 가운데서 빨라졌다가, 끝에서 다시 천천히 멈추는 움직임이에요. // 그네가 양 끝에서 느려지는 것처럼 자연스러워요. // 화면 안에서 이쪽에서 저쪽으로 옮겨 가는 움직임에 좋아요.",
   "draft": true
  },
@@ -8644,7 +9884,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 280
+    "order": 311
    }
   ],
   "short": "처음부터 끝까지 똑같은 속도로 움직이는 거예요",
@@ -8662,6 +9902,7 @@
     "variant": "linear"
    }
   },
+  "tryIt": true,
   "more": "처음부터 끝까지 똑같은 속도로 움직이는 거예요. // 에스컬레이터처럼 일정해서, 기계적인 느낌이 나요. // 빙글빙글 도는 로딩 표시나 계속 흐르는 글자에 알맞아요.",
   "draft": true
  },
@@ -8674,7 +9915,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 281
+    "order": 312
    }
   ],
   "short": "움직임이 얼마 동안 이어지는지예요",
@@ -8704,7 +9945,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 282
+    "order": 313
    }
   ],
   "short": "움직이기 전에 기다리는 시간이에요",
@@ -8734,7 +9975,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 283
+    "order": 314
    }
   ],
   "short": "움직임을 계속 되풀이하는 거예요",
@@ -8764,7 +10005,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 284
+    "order": 315
    }
   ],
   "short": "마우스를 올리면 커지거나 색이 바뀌는 반응이에요",
@@ -8794,7 +10035,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 285
+    "order": 316
    }
   ],
   "short": "좋아요 하트가 톡 튀는 것처럼 작은 행동에 붙는 짧은 반응이에요",
@@ -8824,7 +10065,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 286
+    "order": 317
    }
   ],
   "short": "스크롤할 때 뒤는 천천히, 앞은 빠르게 움직여 깊이감을 주는 효과예요",
@@ -8854,7 +10095,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 287
+    "order": 318
    }
   ],
   "short": "내리다가 화면에 들어오는 순간 나타나는 효과예요",
@@ -8884,7 +10125,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 288
+    "order": 319
    }
   ],
   "short": "틀렸을 때 칸이 좌우로 도리도리 흔들리는 효과예요",
@@ -8894,7 +10135,7 @@
   "related": [
    "pulse",
    "scroll-triggered-animation",
-   "parallax-scrolling"
+   "morphing"
   ],
   "anim": {
    "type": "MotionBox",
@@ -8914,7 +10155,7 @@
    {
     "group": "motion",
     "sub": "움직임",
-    "order": 289
+    "order": 320
    }
   ],
   "short": "숨 쉬듯 커졌다 작아졌다를 반복해 눈길을 끄는 효과예요",
@@ -8923,8 +10164,8 @@
   "prompt": "처음 온 사람이 알 수 있게 시작 버튼이 숨 쉬듯 커졌다 작아지는 펄스를 넣어줘",
   "related": [
    "loop",
-   "shake",
-   "scroll-triggered-animation"
+   "morphing",
+   "shake"
   ],
   "anim": {
    "type": "MotionBox",
@@ -8936,6 +10177,712 @@
   "draft": true
  },
  {
+  "id": "morphing",
+  "ko": "모핑",
+  "en": "Morphing",
+  "aliases": [
+   "모프"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 321
+   }
+  ],
+  "short": "한 모양이 다른 모양으로 스르르 변하는 효과예요",
+  "meaning": "한 모양이 다른 모양으로 부드럽게 변하는 효과.",
+  "easy": "한 모양이 다른 모양으로 스르르 변하는 효과예요.",
+  "prompt": "동그라미 버튼을 누르면 네모 카드로 부드럽게 바뀌는 모핑 효과를 넣어줘",
+  "related": [
+   "overshoot",
+   "pulse",
+   "rubber-banding"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "morphing"
+   }
+  },
+  "more": "한 모양이 다른 모양으로 스르르 변하는 효과예요. 찰흙을 주물러 모양을 바꾸는 것 같아요. // 재생(▶)이 멈춤(⏸)으로 바뀔 때처럼, 둘이 같은 것이라는 느낌을 줘요. // 갑자기 바뀌는 것보다 무엇이 달라졌는지 눈으로 따라가기 쉬워요.",
+  "draft": true
+ },
+ {
+  "id": "overshoot",
+  "ko": "오버슈트",
+  "en": "Overshoot",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 322
+   }
+  ],
+  "short": "멈출 곳을 살짝 지나쳤다가 되돌아오는 움직임이에요",
+  "meaning": "목표 지점을 살짝 지나쳤다가 되돌아오는 움직임.",
+  "easy": "멈출 곳을 살짝 지나쳤다가 되돌아오는 움직임이에요.",
+  "prompt": "카드가 나타날 때 제 크기보다 조금 커졌다가 돌아오는 오버슈트 움직임을 넣어줘",
+  "related": [
+   "rubber-banding",
+   "morphing",
+   "expo"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "overshoot"
+   }
+  },
+  "tryIt": true,
+  "more": "멈출 곳을 살짝 지나쳤다가 되돌아오는 움직임이에요. 급하게 달려가다 한 걸음 더 간 것 같아요. // 스프링은 여러 번 흔들릴 수 있고, 오버슈트는 한 번만 넘었다 와요. // 창이나 카드가 나타날 때 쓰면 생기 있어 보여요.",
+  "draft": true
+ },
+ {
+  "id": "rubber-banding",
+  "ko": "러버밴딩",
+  "en": "Rubber Banding",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 323
+   }
+  ],
+  "short": "목록 끝에서 더 당기면 고무줄처럼 늘어났다 돌아오는 움직임이에요",
+  "meaning": "끝까지 스크롤했을 때 고무줄처럼 늘어났다 되돌아오는 움직임.",
+  "easy": "목록 끝에서 더 당기면 고무줄처럼 늘어났다 돌아오는 움직임이에요.",
+  "prompt": "목록 맨 끝에서 더 당기면 살짝 늘어났다가 돌아오는 러버밴딩을 넣어줘",
+  "related": [
+   "expo",
+   "overshoot",
+   "anticipation"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "rubber-banding"
+   }
+  },
+  "tryIt": true,
+  "more": "목록 끝에서 더 당기면 고무줄처럼 늘어났다 돌아오는 움직임이에요. 아이폰에서 자주 볼 수 있어요. // 갑자기 딱 멈추면 고장 난 것 같은데, 늘어났다 돌아오면 \"여기가 끝이구나\" 하고 알 수 있어요. // 당길수록 뻑뻑해지는 게 특징이에요.",
+  "draft": true
+ },
+ {
+  "id": "expo",
+  "ko": "익스포",
+  "en": "Expo",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 324
+   }
+  ],
+  "short": "이즈 아웃보다 훨씬 세게, 확 갔다가 아주 부드럽게 멈추는 속도예요",
+  "meaning": "처음이나 끝이 아주 가파르게 변하는, 이즈보다 훨씬 강한 속도 변화.",
+  "easy": "이즈 아웃보다 훨씬 세게, 확 갔다가 아주 부드럽게 멈추는 속도예요.",
+  "prompt": "첫 화면 제목이 아래에서 올라올 때 익스포 아웃 속도로 확 올라와서 부드럽게 멈추게 해줘",
+  "related": [
+   "anticipation",
+   "rubber-banding",
+   "elastic"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "expo"
+   }
+  },
+  "tryIt": true,
+  "more": "이즈 아웃보다 훨씬 세게, 확 갔다가 아주 부드럽게 멈추는 속도예요. 영어 Exponential을 줄인 말이에요. // 큰 화면이 바뀌거나 글자가 시원하게 나타날 때 고급스러운 느낌을 줘요. // 끝이 긴 만큼 시간을 0.6초쯤 넉넉히 줘요.",
+  "draft": true
+ },
+ {
+  "id": "anticipation",
+  "ko": "안티시페이션",
+  "en": "Anticipation",
+  "aliases": [
+   "예비 동작"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 325
+   }
+  ],
+  "short": "움직이기 전에 반대쪽으로 살짝 물러나는 준비 동작이에요",
+  "meaning": "움직이기 전에 반대쪽으로 살짝 물러났다 가는 예비 동작.",
+  "easy": "움직이기 전에 반대쪽으로 살짝 물러나는 준비 동작이에요.",
+  "prompt": "로켓이 출발하기 전에 아래로 살짝 내려갔다가 올라가는 안티시페이션을 넣어줘",
+  "related": [
+   "elastic",
+   "expo",
+   "steps"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "anticipation"
+   }
+  },
+  "tryIt": true,
+  "more": "움직이기 전에 반대쪽으로 살짝 물러나는 준비 동작이에요. 공을 던지기 전에 팔을 뒤로 빼는 것과 같아요. // 준비 동작이 있으면 다음에 무슨 일이 일어날지 미리 알 수 있어요. // 오버슈트는 끝에서 넘치고, 안티시페이션은 시작 전에 물러나요.",
+  "draft": true
+ },
+ {
+  "id": "elastic",
+  "ko": "엘라스틱",
+  "en": "Elastic",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 326
+   }
+  ],
+  "short": "고무줄을 튕긴 것처럼 여러 번 흔들리다 멈추는 움직임이에요",
+  "meaning": "고무줄을 튕긴 듯 여러 번 크게 흔들리다 멈추는 움직임.",
+  "easy": "고무줄을 튕긴 것처럼 여러 번 흔들리다 멈추는 움직임이에요.",
+  "prompt": "보물 상자를 열면 별이 엘라스틱으로 통통 흔들리며 나타나게 해줘",
+  "related": [
+   "steps",
+   "anticipation",
+   "expo"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "elastic"
+   }
+  },
+  "tryIt": true,
+  "more": "고무줄을 튕긴 것처럼 여러 번 흔들리다 멈추는 움직임이에요. // 스프링보다 더 크고 장난스럽게 흔들려요. // 재미있지만 정신없을 수 있어서, 보상이나 캐릭터처럼 특별한 곳에만 써요.",
+  "draft": true
+ },
+ {
+  "id": "steps",
+  "ko": "스텝",
+  "en": "Steps",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "움직임",
+    "order": 327
+   }
+  ],
+  "short": "시계 초침처럼 뚝뚝 끊어서 움직이는 방식이에요",
+  "meaning": "부드럽게 이어지지 않고 시계 초침처럼 뚝뚝 끊어지는 움직임.",
+  "easy": "시계 초침처럼 뚝뚝 끊어서 움직이는 방식이에요.",
+  "prompt": "도트 캐릭터가 부드럽게 말고 8단계 스텝으로 뚝뚝 끊어서 걷게 해줘",
+  "related": [
+   "elastic",
+   "anticipation"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "steps"
+   }
+  },
+  "tryIt": true,
+  "more": "시계 초침처럼 뚝뚝 끊어서 움직이는 방식이에요. // 도트 게임 캐릭터가 걷는 모습이나 타자기 글자처럼, 일부러 끊어지게 보이고 싶을 때 써요. // \"8단계로\"처럼 몇 번에 나눠 움직일지 같이 말해요.",
+  "draft": true
+ },
+ {
+  "id": "pop",
+  "ko": "팝",
+  "en": "Pop",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 328
+   }
+  ],
+  "short": "작았다가 톡 튀어나오듯 커지는 효과예요",
+  "meaning": "작은 상태에서 살짝 커졌다가 제 크기로 톡 튀어나오는 효과.",
+  "easy": "작았다가 톡 튀어나오듯 커지는 효과예요. 팝콘이 터지는 느낌이에요.",
+  "prompt": "하트를 누르면 톡 튀어나오는 팝 효과를 0.3초로 넣어줘",
+  "related": [
+   "state",
+   "fill",
+   "burst"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "pop"
+   }
+  },
+  "more": "작았다가 톡 튀어나오듯 커지는 효과예요. 살짝 더 커졌다가 제 크기로 돌아와서 경쾌해요. // 좋아요를 누르거나 배지가 생길 때처럼 \"방금 바뀌었어요!\"를 알려 줄 때 좋아요. // 0.3초쯤으로 짧게 해야 기분 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "fill",
+  "ko": "채우기",
+  "en": "Fill",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 329
+   }
+  ],
+  "short": "테두리만 있던 아이콘 속이 색으로 차오르는 효과예요",
+  "meaning": "테두리만 있던 아이콘이 색으로 차오르는 효과.",
+  "easy": "테두리만 있던 아이콘 속이 색으로 차오르는 효과예요.",
+  "prompt": "북마크를 누르면 빈 아이콘이 아래에서 위로 파랗게 채우기 되는 효과를 넣어줘",
+  "related": [
+   "border",
+   "icon",
+   "burst"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "fill"
+   }
+  },
+  "more": "테두리만 있던 아이콘 속이 색으로 차오르는 효과예요. 컵에 물을 따르는 것 같아요. // 빈 별은 \"아직\", 꽉 찬 별은 \"선택함\"처럼 상태를 알려 줄 때 많이 써요. // 색만 바꾸는 것보다 바뀌는 순간이 잘 보여요.",
+  "draft": true
+ },
+ {
+  "id": "burst",
+  "ko": "버스트",
+  "en": "Burst",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 330
+   }
+  ],
+  "short": "가운데에서 선이나 점이 사방으로 팡 퍼지는 효과예요",
+  "meaning": "가운데에서 선이나 점이 사방으로 짧게 퍼지는 효과.",
+  "easy": "가운데에서 선이나 점이 사방으로 팡 퍼지는 효과예요. 작은 폭죽 같아요.",
+  "prompt": "별을 받으면 별 둘레로 짧은 선이 사방으로 퍼지는 버스트 효과를 넣어줘",
+  "related": [
+   "draw",
+   "fill",
+   "fly-out"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "burst"
+   }
+  },
+  "more": "가운데에서 선이나 점이 사방으로 팡 퍼지는 효과예요. 작은 폭죽 같아요. // 컨페티가 화면 가득한 큰 축하라면, 버스트는 버튼 하나 둘레에서 끝나는 작은 축하예요. // 좋아요나 별 받기처럼 자주 하는 일에 잘 어울려요.",
+  "draft": true
+ },
+ {
+  "id": "draw",
+  "ko": "선 그리기",
+  "en": "Draw",
+  "aliases": [
+   "드로우"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 331
+   }
+  ],
+  "short": "펜으로 그리듯 아이콘의 선이 쓱 그려지는 효과예요",
+  "meaning": "펜으로 그리듯 아이콘의 선이 처음부터 끝까지 그려지는 효과.",
+  "easy": "펜으로 그리듯 아이콘의 선이 쓱 그려지는 효과예요.",
+  "prompt": "화면이 열리면 집 아이콘의 선이 펜으로 그리듯 나타나는 선 그리기 효과를 넣어줘",
+  "related": [
+   "icon",
+   "fly-out",
+   "burst"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "draw"
+   }
+  },
+  "more": "펜으로 그리듯 아이콘의 선이 처음부터 끝까지 쓱 그려지는 효과예요. // 체크 표시가 그려지는 '체크 그리기'도 이 효과의 한 종류예요. // 선으로 된 SVG 그림에만 쓸 수 있어요. 사진에는 못 써요.",
+  "draft": true
+ },
+ {
+  "id": "fly-out",
+  "ko": "플라이 아웃",
+  "en": "Fly-out",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 332
+   }
+  ],
+  "short": "아이콘이 휙 날아가며 사라지는 효과예요",
+  "meaning": "아이콘이나 요소가 화면 밖으로 날아가며 사라지는 효과.",
+  "easy": "아이콘이 휙 날아가며 사라지는 효과예요. 종이비행기를 날리는 것 같아요.",
+  "prompt": "보내기 버튼을 누르면 종이비행기 아이콘이 오른쪽 위로 날아가는 플라이 아웃 효과를 넣어줘",
+  "related": [
+   "icon",
+   "spin",
+   "draw"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "fly-out"
+   }
+  },
+  "more": "아이콘이 휙 날아가며 사라지는 효과예요. 종이비행기를 날리는 것 같아요. // 메시지를 보내거나 카드를 치울 때 \"어디론가 갔다\"는 느낌을 줘요. // 그냥 사라지는 것보다 무슨 일이 일어났는지 알기 쉬워요.",
+  "draft": true
+ },
+ {
+  "id": "spin",
+  "ko": "스핀",
+  "en": "Spin",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 333
+   }
+  ],
+  "short": "아이콘이 제자리에서 빙글 도는 효과예요",
+  "meaning": "아이콘이 제자리에서 빙글 도는 효과.",
+  "easy": "아이콘이 제자리에서 빙글 도는 효과예요.",
+  "prompt": "새로고침 버튼을 누르면 화살표 아이콘이 한 바퀴 도는 스핀 효과를 넣어줘",
+  "related": [
+   "icon",
+   "flip",
+   "fly-out"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "spin"
+   }
+  },
+  "more": "아이콘이 제자리에서 빙글 도는 효과예요. // 새로고침 화살표나 설정 톱니바퀴를 눌렀을 때 한 바퀴 돌리면 \"알아들었어요\"라는 뜻이 돼요. // 계속 돌면 '기다려 주세요'라는 스피너가 되니까, 한 번만 돌지 계속 돌지 정해서 말해요.",
+  "draft": true
+ },
+ {
+  "id": "flip",
+  "ko": "뒤집기",
+  "en": "Flip",
+  "aliases": [
+   "플립"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 334
+   }
+  ],
+  "short": "카드를 뒤집듯 휙 돌아서 뒷면이 나오는 효과예요",
+  "meaning": "카드를 뒤집듯 앞면이 돌아가며 뒷면이 나오는 효과.",
+  "easy": "카드를 뒤집듯 휙 돌아서 뒷면이 나오는 효과예요.",
+  "prompt": "카드를 누르면 가로로 뒤집기 되면서 뒷면의 뜻이 보이게 해줘",
+  "related": [
+   "card",
+   "rotate-swap",
+   "spin"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "flip"
+   }
+  },
+  "more": "카드를 뒤집듯 휙 돌아서 뒷면이 나오는 효과예요. // 앞에는 낱말, 뒤에는 뜻처럼 짝이 되는 두 가지를 보여 줄 때 좋아요. // 가로로 돌릴지 세로로 돌릴지도 같이 말하면 정확해요.",
+  "draft": true
+ },
+ {
+  "id": "rotate-swap",
+  "ko": "회전 교체",
+  "en": "Rotate Swap",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 335
+   }
+  ],
+  "short": "아이콘이 돌면서 다른 아이콘으로 바뀌는 효과예요",
+  "meaning": "한 아이콘이 돌면서 사라지고 다른 아이콘이 돌면서 나타나는 효과.",
+  "easy": "아이콘이 돌면서 다른 아이콘으로 바뀌는 효과예요.",
+  "prompt": "밝은 화면 버튼을 누르면 해 아이콘이 돌면서 달로 바뀌는 회전 교체 효과를 넣어줘",
+  "related": [
+   "icon",
+   "nudge",
+   "flip"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "rotate-swap"
+   }
+  },
+  "more": "아이콘이 돌면서 다른 아이콘으로 바뀌는 효과예요. // 해가 돌며 달로 바뀌거나, 더하기(+)가 돌아서 닫기(×)가 되는 버튼에서 볼 수 있어요. // 모핑은 모양 자체가 변하고, 회전 교체는 두 그림이 돌면서 자리를 바꿔요.",
+  "draft": true
+ },
+ {
+  "id": "nudge",
+  "ko": "넛지",
+  "en": "Nudge",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 336
+   }
+  ],
+  "short": "한쪽으로 살짝 움찔하며 \"이쪽이에요\" 하고 알려 주는 효과예요",
+  "meaning": "한쪽으로 살짝 밀렸다 돌아오며 방향을 알려 주는 효과.",
+  "easy": "한쪽으로 살짝 움찔하며 \"이쪽이에요\" 하고 알려 주는 효과예요.",
+  "prompt": "3초 동안 아무것도 누르지 않으면 '다음' 버튼의 화살표가 오른쪽으로 두 번 움찔하는 넛지 효과를 넣어줘",
+  "related": [
+   "squash-and-stretch",
+   "rotate-swap",
+   "heartbeat"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "nudge"
+   }
+  },
+  "more": "한쪽으로 살짝 움찔하며 \"이쪽이에요\" 하고 알려 주는 효과예요. 옆 친구를 팔꿈치로 톡 치는 것 같아요. // '다음' 버튼의 화살표가 오른쪽으로 까딱하는 게 대표적이에요. // 계속 움직이면 거슬리니까 두세 번만 해요.",
+  "draft": true
+ },
+ {
+  "id": "squash-and-stretch",
+  "ko": "스쿼시 앤 스트레치",
+  "en": "Squash & Stretch",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 337
+   }
+  ],
+  "short": "부딪히면 납작해지고, 튀어 오르면 길쭉해지는 말랑말랑한 효과예요",
+  "meaning": "부딪힐 때 납작해지고 빠르게 움직일 때 길쭉해지는 말랑한 효과.",
+  "easy": "부딪히면 납작해지고, 튀어 오르면 길쭉해지는 말랑말랑한 효과예요.",
+  "prompt": "정답을 맞히면 캐릭터가 폴짝 뛰면서 말랑하게 눌렸다 늘어나는 스쿼시 앤 스트레치 효과를 넣어줘",
+  "related": [
+   "heartbeat",
+   "nudge",
+   "blink"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "squash-and-stretch"
+   }
+  },
+  "more": "부딪히면 납작해지고, 튀어 오르면 길쭉해지는 말랑말랑한 효과예요. 젤리나 고무공을 떠올리면 돼요. // 만화 영화에서 오래 써 온 방법이라 캐릭터가 살아 있는 것처럼 보여요. // 납작해질 때 옆으로 넓어져야 자연스러워요.",
+  "draft": true
+ },
+ {
+  "id": "heartbeat",
+  "ko": "하트비트",
+  "en": "Heartbeat",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 338
+   }
+  ],
+  "short": "심장이 뛰듯 쿵쿵 두 번씩 커졌다 작아지는 효과예요",
+  "meaning": "심장이 뛰듯 쿵쿵 두 번씩 커졌다 작아지는 효과.",
+  "easy": "심장이 뛰듯 쿵쿵 두 번씩 커졌다 작아지는 효과예요.",
+  "prompt": "기회가 하나 남으면 하트가 쿵쿵 뛰는 하트비트 효과를 넣어줘",
+  "related": [
+   "blink",
+   "squash-and-stretch",
+   "slash"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "heartbeat"
+   }
+  },
+  "more": "심장이 뛰듯 쿵쿵 두 번씩 커졌다 작아지는 효과예요. // 펄스는 숨 쉬듯 느리고 고르게, 하트비트는 두 번 뛰고 쉬어요. // 게임에서 기회가 하나 남았을 때처럼 두근거리는 느낌을 줄 때 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "blink",
+  "ko": "깜빡임",
+  "en": "Blink",
+  "aliases": [
+   "블링크"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 339
+   }
+  ],
+  "short": "보였다 안 보였다를 반복하는 효과예요",
+  "meaning": "보였다 안 보였다를 반복하는 효과.",
+  "easy": "보였다 안 보였다를 반복하는 효과예요.",
+  "prompt": "녹음하는 동안 동그란 점이 1초에 한 번 천천히 깜빡임 효과로 보이게 해줘",
+  "related": [
+   "loop",
+   "slash",
+   "heartbeat"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "blink"
+   }
+  },
+  "more": "보였다 안 보였다를 반복하는 효과예요. 글자 쓰는 자리의 커서가 대표적이에요. // 눈에 아주 잘 띄지만 오래 보면 피곤해요. // 빠르게 깜빡이면 발작을 일으킬 수 있어서, 1초에 세 번보다 느리게 하고 작은 곳에만 써요.",
+  "draft": true
+ },
+ {
+  "id": "slash",
+  "ko": "슬래시",
+  "en": "Slash",
+  "aliases": [
+   "빗금"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 340
+   }
+  ],
+  "short": "아이콘 위에 빗금이 쓱 그어지며 \"꺼졌어요\"를 알려 주는 효과예요",
+  "meaning": "아이콘 위에 사선이 그어지며 꺼짐을 나타내는 효과.",
+  "easy": "아이콘 위에 빗금이 쓱 그어지며 \"꺼졌어요\"를 알려 주는 효과예요.",
+  "prompt": "마이크를 끄면 아이콘 위에 빗금이 그어지는 슬래시 효과를 넣고, 켜면 빗금이 지워지게 해줘",
+  "related": [
+   "icon",
+   "equalizer",
+   "blink"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "slash"
+   }
+  },
+  "more": "아이콘 위에 빗금이 쓱 그어지며 \"꺼졌어요\"를 알려 주는 효과예요. // 마이크 끄기, 알림 끄기, 비밀번호 숨기기 버튼에서 볼 수 있어요. // 색을 못 알아봐도 모양으로 켜짐과 꺼짐을 구분할 수 있어요.",
+  "draft": true
+ },
+ {
+  "id": "equalizer",
+  "ko": "이퀄라이저",
+  "en": "Equalizer",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 341
+   }
+  ],
+  "short": "막대 몇 개가 오르락내리락하며 \"소리가 나는 중\"을 보여 주는 효과예요",
+  "meaning": "막대 몇 개가 오르내리며 소리가 나는 중임을 보여 주는 효과.",
+  "easy": "막대 몇 개가 오르락내리락하며 \"소리가 나는 중\"을 보여 주는 효과예요.",
+  "prompt": "지금 읽어 주는 문장 옆에 막대 세 개가 오르내리는 이퀄라이저 효과를 넣고, 멈추면 같이 멈추게 해줘",
+  "related": [
+   "scroll-cue",
+   "slash",
+   "drop-in"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "equalizer"
+   }
+  },
+  "more": "막대 몇 개가 오르락내리락하며 \"소리가 나는 중\"을 보여 주는 효과예요. // 음악 앱에서 지금 나오는 노래 옆에 자주 있어요. // 소리를 멈추면 막대도 같이 멈춰야 헷갈리지 않아요.",
+  "draft": true
+ },
+ {
+  "id": "scroll-cue",
+  "ko": "스크롤 큐",
+  "en": "Scroll Cue",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 342
+   }
+  ],
+  "short": "\"아래에 더 있어요\" 하고 알려 주는 화살표 움직임이에요",
+  "meaning": "아래에 내용이 더 있다고 알려 주는 화살표나 마우스 모양의 움직임.",
+  "easy": "\"아래에 더 있어요\" 하고 알려 주는 화살표 움직임이에요.",
+  "prompt": "첫 화면 아래쪽에 화살표가 아래로 까딱까딱 움직이는 스크롤 큐를 넣고, 스크롤하면 사라지게 해줘",
+  "related": [
+   "drop-in",
+   "equalizer",
+   "slash"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "scroll-cue"
+   }
+  },
+  "more": "\"아래에 더 있어요\" 하고 알려 주는 화살표 움직임이에요. 보통 첫 화면 맨 아래에 있어요. // 큰 사진으로 꽉 찬 첫 화면은 그게 끝인 줄 알기 쉬워서 필요해요. // 스크롤을 시작하면 사라지게 해요.",
+  "draft": true
+ },
+ {
+  "id": "drop-in",
+  "ko": "드롭 인",
+  "en": "Drop-in",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "아이콘 움직임",
+    "order": 343
+   }
+  ],
+  "short": "위에서 툭 떨어져 제자리에 앉으며 나타나는 효과예요",
+  "meaning": "위에서 떨어져 제자리에 내려앉으며 나타나는 효과.",
+  "easy": "위에서 툭 떨어져 제자리에 앉으며 나타나는 효과예요.",
+  "prompt": "지도에서 우리 학교를 찾으면 핀이 위에서 떨어지는 드롭 인 효과로 꽂히게 해줘",
+  "related": [
+   "scroll-cue",
+   "equalizer"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "drop-in"
+   }
+  },
+  "more": "위에서 툭 떨어져 제자리에 앉으며 나타나는 효과예요. 지도에 핀을 꽂는 느낌이에요. // 바닥에 닿을 때 살짝 튀면 무게가 느껴져요. // 스티커나 도장을 붙여 줄 때도 잘 어울려요.",
+  "draft": true
+ },
+ {
   "id": "push-transition",
   "ko": "푸시",
   "en": "Push Transition",
@@ -8944,7 +10891,7 @@
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 290
+    "order": 344
    }
   ],
   "short": "새 화면이 옆에서 밀고 들어오며 원래 화면을 밀어내는 전환이에요",
@@ -8974,7 +10921,7 @@
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 291
+    "order": 345
    }
   ],
   "short": "지금 화면 위로 새 창이 올라와 덮는 전환이에요",
@@ -9004,7 +10951,7 @@
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 292
+    "order": 346
    }
   ],
   "short": "앞 화면이 사라진 뒤 새 화면이 서서히 나타나는 전환이에요",
@@ -9034,7 +10981,7 @@
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 294
+    "order": 348
    }
   ],
   "short": "누른 카드가 커지면서 그대로 상세 화면이 되는 전환이에요",
@@ -9064,7 +11011,7 @@
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 297
+    "order": 351
    }
   ],
   "short": "탭을 누르면 같은 자리에서 내용이 바뀌는 전환이에요",
@@ -9094,7 +11041,7 @@
    {
     "group": "motion",
     "sub": "화면 전환",
-    "order": 298
+    "order": 352
    }
   ],
   "short": "아래 판을 위로 끌어올리면 화면 가득 커지는 거예요",
@@ -9118,12 +11065,14 @@
   "id": "typing-effect",
   "ko": "타이핑",
   "en": "Typing Effect",
-  "aliases": [],
+  "aliases": [
+   "타자기 효과"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 299
+    "order": 353
    }
   ],
   "short": "키보드로 치는 것처럼 한 글자씩 나타나는 효과예요",
@@ -9152,7 +11101,7 @@
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 300
+    "order": 354
    }
   ],
   "short": "글이 아래에서 살짝 올라오며 서서히 나타나는 효과예요",
@@ -9177,12 +11126,14 @@
   "id": "staggered-character-animation",
   "ko": "글자 순차 등장",
   "en": "Staggered Character Animation",
-  "aliases": [],
+  "aliases": [
+   "스태거 텍스트"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 301
+    "order": 355
    }
   ],
   "short": "글자가 하나씩 차례로 나타나는 효과예요",
@@ -9207,12 +11158,14 @@
   "id": "count-up",
   "ko": "카운트 업",
   "en": "Count Up",
-  "aliases": [],
+  "aliases": [
+   "숫자 카운트업"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 302
+    "order": 356
    }
   ],
   "short": "숫자가 0부터 목표 숫자까지 촤라락 올라가는 효과예요",
@@ -9230,6 +11183,12 @@
     "variant": "count-up"
    }
   },
+  "vs": [
+   "number-roll"
+  ],
+  "vsNote": {
+   "number-roll": "0부터 세며 올라가면 카운트 업, 바뀐 자리만 굴러가면 숫자 롤링."
+  },
   "more": "숫자가 0부터 목표 숫자까지 촤라락 올라가는 효과예요. // \"오늘 푼 문제 128개\"처럼 숫자를 더 인상 깊게 보여 줘요. // 1~2초 안에 끝나야 기다리지 않아요.",
   "draft": true
  },
@@ -9237,12 +11196,14 @@
   "id": "scramble-text",
   "ko": "스크램블",
   "en": "Scramble Text",
-  "aliases": [],
+  "aliases": [
+   "스크램블 텍스트"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 303
+    "order": 357
    }
   ],
   "short": "글자가 마구 뒤섞여 바뀌다가 진짜 글로 딱 멈추는 효과예요",
@@ -9272,7 +11233,7 @@
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 304
+    "order": 358
    }
   ],
   "short": "가려져 있던 글이 한쪽부터 닦이듯 드러나는 효과예요",
@@ -9297,12 +11258,14 @@
   "id": "highlight",
   "ko": "하이라이트",
   "en": "Highlight",
-  "aliases": [],
+  "aliases": [
+   "형광펜 하이라이트"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 305
+    "order": 359
    }
   ],
   "short": "형광펜으로 긋듯 글 뒤에 색이 칠해지는 효과예요",
@@ -9327,12 +11290,14 @@
   "id": "word-swap",
   "ko": "단어 교체",
   "en": "Word Swap",
-  "aliases": [],
+  "aliases": [
+   "단어 로테이터"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 306
+    "order": 360
    }
   ],
   "short": "문장 속 한 낱말만 계속 다른 낱말로 바뀌는 효과예요",
@@ -9362,7 +11327,7 @@
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 307
+    "order": 361
    }
   ],
   "short": "뿌옇던 글이 점점 또렷해지며 나타나는 효과예요",
@@ -9372,7 +11337,7 @@
   "related": [
    "marquee",
    "word-swap",
-   "highlight"
+   "number-roll"
   ],
   "anim": {
    "type": "MotionBox",
@@ -9387,12 +11352,15 @@
   "id": "marquee",
   "ko": "마퀴",
   "en": "Marquee",
-  "aliases": [],
+  "aliases": [
+   "마키",
+   "텍스트 마키"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "텍스트 등장 효과",
-    "order": 308
+    "order": 362
    }
   ],
   "short": "전광판처럼 글이 옆으로 계속 흘러가는 효과예요",
@@ -9400,8 +11368,9 @@
   "easy": "전광판처럼 글이 옆으로 계속 흘러가는 효과예요.",
   "prompt": "화면 위 공지 글자가 전광판처럼 옆으로 계속 흘러가는 마퀴를 넣어줘",
   "related": [
+   "number-roll",
    "blur-in",
-   "word-swap"
+   "particle"
   ],
   "anim": {
    "type": "MotionBox",
@@ -9413,6 +11382,134 @@
   "draft": true
  },
  {
+  "id": "number-roll",
+  "ko": "숫자 롤링",
+  "en": "Number Roll",
+  "aliases": [
+   "넘버 롤"
+  ],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "텍스트 등장 효과",
+    "order": 363
+   }
+  ],
+  "short": "숫자가 자리마다 굴러가며 바뀌는 효과예요",
+  "meaning": "숫자 자리마다 위아래로 굴러가며 새 숫자로 바뀌는 효과.",
+  "easy": "숫자가 자리마다 굴러가며 바뀌는 효과예요. 자동차 계기판 숫자 같아요.",
+  "prompt": "점수가 오를 때 바뀐 자리의 숫자만 위로 굴러가는 숫자 롤링 효과를 넣어줘",
+  "related": [
+   "particle",
+   "marquee",
+   "split-flap"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "number-roll"
+   }
+  },
+  "vs": [
+   "count-up"
+  ],
+  "vsNote": {
+   "count-up": "0부터 세며 올라가면 카운트 업, 바뀐 자리만 굴러가면 숫자 롤링."
+  },
+  "more": "숫자가 자리마다 위아래로 굴러가며 바뀌는 효과예요. 자동차 주행 거리 숫자 같아요. // 카운트 업은 0부터 숫자를 세며 올라가고, 숫자 롤링은 바뀐 자리만 굴러가요. // 점수나 좋아요 수가 바뀔 때 어디가 달라졌는지 잘 보여요.",
+  "draft": true
+ },
+ {
+  "id": "particle",
+  "ko": "파티클",
+  "en": "Particle",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "텍스트 등장 효과",
+    "order": 364
+   }
+  ],
+  "short": "작은 알갱이들이 모여 글자가 되거나, 글자가 알갱이로 흩어지는 효과예요",
+  "meaning": "작은 알갱이들이 모여 글자나 모양이 되거나 흩어지는 효과.",
+  "easy": "작은 알갱이들이 모여 글자가 되거나, 글자가 알갱이로 흩어지는 효과예요.",
+  "prompt": "첫 화면에서 작은 점들이 모여 제목 글자가 되는 파티클 효과를 넣어줘",
+  "related": [
+   "split-flap",
+   "number-roll",
+   "shiny-text"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "particle"
+   }
+  },
+  "more": "작은 알갱이들이 모여 글자가 되거나, 글자가 알갱이로 흩어지는 효과예요. 모래 그림 같아요. // 눈, 불꽃, 반짝이처럼 작은 점을 많이 움직이는 효과도 모두 파티클이라고 불러요. // 알갱이가 많으면 느려질 수 있어서 개수를 적당히 정해요.",
+  "draft": true
+ },
+ {
+  "id": "split-flap",
+  "ko": "스플릿 플랩",
+  "en": "Split-flap",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "텍스트 등장 효과",
+    "order": 365
+   }
+  ],
+  "short": "옛날 기차역 안내판처럼 글자 판이 탁탁 넘어가는 효과예요",
+  "meaning": "옛날 기차역 안내판처럼 글자 판이 반으로 접히며 넘어가는 효과.",
+  "easy": "옛날 기차역 안내판처럼 글자 판이 탁탁 넘어가는 효과예요.",
+  "prompt": "현장학습까지 남은 날짜를 기차역 안내판처럼 넘어가는 스플릿 플랩으로 보여줘",
+  "related": [
+   "shiny-text",
+   "particle",
+   "shimmer"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "split-flap"
+   }
+  },
+  "more": "옛날 기차역 안내판처럼 글자 판이 반으로 접히며 탁탁 넘어가는 효과예요. // 날짜, 시간, 남은 날짜 세기를 보여 줄 때 분위기가 있어요. // 글자마다 까만 판과 가운데 가로줄이 있는 게 특징이에요.",
+  "draft": true
+ },
+ {
+  "id": "shiny-text",
+  "ko": "샤이니 텍스트",
+  "en": "Shiny Text",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "텍스트 등장 효과",
+    "order": 366
+   }
+  ],
+  "short": "글자 위로 빛줄기가 반짝 스쳐 지나가는 효과예요",
+  "meaning": "글자 위로 빛줄기가 스쳐 지나가는 효과.",
+  "easy": "글자 위로 빛줄기가 반짝 스쳐 지나가는 효과예요.",
+  "prompt": "'새로 나왔어요' 글자 위로 빛이 천천히 스쳐 가는 샤이니 텍스트 효과를 넣어줘",
+  "related": [
+   "shimmer",
+   "split-flap",
+   "particle"
+  ],
+  "anim": {
+   "type": "MotionBox",
+   "params": {
+    "variant": "shiny-text"
+   }
+  },
+  "more": "글자 위로 빛줄기가 반짝 스쳐 지나가는 효과예요. 금속 이름표에 빛이 비치는 것 같아요. // 시머와 움직임이 비슷하지만, 시머는 기다리는 자리에 쓰고 샤이니 텍스트는 글자를 돋보이게 할 때 써요. // 제목이나 버튼 한 곳에만 쓰는 게 예뻐요.",
+  "draft": true
+ },
+ {
   "id": "spinner",
   "ko": "스피너",
   "en": "Spinner",
@@ -9421,7 +11518,7 @@
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 309
+    "order": 367
    }
   ],
   "short": "빙글빙글 도는 동그라미예요",
@@ -9457,12 +11554,12 @@
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 310
+    "order": 368
    },
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 334
+    "order": 396
    }
   ],
   "short": "내용이 오기 전에 회색 뼈대 모양을 먼저 보여 주는 거예요",
@@ -9481,10 +11578,12 @@
    }
   },
   "vs": [
-   "spinner"
+   "spinner",
+   "shimmer"
   ],
   "vsNote": {
-   "spinner": "스피너는 진행 중임을 간단히 알리고, 스켈레톤은 불러올 콘텐츠의 형태를 미리 보여 줌."
+   "spinner": "스피너는 진행 중임을 간단히 알리고, 스켈레톤은 불러올 콘텐츠의 형태를 미리 보여 줌.",
+   "shimmer": "스켈레톤은 회색 자리 모양, 시머는 그 위를 지나가는 빛."
   },
   "more": "내용이 오기 전에 회색 뼈대 모양을 먼저 보여 주는 로딩 방식이에요. // 어디에 제목, 사진, 글이 올지 미리 보여서 기다리는 시간이 짧게 느껴져요. // 뼈대 위로 은은한 빛이 지나가게 하면 '불러오는 중'이라는 게 잘 보여요.",
   "draft": true
@@ -9498,7 +11597,7 @@
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 314
+    "order": 372
    }
   ],
   "short": "흐릿한 그림을 먼저 보여 주고 점점 선명하게 바꾸는 거예요",
@@ -9528,7 +11627,7 @@
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 315
+    "order": 373
    }
   ],
   "short": "서버 대답을 기다리지 않고 \"잘 됐겠지\" 하고 화면부터 바꾸는 방식이에요",
@@ -9558,7 +11657,7 @@
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 316
+    "order": 374
    }
   ],
   "short": "AI 답변처럼 글이 다 만들어지기 전에 나오는 대로 보여 주는 거예요",
@@ -9568,7 +11667,7 @@
   "related": [
    "loading-button",
    "optimistic-ui",
-   "blur-up"
+   "shimmer"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -9583,12 +11682,14 @@
   "id": "loading-button",
   "ko": "로딩 버튼",
   "en": "Loading Button",
-  "aliases": [],
+  "aliases": [
+   "버튼 로딩"
+  ],
   "groups": [
    {
     "group": "motion",
     "sub": "로딩 패턴",
-    "order": 317
+    "order": 375
    }
   ],
   "short": "누른 버튼 안에서 빙글빙글 돌며 기다리게 하는 버튼이에요",
@@ -9596,8 +11697,9 @@
   "easy": "누른 버튼 안에서 빙글빙글 돌며 기다리게 하는 버튼이에요.",
   "prompt": "제출을 누르면 버튼 안에 스피너가 도는 로딩 버튼으로 바뀌고 두 번 눌리지 않게 해줘",
   "related": [
+   "shimmer",
    "streaming-text",
-   "optimistic-ui"
+   "typing-indicator"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -9609,6 +11711,141 @@
   "draft": true
  },
  {
+  "id": "shimmer",
+  "ko": "시머",
+  "en": "Shimmer",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "로딩 패턴",
+    "order": 376
+   },
+   {
+    "group": "motion",
+    "sub": "텍스트 등장 효과",
+    "order": 366.5
+   }
+  ],
+  "short": "회색 자리 위로 빛이 스르르 흘러가며 \"불러오는 중\"을 알려 주는 효과예요",
+  "meaning": "회색 자리 위로 밝은 빛이 옆으로 흘러가며 불러오는 중임을 알리는 효과.",
+  "easy": "회색 자리 위로 빛이 스르르 흘러가며 \"불러오는 중\"을 알려 주는 효과예요.",
+  "prompt": "카드를 불러오는 동안 회색 스켈레톤 위로 빛이 왼쪽에서 오른쪽으로 흐르는 시머를 넣어줘",
+  "related": [
+   "typing-indicator",
+   "loading-button",
+   "loading-dots"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "shimmer"
+   }
+  },
+  "vs": [
+   "skeleton"
+  ],
+  "vsNote": {
+   "skeleton": "스켈레톤은 회색 자리 모양, 시머는 그 위를 지나가는 빛."
+  },
+  "more": "회색 자리 위로 빛이 스르르 흘러가며 \"불러오는 중\"을 알려 주는 효과예요. // 스켈레톤은 회색 자리 그 자체이고, 시머는 그 위를 지나가는 빛이에요. 보통 둘을 같이 써요. // 가만히 있는 회색보다 멈춘 게 아니라는 느낌을 줘요.",
+  "draft": true
+ },
+ {
+  "id": "typing-indicator",
+  "ko": "타이핑 인디케이터",
+  "en": "Typing Indicator",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "로딩 패턴",
+    "order": 377
+   },
+   {
+    "group": "parts",
+    "sub": "인디케이터",
+    "order": 265.5
+   }
+  ],
+  "short": "상대가 글을 쓰는 중이라고 말풍선 속 점 세 개로 알려 주는 표시예요",
+  "meaning": "상대가 글을 쓰고 있음을 말풍선 속 점 세 개로 보여 주는 표시.",
+  "easy": "상대가 글을 쓰는 중이라고 말풍선 속 점 세 개로 알려 주는 표시예요.",
+  "prompt": "AI가 답을 준비하는 동안 말풍선 안에 점 세 개가 차례로 움직이는 타이핑 인디케이터를 보여줘",
+  "related": [
+   "chat-bubble",
+   "loading-dots",
+   "shimmer"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "typing-indicator"
+   }
+  },
+  "more": "상대가 글을 쓰는 중이라고 말풍선 속 점 세 개로 알려 주는 표시예요. // 답이 올 거라는 걸 알 수 있어서 기다리기 쉬워요. // AI가 답을 만드는 동안에도 많이 써요. 글자가 써지는 '타이핑' 효과와는 달라요.",
+  "draft": true
+ },
+ {
+  "id": "loading-dots",
+  "ko": "점 로딩",
+  "en": "Loading Dots",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "로딩 패턴",
+    "order": 378
+   }
+  ],
+  "short": "점 세 개가 차례로 통통 튀며 \"기다려 주세요\"를 알려 주는 표시예요",
+  "meaning": "점 세 개가 차례로 커지거나 튀며 기다리라고 알려 주는 표시.",
+  "easy": "점 세 개가 차례로 통통 튀며 \"기다려 주세요\"를 알려 주는 표시예요.",
+  "prompt": "그림을 불러오는 동안 가운데에 점 세 개가 차례로 튀는 점 로딩을 보여줘",
+  "related": [
+   "indeterminate-progress",
+   "typing-indicator",
+   "shimmer"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "loading-dots"
+   }
+  },
+  "more": "점 세 개가 차례로 통통 튀며 \"기다려 주세요\"를 알려 주는 표시예요. // 스피너보다 작고 부드러운 느낌이라 버튼 안이나 짧은 기다림에 잘 어울려요. // 말풍선 안에 들어가면 타이핑 인디케이터가 돼요.",
+  "draft": true
+ },
+ {
+  "id": "indeterminate-progress",
+  "ko": "무한 진행",
+  "en": "Indeterminate Progress",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "motion",
+    "sub": "로딩 패턴",
+    "order": 379
+   }
+  ],
+  "short": "언제 끝날지 모를 때, 막대가 계속 지나가며 \"하는 중\"만 알려 주는 표시예요",
+  "meaning": "얼마나 걸릴지 모를 때 막대가 끝없이 지나가며 진행 중임을 보여 주는 표시.",
+  "easy": "언제 끝날지 모를 때, 막대가 계속 지나가며 \"하는 중\"만 알려 주는 표시예요.",
+  "prompt": "파일을 바꾸는 동안 화면 맨 위에 막대가 계속 지나가는 무한 진행 표시를 넣어줘",
+  "related": [
+   "loading-dots",
+   "typing-indicator"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "indeterminate-progress"
+   }
+  },
+  "more": "언제 끝날지 모를 때, 막대가 계속 지나가며 \"하는 중\"만 알려 주는 표시예요. // 몇 %인지 알 수 있으면 프로그레스 바, 알 수 없으면 무한 진행을 써요. // 10초가 넘으면 답답하니까 \"거의 다 됐어요\" 같은 말도 같이 보여 줘요.",
+  "draft": true
+ },
+ {
   "id": "checkmark-animation",
   "ko": "체크 그리기",
   "en": "Checkmark Animation",
@@ -9617,7 +11854,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 318
+    "order": 380
    }
   ],
   "short": "동그라미 안에 체크(✓)가 그려지며 \"다 됐어요\"를 알려 주는 거예요",
@@ -9646,7 +11883,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 319
+    "order": 381
    }
   ],
   "short": "끝낸 할 일 위에 줄이 쭉 그어지는 거예요",
@@ -9676,7 +11913,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 320
+    "order": 382
    }
   ],
   "short": "버튼이 동그랗게 줄어들며 체크 모양으로 바뀌는 거예요",
@@ -9706,7 +11943,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 321
+    "order": 383
    }
   ],
   "short": "진행 막대가 끝까지 차고 반짝이며 끝났음을 알리는 거예요",
@@ -9736,7 +11973,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 322
+    "order": 384
    }
   ],
   "short": "종이비행기가 날아가듯 \"보냈어요\"를 보여 주는 움직임이에요",
@@ -9766,7 +12003,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 323
+    "order": 385
    }
   ],
   "short": "\"참 잘했어요\" 도장이 쾅 찍히는 효과예요",
@@ -9796,7 +12033,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 324
+    "order": 386
    }
   ],
   "short": "목표를 이루면 배지가 짠 하고 나타나는 거예요",
@@ -9826,7 +12063,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 325
+    "order": 387
    }
   ],
   "short": "축하할 때 색종이가 펑 터져 흩날리는 효과예요",
@@ -9856,7 +12093,7 @@
    {
     "group": "motion",
     "sub": "완료 표시",
-    "order": 326
+    "order": 388
    }
   ],
   "short": "다 끝났을 때 결과와 다음 할 일을 보여 주는 마지막 화면이에요",
@@ -9885,7 +12122,7 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 327
+    "order": 389
    }
   ],
   "short": "앱을 열 때 로고가 잠깐 보이는 첫 화면이에요",
@@ -9915,7 +12152,7 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 328
+    "order": 390
    }
   ],
   "short": "처음 온 사람에게 사용법을 몇 장으로 넘겨 가며 알려 주는 과정이에요",
@@ -9945,7 +12182,7 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 329
+    "order": 391
    }
   ],
   "short": "카메라, 알림 같은 기능을 써도 되는지 허락을 묻는 단계예요",
@@ -9975,12 +12212,12 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 330
+    "order": 392
    },
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 363
+    "order": 432
    }
   ],
   "short": "버튼 하나만 밝게 비추고 \"여기를 눌러요\"라고 알려 주는 안내예요",
@@ -10005,12 +12242,19 @@
   "id": "social-login",
   "ko": "간편 로그인",
   "en": "Social Login",
-  "aliases": [],
+  "aliases": [
+   "소셜 로그인"
+  ],
   "groups": [
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 331
+    "order": 393
+   },
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 404.5
    }
   ],
   "short": "구글·카카오 계정으로 버튼 한 번에 들어오는 로그인이에요",
@@ -10040,7 +12284,7 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 332
+    "order": 394
    }
   ],
   "short": "이용 규칙을 읽고 \"동의해요\"에 체크하는 단계예요",
@@ -10070,7 +12314,7 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 333
+    "order": 395
    }
   ],
   "short": "이름, 사진 같은 내 정보를 넣는 단계예요",
@@ -10100,7 +12344,7 @@
    {
     "group": "screens",
     "sub": "첫 화면과 시작 단계",
-    "order": 335
+    "order": 397
    }
   ],
   "short": "\"반가워요!\" 하고 맞이하며 시작 버튼을 보여 주는 화면이에요",
@@ -10121,6 +12365,220 @@
   "draft": true
  },
  {
+  "id": "magic-link",
+  "ko": "매직 링크",
+  "en": "Magic Link",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 398
+   }
+  ],
+  "short": "비밀번호 없이, 메일로 온 링크를 누르면 들어가지는 로그인이에요",
+  "meaning": "비밀번호 대신 메일로 받은 링크를 눌러 들어오는 로그인.",
+  "easy": "비밀번호 없이, 메일로 온 링크를 누르면 들어가지는 로그인이에요.",
+  "prompt": "비밀번호 없이 메일 주소만 쓰면 로그인 링크를 보내 주는 매직 링크 로그인을 만들어줘",
+  "related": [
+   "passkey",
+   "social-login",
+   "face-recognition"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "magic-link"
+   }
+  },
+  "more": "비밀번호 없이, 메일로 온 링크를 누르면 들어가지는 로그인이에요. // 외울 비밀번호가 없어서 잊어버릴 일도 없어요. // 메일을 열어야 하니까 메일 계정이 없는 어린 학생에게는 맞지 않아요. 링크는 잠깐만 쓸 수 있게 해요.",
+  "draft": true
+ },
+ {
+  "id": "passkey",
+  "ko": "패스키",
+  "en": "Passkey",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 399
+   }
+  ],
+  "short": "비밀번호 대신 내 휴대폰 잠금을 푸는 것으로 들어가는 로그인이에요",
+  "meaning": "비밀번호 대신 내 기기의 잠금 해제로 로그인하는 방식.",
+  "easy": "비밀번호 대신 내 휴대폰 잠금을 푸는 것으로 들어가는 로그인이에요.",
+  "prompt": "선생님 계정은 비밀번호 대신 패스키로 로그인할 수 있게 해줘",
+  "related": [
+   "face-recognition",
+   "magic-link",
+   "fingerprint-recognition"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "passkey"
+   }
+  },
+  "more": "비밀번호 대신 내 휴대폰 잠금을 푸는 것으로 들어가는 로그인이에요. 지문이나 얼굴로 잠금을 풀면 끝이에요. // 열쇠가 내 기기 안에만 있어서 가짜 사이트에 비밀번호를 뺏길 일이 없어요. // 여럿이 같이 쓰는 학교 태블릿에는 맞지 않을 수 있어요.",
+  "draft": true
+ },
+ {
+  "id": "face-recognition",
+  "ko": "얼굴 인식",
+  "en": "Face Recognition",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 400
+   }
+  ],
+  "short": "카메라가 내 얼굴을 알아보고 잠금을 풀어 주는 방법이에요",
+  "meaning": "카메라로 얼굴을 확인해 잠금을 풀거나 로그인하는 방식.",
+  "easy": "카메라가 내 얼굴을 알아보고 잠금을 풀어 주는 방법이에요.",
+  "prompt": "앱에서 얼굴 정보를 따로 저장하지 말고, 휴대폰에 있는 얼굴 인식으로 잠금을 풀게 해줘",
+  "related": [
+   "fingerprint-recognition",
+   "passkey",
+   "pin-code"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "face-recognition"
+   }
+  },
+  "more": "카메라가 내 얼굴을 알아보고 잠금을 풀어 주는 방법이에요. 아이폰의 Face ID가 대표적이에요. // 웹앱에서는 얼굴을 직접 모으지 말고, 기기에 있는 기능을 패스키로 불러 쓰는 게 안전해요. // 얼굴 정보는 바꿀 수 없는 아주 민감한 개인정보예요.",
+  "draft": true
+ },
+ {
+  "id": "fingerprint-recognition",
+  "ko": "지문 인식",
+  "en": "Fingerprint Recognition",
+  "aliases": [
+   "지문"
+  ],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 401
+   }
+  ],
+  "short": "손가락을 대면 지문을 알아보고 잠금을 풀어 주는 방법이에요",
+  "meaning": "손가락 지문을 확인해 잠금을 풀거나 로그인하는 방식.",
+  "easy": "손가락을 대면 지문을 알아보고 잠금을 풀어 주는 방법이에요.",
+  "prompt": "기록을 열 때 휴대폰의 지문 인식으로 한 번 더 확인하고, 안 되면 비밀번호로 열 수 있게 해줘",
+  "related": [
+   "pin-code",
+   "face-recognition",
+   "qr-code-login"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "fingerprint-recognition"
+   }
+  },
+  "more": "손가락을 대면 지문을 알아보고 잠금을 풀어 주는 방법이에요. // 손에 물이 묻거나 장갑을 끼면 잘 안 될 수 있어서, 비밀번호 같은 다른 방법도 같이 둬요. // 얼굴처럼 지문도 민감한 정보라서, 앱이 직접 모으지 않고 기기 기능을 써요.",
+  "draft": true
+ },
+ {
+  "id": "pin-code",
+  "ko": "간편 비밀번호",
+  "en": "PIN Code",
+  "aliases": [
+   "PIN"
+  ],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 402
+   }
+  ],
+  "short": "숫자 네 자리나 여섯 자리로 된 짧은 비밀번호예요",
+  "meaning": "숫자 4~6자리로 빠르게 들어오는 짧은 비밀번호.",
+  "easy": "숫자 네 자리나 여섯 자리로 된 짧은 비밀번호예요.",
+  "prompt": "숫자판이 있는 간편 비밀번호 네 자리 화면을 만들고, 다섯 번 틀리면 잠시 잠기게 해줘",
+  "related": [
+   "qr-code-login",
+   "fingerprint-recognition",
+   "remember-me"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "pin-code"
+   }
+  },
+  "tryIt": true,
+  "more": "숫자 네 자리나 여섯 자리로 된 짧은 비밀번호예요. 은행 앱에서 자주 봐요. // 인증번호는 그때그때 받는 번호이고, 간편 비밀번호는 내가 정해서 계속 쓰는 번호예요. // 짧아서 맞히기 쉬우니 다섯 번 틀리면 잠기게 해요.",
+  "draft": true
+ },
+ {
+  "id": "qr-code-login",
+  "ko": "QR 로그인",
+  "en": "QR Code Login",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 403
+   }
+  ],
+  "short": "컴퓨터 화면의 QR 코드를 휴대폰으로 찍어서 들어가는 로그인이에요",
+  "meaning": "화면의 QR 코드를 이미 로그인한 휴대폰으로 찍어 들어오는 방식.",
+  "easy": "컴퓨터 화면의 QR 코드를 휴대폰으로 찍어서 들어가는 로그인이에요.",
+  "prompt": "전자칠판에 QR 코드를 띄우고, 내 휴대폰으로 찍으면 들어가지는 QR 로그인을 만들어줘",
+  "related": [
+   "code",
+   "qr-code",
+   "remember-me"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "qr-code-login"
+   }
+  },
+  "more": "컴퓨터 화면의 QR 코드를 휴대폰으로 찍어서 들어가는 로그인이에요. // 전자칠판이나 같이 쓰는 컴퓨터에 비밀번호를 치지 않아도 돼서 안전하고 빨라요. // 학생마다 QR 카드를 나눠 주는 방법도 있는데, 이때는 카드를 잃어버리면 새로 만들 수 있어야 해요.",
+  "draft": true
+ },
+ {
+  "id": "remember-me",
+  "ko": "로그인 유지",
+  "en": "Remember Me",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "로그인 방법",
+    "order": 404
+   }
+  ],
+  "short": "창을 닫았다 다시 열어도 로그인이 그대로 있게 하는 선택이에요",
+  "meaning": "창을 닫았다 열어도 다시 로그인하지 않게 하는 선택.",
+  "easy": "창을 닫았다 다시 열어도 로그인이 그대로 있게 하는 선택이에요.",
+  "prompt": "로그인 화면에 로그인 유지 체크박스를 넣고 처음에는 꺼진 상태로 두되, \"같이 쓰는 컴퓨터에서는 끄세요\"라고 알려줘",
+  "related": [
+   "qr-code-login",
+   "pin-code"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "remember-me"
+   }
+  },
+  "more": "창을 닫았다 다시 열어도 로그인이 그대로 있게 하는 선택이에요. 보통 체크박스로 있어요. // 내 휴대폰에서는 편하지만, 학교 컴퓨터처럼 같이 쓰는 기기에서는 다음 사람이 내 계정을 볼 수 있어요. // 그래서 처음에는 꺼 두는 게 안전해요.",
+  "draft": true
+ },
+ {
   "id": "notification-permission",
   "ko": "알림 권한",
   "en": "Notification Permission",
@@ -10129,7 +12587,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 336
+    "order": 405
    }
   ],
   "short": "앱이 알림을 보내도 되는지 묻는 거예요",
@@ -10158,7 +12616,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 337
+    "order": 406
    }
   ],
   "short": "내 위치를 써도 되는지 묻는 거예요",
@@ -10188,7 +12646,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 338
+    "order": 407
    }
   ],
   "short": "카메라를 켜도 되는지 묻는 거예요",
@@ -10218,7 +12676,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 339
+    "order": 408
    }
   ],
   "short": "허락 창을 띄우기 전에 왜 필요한지 먼저 설명하는 화면이에요",
@@ -10248,7 +12706,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 340
+    "order": 409
    }
   ],
   "short": "휴대폰이나 브라우저가 직접 띄우는 공식 허락 창이에요",
@@ -10278,7 +12736,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 341
+    "order": 410
    }
   ],
   "short": "거절했던 사람에게 필요한 순간 다시 허락을 부탁하는 거예요",
@@ -10308,7 +12766,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 342
+    "order": 411
    }
   ],
   "short": "허락 창을 다시 못 띄울 때 설정에서 켜는 방법을 안내하는 거예요",
@@ -10338,7 +12796,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 343
+    "order": 412
    }
   ],
   "short": "사진 전체 말고 몇 장만 허락한 것처럼 일부만 허락한 상태예요",
@@ -10368,7 +12826,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 344
+    "order": 413
    }
   ],
   "short": "허락을 안 해도 쓸 수 있는 다른 방법을 알려 주는 화면이에요",
@@ -10398,7 +12856,7 @@
    {
     "group": "screens",
     "sub": "권한 묻는 화면",
-    "order": 345
+    "order": 414
    }
   ],
   "short": "녹음하거나 말로 입력하려고 마이크를 써도 되는지 묻는 거예요",
@@ -10427,7 +12885,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 346
+    "order": 415
    }
   ],
   "short": "아직 아무것도 없는 처음 화면이에요",
@@ -10457,7 +12915,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 348
+    "order": 417
    }
   ],
   "short": "고른 조건에 맞는 게 없을 때 보이는 화면이에요",
@@ -10487,7 +12945,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 349
+    "order": 418
    }
   ],
   "short": "인터넷이 끊겼을 때 보이는 화면이에요",
@@ -10517,7 +12975,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 350
+    "order": 419
    }
   ],
   "short": "허락이 없어서 기능을 못 쓸 때 방법을 알려 주는 화면이에요",
@@ -10547,7 +13005,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 351
+    "order": 420
    }
   ],
   "short": "할 일을 다 끝내서 비어 있는 화면이에요",
@@ -10577,7 +13035,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 352
+    "order": 421
    }
   ],
   "short": "마지막 항목을 지워서 비어 버린 화면이에요",
@@ -10607,7 +13065,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 353
+    "order": 422
    }
   ],
   "short": "내용을 못 불러왔을 때 이유와 다시 시도 버튼을 보여 주는 화면이에요",
@@ -10637,7 +13095,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 354
+    "order": 423
    }
   ],
   "short": "아직 열 수 없는 곳이에요",
@@ -10667,7 +13125,7 @@
    {
     "group": "screens",
     "sub": "빈 화면",
-    "order": 355
+    "order": 424
    }
   ],
   "short": "없는 주소로 들어왔을 때 \"길을 잃었어요\"를 보여 주는 화면이에요",
@@ -10697,7 +13155,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 356
+    "order": 425
    }
   ],
   "short": "화면 아래에 잠깐 떴다가 저절로 사라지는 짧은 알림이에요",
@@ -10734,7 +13192,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 357
+    "order": 426
    }
   ],
   "short": "토스트처럼 잠깐 뜨지만 \"되돌리기\" 같은 버튼이 함께 있는 알림이에요",
@@ -10770,7 +13228,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 358
+    "order": 427
    }
   ],
   "short": "화면 위나 아래에 띠처럼 계속 붙어 있는 안내예요",
@@ -10800,7 +13258,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 359
+    "order": 428
    }
   ],
   "short": "화면 한가운데 뜨는 창이에요",
@@ -10833,12 +13291,14 @@
   "id": "inline-error",
   "ko": "인라인 오류",
   "en": "Inline Error",
-  "aliases": [],
+  "aliases": [
+   "오류 문구"
+  ],
   "groups": [
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 361
+    "order": 430
    }
   ],
   "short": "틀린 칸 바로 아래에 빨간 글씨로 알려 주는 오류 안내예요",
@@ -10856,6 +13316,12 @@
     "variant": "inline-error"
    }
   },
+  "vs": [
+   "helper-text"
+  ],
+  "vsNote": {
+   "helper-text": "쓰기 전부터 방법을 알려 주면 도움말(안내) 문구, 잘못 썼을 때 나타나면 오류 문구."
+  },
   "more": "틀린 칸 바로 아래에 오류 글을 보여 주는 안내예요. // 어느 칸이 왜 틀렸는지 그 자리에서 바로 알 수 있어요. // 맨 위에 한꺼번에 보여 주는 것보다 훨씬 고치기 쉬워요.",
   "draft": true
  },
@@ -10868,7 +13334,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 362
+    "order": 431
    }
   ],
   "short": "마우스를 올리면 옆에 뜨는 작은 말풍선 설명이에요",
@@ -10886,6 +13352,7 @@
     "variant": "tooltip"
    }
   },
+  "tryIt": true,
   "vs": [
    "popover"
   ],
@@ -10899,12 +13366,14 @@
   "id": "badge",
   "ko": "배지",
   "en": "Badge",
-  "aliases": [],
+  "aliases": [
+   "알림 배지"
+  ],
   "groups": [
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 364
+    "order": 433
    }
   ],
   "short": "알림 아이콘 구석에 붙는 빨간 숫자나 점이에요",
@@ -10940,7 +13409,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 365
+    "order": 434
    }
   ],
   "short": "누르면 그 옆에 뜨는 작은 창이에요",
@@ -10971,12 +13440,14 @@
   "id": "confirm-dialog",
   "ko": "확인 창",
   "en": "Confirm Dialog",
-  "aliases": [],
+  "aliases": [
+   "컨펌"
+  ],
   "groups": [
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 366
+    "order": 435
    }
   ],
   "short": "\"정말 지울까요?\"처럼 되돌리기 어려운 일 전에 한 번 더 묻는 창이에요",
@@ -10994,6 +13465,12 @@
     "variant": "confirm-dialog"
    }
   },
+  "vs": [
+   "alert"
+  ],
+  "vsNote": {
+   "alert": "알려 주기만 하면 알럿(버튼 하나), 할지 말지 물으면 확인 창(버튼 둘)."
+  },
   "more": "\"정말 지울까요?\"처럼 되돌리기 어려운 일을 하기 전에 한 번 더 묻는 창이에요. // 실수로 누른 것을 막아 줘요. // 버튼 글을 \"예/아니요\"보다 \"삭제하기/취소\"처럼 분명하게 써요.",
   "draft": true
  },
@@ -11006,7 +13483,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 367
+    "order": 436
    }
   ],
   "short": "방금 한 일을 없던 일로 되돌리는 기능이에요",
@@ -11016,7 +13493,7 @@
   "related": [
    "overlay-dim",
    "confirm-dialog",
-   "popover"
+   "notification-center"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -11024,6 +13501,7 @@
     "variant": "undo"
    }
   },
+  "tryIt": true,
   "more": "방금 한 일을 없던 일로 되돌리는 기능이에요. Ctrl+Z가 대표적이에요. // 되돌릴 수 있으면 사람들이 마음 편하게 이것저것 해 볼 수 있어요. // 확인 창을 여러 번 띄우는 것보다 실행 취소를 주는 게 더 편할 때가 많아요.",
   "draft": true
  },
@@ -11036,7 +13514,7 @@
    {
     "group": "screens",
     "sub": "알림·피드백",
-    "order": 368
+    "order": 437
    }
   ],
   "short": "창이 뜰 때 뒤 화면을 반투명하게 덮어 어둡게 하는 막이에요",
@@ -11045,8 +13523,8 @@
   "prompt": "창이 열리면 뒤 화면을 반투명한 검은 오버레이로 덮고, 오버레이를 누르면 닫히게 해줘",
   "related": [
    "modal",
-   "undo",
-   "confirm-dialog"
+   "notification-center",
+   "undo"
   ],
   "anim": {
    "type": "MiniPhone",
@@ -11058,6 +13536,135 @@
   "draft": true
  },
  {
+  "id": "notification-center",
+  "ko": "알림 센터",
+  "en": "Notification Center",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "알림·피드백",
+    "order": 438
+   }
+  ],
+  "short": "받은 알림을 한곳에 모아 두고 다시 볼 수 있는 곳이에요",
+  "meaning": "받은 알림을 한곳에 모아 두고 나중에 다시 볼 수 있는 목록.",
+  "easy": "받은 알림을 한곳에 모아 두고 다시 볼 수 있는 곳이에요.",
+  "prompt": "오른쪽 위 종 버튼을 누르면 받은 알림이 최신순으로 모여 있는 알림 센터가 열리고, 안 읽은 알림에는 파란 점이 붙게 해줘",
+  "related": [
+   "alert",
+   "overlay-dim",
+   "dot-badge"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "notification-center"
+   }
+  },
+  "more": "받은 알림을 한곳에 모아 두고 다시 볼 수 있는 곳이에요. 보통 종 모양 버튼을 누르면 열려요. // 토스트는 잠깐 떴다 사라져서 놓칠 수 있는데, 여기에는 남아 있어요. // 안 읽은 알림에는 점을 붙이고, \"모두 읽음\" 버튼을 같이 두면 편해요.",
+  "draft": true
+ },
+ {
+  "id": "alert",
+  "ko": "알럿",
+  "en": "Alert",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "알림·피드백",
+    "order": 439
+   }
+  ],
+  "short": "꼭 알아야 할 내용을 알리고 '확인'만 누르게 하는 창이에요",
+  "meaning": "꼭 알아야 할 내용을 알리고 '확인' 하나만 누르게 하는 창.",
+  "easy": "꼭 알아야 할 내용을 알리고 '확인'만 누르게 하는 창이에요.",
+  "prompt": "인터넷이 끊기면 \"연결이 끊겼어요\"라고 알려 주고 확인 버튼만 있는 알럿을 띄워줘",
+  "related": [
+   "dot-badge",
+   "notification-center",
+   "live-badge"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "alert"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "confirm-dialog"
+  ],
+  "vsNote": {
+   "confirm-dialog": "알려 주기만 하면 알럿(버튼 하나), 할지 말지 물으면 확인 창(버튼 둘)."
+  },
+  "more": "꼭 알아야 할 내용을 알리고 '확인'만 누르게 하는 창이에요. // 알럿은 알려 주기만 해서 버튼이 하나이고, 확인 창(컨펌)은 할지 말지 물어봐서 버튼이 두 개예요. // 누르기 전에는 다른 일을 못 하니까, 가벼운 소식은 토스트로 알려요.",
+  "draft": true
+ },
+ {
+  "id": "dot-badge",
+  "ko": "닷",
+  "en": "Dot Badge",
+  "aliases": [
+   "알림 점"
+  ],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "알림·피드백",
+    "order": 440
+   }
+  ],
+  "short": "새 소식이 있다고 알려 주는 아주 작은 점이에요",
+  "meaning": "숫자 없이 새 소식이 있다는 것만 알려 주는 작은 점.",
+  "easy": "새 소식이 있다고 알려 주는 아주 작은 점이에요. 숫자는 없어요.",
+  "prompt": "새 글이 올라오면 메뉴 아이콘 오른쪽 위에 작은 닷을 붙이고, 열어 보면 사라지게 해줘",
+  "related": [
+   "live-badge",
+   "alert",
+   "notification-center"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "dot-badge"
+   }
+  },
+  "more": "새 소식이 있다고 알려 주는 아주 작은 점이에요. 숫자는 없어요. // 몇 개인지 중요하면 숫자가 있는 배지를, 있다는 것만 알려도 되면 닷을 써요. // 숫자보다 부담이 적어서 가벼운 소식에 좋아요. 확인하면 바로 사라져야 해요.",
+  "draft": true
+ },
+ {
+  "id": "live-badge",
+  "ko": "라이브 배지",
+  "en": "Live Badge",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "screens",
+    "sub": "알림·피드백",
+    "order": 441
+   }
+  ],
+  "short": "\"지금 하고 있어요!\"를 알려 주는 표시예요",
+  "meaning": "지금 실시간으로 진행 중임을 알려 주는 표시.",
+  "easy": "\"지금 하고 있어요!\"를 알려 주는 표시예요. 보통 LIVE라고 써 있어요.",
+  "prompt": "지금 진행 중인 투표 카드에 점이 천천히 깜빡이는 라이브 배지를 붙이고, 끝나면 없애줘",
+  "related": [
+   "realtime",
+   "dot-badge",
+   "alert"
+  ],
+  "anim": {
+   "type": "MiniPhone",
+   "params": {
+    "variant": "live-badge"
+   }
+  },
+  "more": "\"지금 하고 있어요!\"를 알려 주는 표시예요. 보통 LIVE라고 써 있고 옆의 점이 깜빡여요. // 실시간 방송이나 지금 열려 있는 투표를 찾기 쉽게 해 줘요. // 끝나면 바로 없애야 믿을 수 있어요.",
+  "draft": true
+ },
+ {
   "id": "wizard-multi-step-form",
   "ko": "단계별 입력",
   "en": "Wizard / Multi-step Form",
@@ -11066,7 +13673,7 @@
    {
     "group": "screens",
     "sub": "단계별 진행",
-    "order": 369
+    "order": 442
    }
   ],
   "short": "긴 입력을 여러 화면으로 나눠 한 가지씩 묻는 방식이에요",
@@ -11095,7 +13702,7 @@
    {
     "group": "screens",
     "sub": "단계별 진행",
-    "order": 370
+    "order": 443
    }
   ],
   "short": "내기 전에 쓴 내용을 한눈에 보고 고칠 수 있는 단계예요",
@@ -11125,7 +13732,7 @@
    {
     "group": "screens",
     "sub": "단계별 진행",
-    "order": 371
+    "order": 444
    }
   ],
   "short": "쓰는 중인 글을 자동으로 저장해서 나갔다 와도 이어 쓰게 하는 거예요",
@@ -11155,7 +13762,7 @@
    {
     "group": "screens",
     "sub": "단계별 진행",
-    "order": 372
+    "order": 445
    }
   ],
   "short": "저장 안 하고 나가려 할 때 \"쓴 내용이 사라져요\"라고 묻는 거예요",
@@ -11184,7 +13791,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 373
+    "order": 446
    }
   ],
   "short": "손가락으로 화면을 톡 한 번 누르는 거예요",
@@ -11214,7 +13821,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 374
+    "order": 447
    }
   ],
   "short": "손가락을 떼지 않고 꾹 누르고 있는 거예요",
@@ -11232,6 +13839,7 @@
     "variant": "long-press"
    }
   },
+  "tryIt": true,
   "more": "손가락을 떼지 않고 1초쯤 꾹 누르고 있는 동작이에요. // 숨은 메뉴가 나오거나, 옮기기 모드로 바뀌어요. // 눈에 보이지 않는 기능이라서 꼭 필요한 일은 버튼으로도 할 수 있게 해요.",
   "draft": true
  },
@@ -11244,7 +13852,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 375
+    "order": 448
    }
   ],
   "short": "손가락으로 화면을 쓱 미는 거예요",
@@ -11275,7 +13883,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 376
+    "order": 449
    }
   ],
   "short": "목록 한 줄을 옆으로 밀면 삭제 버튼이 나오는 거예요",
@@ -11293,6 +13901,7 @@
     "variant": "swipe-to-delete"
    }
   },
+  "tryIt": true,
   "more": "목록의 한 줄을 옆으로 밀면 뒤에서 삭제 버튼이 나오는 동작이에요. // 메일, 메시지 앱에서 많이 써요. // 끝까지 밀면 바로 지워지게 할 때는 되돌리기를 꼭 줘요.",
   "draft": true
  },
@@ -11305,7 +13914,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 377
+    "order": 450
    }
   ],
   "short": "꾹 누른 채로 끌어서 옮기는 거예요",
@@ -11336,7 +13945,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 378
+    "order": 451
    }
   ],
   "short": "두 손가락을 벌리면 커지고 오므리면 작아지는 거예요",
@@ -11366,7 +13975,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 379
+    "order": 452
    }
   ],
   "short": "화면을 톡톡 빠르게 두 번 누르는 거예요",
@@ -11384,6 +13993,7 @@
     "variant": "double-tap"
    }
   },
+  "tryIt": true,
   "more": "화면을 톡톡 빠르게 두 번 누르는 동작이에요. // 사진 확대, 좋아요 누르기에 많이 써요. // 한 번 탭과 헷갈리지 않게 꼭 필요한 곳에만 써요.",
   "draft": true
  },
@@ -11396,7 +14006,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 380
+    "order": 453
    }
   ],
   "short": "목록 맨 위에서 아래로 당겼다 놓으면 새 내용을 불러오는 거예요",
@@ -11414,6 +14024,7 @@
     "variant": "pull-to-refresh"
    }
   },
+  "tryIt": true,
   "more": "목록 맨 위에서 아래로 당겼다 놓으면 새 내용을 불러오는 동작이에요. // 당기는 동안 빙글 표시가 나와서 새로고침 중인 걸 알려 줘요. // 새 소식이 자주 바뀌는 목록에 잘 맞아요.",
   "draft": true
  },
@@ -11426,7 +14037,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 381
+    "order": 454
    }
   ],
   "short": "화면 맨 끝에서 안쪽으로 밀어 뒤로 가거나 메뉴를 여는 거예요",
@@ -11458,7 +14069,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 382
+    "order": 455
    }
   ],
   "short": "무언가를 끌어서 다른 칸에 놓는 거예요",
@@ -11488,7 +14099,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 383
+    "order": 456
    }
   ],
   "short": "마우스 오른쪽 버튼을 눌러 숨은 메뉴를 여는 거예요",
@@ -11498,7 +14109,7 @@
   "related": [
    "keyboard-shortcut",
    "drag-and-drop",
-   "edge-swipe"
+   "double-tap-to-like"
   ],
   "anim": {
    "type": "Finger",
@@ -11518,7 +14129,7 @@
    {
     "group": "gesture",
     "sub": "제스처",
-    "order": 384
+    "order": 457
    }
   ],
   "short": "키 몇 개를 같이 눌러 기능을 바로 하는 거예요",
@@ -11527,8 +14138,8 @@
   "prompt": "스페이스로 다음 카드, 왼쪽 화살표로 이전 카드로 가는 키보드 단축키를 넣어줘",
   "related": [
    "run",
-   "right-click",
-   "drag-and-drop"
+   "double-tap-to-like",
+   "right-click"
   ],
   "anim": {
    "type": "Finger",
@@ -11540,6 +14151,36 @@
   "draft": true
  },
  {
+  "id": "double-tap-to-like",
+  "ko": "더블 탭 좋아요",
+  "en": "Double-tap to Like",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "gesture",
+    "sub": "제스처",
+    "order": 458
+   }
+  ],
+  "short": "사진을 빠르게 두 번 누르면 하트가 뜨는 동작이에요",
+  "meaning": "사진을 빠르게 두 번 누르면 하트가 뜨며 좋아요가 되는 동작.",
+  "easy": "사진을 빠르게 두 번 누르면 하트가 뜨는 동작이에요.",
+  "prompt": "친구 그림을 빠르게 두 번 누르면 가운데에 큰 하트가 떴다 사라지는 더블 탭 좋아요를 넣어줘",
+  "related": [
+   "keyboard-shortcut",
+   "right-click"
+  ],
+  "anim": {
+   "type": "Finger",
+   "params": {
+    "variant": "double-tap-to-like"
+   }
+  },
+  "tryIt": true,
+  "more": "사진을 빠르게 두 번 누르면 하트가 뜨는 동작이에요. 인스타그램에서 볼 수 있어요. // 작은 버튼을 찾지 않아도 사진 아무 데나 누르면 돼서 편해요. // 두 번 누르기 어려운 사람도 있으니 하트 버튼도 꼭 같이 둬요.",
+  "draft": true
+ },
+ {
   "id": "multiple-choice",
   "ko": "객관식",
   "en": "Multiple Choice",
@@ -11548,7 +14189,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 385
+    "order": 459
    }
   ],
   "short": "보기 여러 개 중 하나를 고르는 문제예요",
@@ -11566,6 +14207,7 @@
     "variant": "multiple-choice"
    }
   },
+  "tryIt": true,
   "more": "보기 여러 개 중에서 정답 하나를 고르는 문제예요. // 누르기만 하면 돼서 쓰기 어려운 학생도 쉽게 풀 수 있어요. // 보기 순서를 섞으면 외워서 맞히는 걸 막을 수 있어요.",
   "draft": true
  },
@@ -11578,7 +14220,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 386
+    "order": 460
    }
   ],
   "short": "맞으면 O, 틀리면 X를 고르는 문제예요",
@@ -11596,6 +14238,7 @@
     "variant": "true-false"
    }
   },
+  "tryIt": true,
   "more": "문장이 맞으면 O, 틀리면 X를 고르는 문제예요. // 가장 간단해서 수업 시작할 때 몸풀기로 좋아요. // O와 X 버튼을 크게 만들면 저학년도 쉽게 눌러요.",
   "draft": true
  },
@@ -11608,7 +14251,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 387
+    "order": 461
    }
   ],
   "short": "왼쪽과 오른쪽에서 짝이 되는 것끼리 잇는 문제예요",
@@ -11638,7 +14281,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 388
+    "order": 462
    }
   ],
   "short": "카드를 알맞은 바구니에 끌어다 넣는 활동이에요",
@@ -11668,7 +14311,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 389
+    "order": 463
    }
   ],
   "short": "섞인 카드를 올바른 차례로 늘어놓는 활동이에요",
@@ -11686,6 +14329,7 @@
     "variant": "ordering"
    }
   },
+  "tryIt": true,
   "more": "섞여 있는 카드를 올바른 차례로 늘어놓는 활동이에요. // 이야기 순서, 실험 순서, 하루 일과처럼 차례를 익힐 때 좋아요. // 카드를 끌어서 자리를 바꾸게 만들어요.",
   "draft": true
  },
@@ -11698,7 +14342,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 390
+    "order": 464
    }
   ],
   "short": "문장 속 빈칸에 알맞은 낱말을 넣는 문제예요",
@@ -11728,7 +14372,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 391
+    "order": 465
    }
   ],
   "short": "앞면은 문제, 뒤집으면 답이 나오는 카드예요",
@@ -11746,6 +14390,7 @@
     "variant": "flashcard"
    }
   },
+  "tryIt": true,
   "more": "앞면에는 문제, 뒤집으면 답이 나오는 카드예요. // 카드를 뒤집으며 혼자서 외우고 확인할 수 있어요. // \"알아요 / 몰라요\"를 고르게 해서 모르는 카드만 다시 보여 주면 좋아요.",
   "draft": true
  },
@@ -11758,7 +14403,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 392
+    "order": 466
    }
   ],
   "short": "맞히면 칭찬, 틀리면 부드럽게 다시 해 보자고 알려 주는 반응이에요",
@@ -11788,7 +14433,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 393
+    "order": 467
    }
   ],
   "short": "막힐 때 누르면 조금씩 도움을 주는 버튼이에요",
@@ -11818,7 +14463,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 394
+    "order": 468
    }
   ],
   "short": "처음부터 또는 틀린 것만 다시 풀게 하는 버튼이에요",
@@ -11828,7 +14473,7 @@
   "related": [
    "result-screen",
    "hint",
-   "answer-feedback"
+   "tracing"
   ],
   "anim": {
    "type": "DragQuiz",
@@ -11848,7 +14493,7 @@
    {
     "group": "learn",
     "sub": "문제 풀기",
-    "order": 395
+    "order": 469
    }
   ],
   "short": "몇 개 맞혔는지, 칭찬, 다음 활동을 보여 주는 마지막 화면이에요",
@@ -11856,8 +14501,9 @@
   "easy": "몇 개 맞혔는지, 칭찬, 다음 활동을 보여 주는 마지막 화면이에요.",
   "prompt": "문제를 다 풀면 맞힌 개수와 칭찬 문구, 다음 활동 버튼이 있는 결과 화면을 보여줘",
   "related": [
+   "tracing",
    "retry",
-   "hint"
+   "listen-and-choose"
   ],
   "anim": {
    "type": "DragQuiz",
@@ -11869,6 +14515,66 @@
   "draft": true
  },
  {
+  "id": "tracing",
+  "ko": "따라 쓰기",
+  "en": "Tracing",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "learn",
+    "sub": "문제 풀기",
+    "order": 470
+   }
+  ],
+  "short": "흐린 글자 위를 손가락으로 따라 그리는 활동이에요",
+  "meaning": "흐린 글자나 선 위를 손가락으로 따라 그리는 활동.",
+  "easy": "흐린 글자 위를 손가락으로 따라 그리는 활동이에요.",
+  "prompt": "화면 가운데 흐린 'ㄱ' 글자 위를 손가락으로 따라 쓰기 할 수 있게 하고, 끝까지 그리면 칭찬이 나오게 해줘",
+  "related": [
+   "listen-and-choose",
+   "result-screen",
+   "retry"
+  ],
+  "anim": {
+   "type": "DragQuiz",
+   "params": {
+    "variant": "tracing"
+   }
+  },
+  "tryIt": true,
+  "more": "흐린 글자 위를 손가락으로 따라 그리는 활동이에요. 글씨 쓰기 공책의 점선 글자와 같아요. // 시작점과 방향을 화살표로 알려 주면 획순도 함께 익힐 수 있어요. // 조금 벗어나도 괜찮게 넉넉히 봐 주면 손 움직임이 서툰 학생도 할 수 있어요.",
+  "draft": true
+ },
+ {
+  "id": "listen-and-choose",
+  "ko": "듣고 고르기",
+  "en": "Listen and Choose",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "learn",
+    "sub": "문제 풀기",
+    "order": 471
+   }
+  ],
+  "short": "소리를 듣고 맞는 그림이나 낱말을 고르는 문제예요",
+  "meaning": "소리를 듣고 맞는 그림이나 낱말을 고르는 문제.",
+  "easy": "소리를 듣고 맞는 그림이나 낱말을 고르는 문제예요.",
+  "prompt": "스피커 버튼을 누르면 \"사과\"라고 읽어 주고, 그림 네 개 중 맞는 것을 누르는 듣고 고르기 문제를 만들어줘",
+  "related": [
+   "tracing",
+   "result-screen"
+  ],
+  "anim": {
+   "type": "DragQuiz",
+   "params": {
+    "variant": "listen-and-choose"
+   }
+  },
+  "more": "소리를 듣고 맞는 그림이나 낱말을 고르는 문제예요. // 글을 아직 못 읽어도 풀 수 있어서 한글을 배우는 학생에게 좋아요. // 소리는 여러 번 다시 들을 수 있게 하고, 그림은 크게 보여 줘요.",
+  "draft": true
+ },
+ {
   "id": "score",
   "ko": "점수",
   "en": "Score",
@@ -11877,7 +14583,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 396
+    "order": 472
    }
   ],
   "short": "맞히거나 해낸 만큼 올라가는 숫자예요",
@@ -11894,6 +14600,12 @@
     "variant": "score"
    }
   },
+  "vs": [
+   "experience-points"
+  ],
+  "vsNote": {
+   "experience-points": "점수는 이번 판의 결과, 경험치는 판이 끝나도 계속 쌓이는 것."
+  },
   "more": "맞히거나 해낸 만큼 올라가는 숫자예요. // 노력한 만큼 눈에 보여서 의욕이 생겨요. // 점수가 오를 때 숫자가 톡 튀거나 올라가는 효과를 주면 더 신나요.",
   "draft": true
  },
@@ -11906,7 +14618,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 397
+    "order": 473
    }
   ],
   "short": "남은 시간을 숫자나 줄어드는 막대로 보여 주는 거예요",
@@ -11924,6 +14636,7 @@
     "variant": "timer"
    }
   },
+  "tryIt": true,
   "more": "남은 시간을 숫자나 줄어드는 막대로 보여 주는 장치예요. // 긴장감을 주고 집중하게 해 줘요. // 시간이 부담되는 학생을 위해 타이머를 끌 수 있게 하면 좋아요.",
   "draft": true
  },
@@ -11936,7 +14649,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 398
+    "order": 474
    }
   ],
   "short": "틀릴 때마다 하나씩 줄어드는 하트예요",
@@ -11966,7 +14679,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 399
+    "order": 475
    }
   ],
   "short": "길 위의 동그라미를 하나씩 깨며 앞으로 나아가는 지도예요",
@@ -11996,7 +14709,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 400
+    "order": 476
    }
   ],
   "short": "해냈을 때 받는 스티커, 별, 배지 같은 선물이에요",
@@ -12026,7 +14739,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 401
+    "order": 477
    }
   ],
   "short": "점수가 높은 순서대로 줄 세운 순위표예요",
@@ -12056,7 +14769,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 402
+    "order": 478
    }
   ],
   "short": "룰렛을 돌리거나 카드를 섞어 아무거나 하나 뽑는 거예요",
@@ -12074,6 +14787,7 @@
     "variant": "random-picker-spinner-wheel"
    }
   },
+  "tryIt": true,
   "more": "룰렛을 돌리거나 카드를 섞어서 아무거나 하나 뽑는 장치예요. // 발표자 뽑기, 문제 고르기를 공정하고 재미있게 해 줘요. // 돌아가는 동안 두근두근하게 천천히 멈추게 해요.",
   "draft": true
  },
@@ -12086,7 +14800,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 403
+    "order": 479
    }
   ],
   "short": "굴려서 나온 숫자만큼 움직이는 장치예요",
@@ -12104,6 +14818,7 @@
     "variant": "dice-roll"
    }
   },
+  "tryIt": true,
   "more": "굴려서 나온 숫자만큼 움직이거나 정하는 장치예요. // 보드게임처럼 운이 섞여서 재미가 생겨요. // 굴러가는 움직임과 소리를 넣으면 진짜 같아요.",
   "draft": true
  },
@@ -12116,7 +14831,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 404
+    "order": 480
    }
   ],
   "short": "버튼, 정답, 오답에 붙는 짧은 소리예요",
@@ -12126,7 +14841,7 @@
   "related": [
    "gamification",
    "dice-roll",
-   "random-picker-spinner-wheel"
+   "streak"
   ],
   "anim": {
    "type": "DragQuiz",
@@ -12146,7 +14861,7 @@
    {
     "group": "learn",
     "sub": "게임 장치",
-    "order": 405
+    "order": 481
    }
   ],
   "short": "점수, 레벨, 보상 같은 게임 재미를 공부에 더하는 방법이에요",
@@ -12156,7 +14871,7 @@
   "related": [
    "score",
    "reward",
-   "sound-effect"
+   "streak"
   ],
   "anim": {
    "type": "DragQuiz",
@@ -12168,6 +14883,76 @@
   "draft": true
  },
  {
+  "id": "streak",
+  "ko": "연속 기록",
+  "en": "Streak",
+  "aliases": [
+   "스트릭"
+  ],
+  "groups": [
+   {
+    "group": "learn",
+    "sub": "게임 장치",
+    "order": 482
+   }
+  ],
+  "short": "며칠 동안 빠지지 않고 했는지 세어 주는 거예요",
+  "meaning": "며칠 동안 빠지지 않고 했는지 세어 보여 주는 장치.",
+  "easy": "며칠 동안 빠지지 않고 했는지 세어 주는 거예요. \"5일 연속!\"처럼요.",
+  "prompt": "첫 화면에 이번 주 동그라미 일곱 개를 놓고, 책을 읽은 날마다 채워지면서 \"5일 연속\"처럼 연속 기록이 보이게 해줘",
+  "related": [
+   "experience-points",
+   "gamification",
+   "sound-effect"
+  ],
+  "anim": {
+   "type": "DragQuiz",
+   "params": {
+    "variant": "streak"
+   }
+  },
+  "more": "며칠 동안 빠지지 않고 했는지 세어 주는 거예요. \"5일 연속!\"처럼 보여 줘요. // 숫자가 쌓이는 게 아까워서 매일 하고 싶어져요. // 하루 빠졌다고 0이 되면 속상할 수 있어서, 쉬는 날을 하루쯤 봐주는 방법도 있어요.",
+  "draft": true
+ },
+ {
+  "id": "experience-points",
+  "ko": "경험치",
+  "en": "Experience Points",
+  "aliases": [
+   "XP"
+  ],
+  "groups": [
+   {
+    "group": "learn",
+    "sub": "게임 장치",
+    "order": 483
+   }
+  ],
+  "short": "활동할 때마다 조금씩 쌓이고, 다 차면 레벨이 올라가는 점수예요",
+  "meaning": "활동할 때마다 쌓이고, 다 차면 레벨이 올라가는 점수.",
+  "easy": "활동할 때마다 조금씩 쌓이고, 다 차면 레벨이 올라가는 점수예요.",
+  "prompt": "문제를 풀 때마다 경험치 막대가 10씩 차오르고, 다 차면 레벨이 하나 올라가게 해줘",
+  "related": [
+   "streak",
+   "gamification"
+  ],
+  "anim": {
+   "type": "DragQuiz",
+   "params": {
+    "variant": "experience-points"
+   }
+  },
+  "tryIt": true,
+  "vs": [
+   "score"
+  ],
+  "vsNote": {
+   "score": "점수는 이번 판의 결과, 경험치는 판이 끝나도 계속 쌓이는 것."
+  },
+  "more": "활동할 때마다 조금씩 쌓이고, 다 차면 레벨이 올라가는 점수예요. 영어로 줄여서 XP라고 해요. // 일반 점수는 이번 판이 끝나면 새로 시작하지만, 경험치는 계속 모여요. // 틀려도 조금은 쌓이게 하면 도전하는 것 자체를 칭찬해 줄 수 있어요.",
+  "draft": true
+ },
+ {
   "id": "drawing-canvas",
   "ko": "캔버스 그리기",
   "en": "Drawing Canvas",
@@ -12176,7 +14961,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 406
+    "order": 484
    }
   ],
   "short": "손가락이나 펜으로 자유롭게 그리는 도화지예요",
@@ -12193,6 +14978,7 @@
     "variant": "drawing-canvas"
    }
   },
+  "tryIt": true,
   "more": "손가락이나 펜으로 자유롭게 그리는 도화지 같은 화면이에요. // 색, 굵기, 지우개, 되돌리기 버튼이 함께 있으면 좋아요. // 태블릿에서 그림 그리기, 따라 쓰기 활동에 써요.",
   "draft": true
  },
@@ -12205,7 +14991,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 407
+    "order": 485
    }
   ],
   "short": "그림의 칸을 눌러 색을 채우는 활동이에요",
@@ -12213,9 +14999,9 @@
   "easy": "그림의 칸을 눌러 색을 채우는 활동이에요.",
   "prompt": "선 그림의 칸을 누르면 고른 색으로 채워지는 색칠하기 활동을 만들어줘",
   "related": [
+   "fill",
    "sticker-placement",
-   "drawing-canvas",
-   "customization-dress-up"
+   "drawing-canvas"
   ],
   "anim": {
    "type": "DragQuiz",
@@ -12223,6 +15009,7 @@
     "variant": "coloring"
    }
   },
+  "tryIt": true,
   "more": "그림의 칸을 눌러 색을 채우는 활동이에요. // 선 밖으로 나갈 걱정 없이 누르기만 하면 칸이 칠해져요. // 색 고르기 판을 크게 만들면 어린 학생도 쉽게 해요.",
   "draft": true
  },
@@ -12235,7 +15022,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 408
+    "order": 486
    }
   ],
   "short": "그림 조각을 끌어다 배경 위에 붙이는 활동이에요",
@@ -12265,7 +15052,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 409
+    "order": 487
    }
   ],
   "short": "얼굴, 옷, 소품을 골라 바꿔 입히는 활동이에요",
@@ -12295,7 +15082,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 410
+    "order": 488
    }
   ],
   "short": "다 만든 것을 그림 파일로 내려받는 기능이에요",
@@ -12325,7 +15112,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 411
+    "order": 489
    }
   ],
   "short": "다 만든 것을 종이로 뽑는 기능이에요",
@@ -12355,7 +15142,7 @@
    {
     "group": "learn",
     "sub": "만들기 활동",
-    "order": 412
+    "order": 490
    }
   ],
   "short": "친구들 작품을 한곳에 모아 함께 보는 화면이에요",
@@ -12384,7 +15171,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 413
+    "order": 491
    }
   ],
   "short": "중요한 것일수록 크고 진하게 해서 무엇부터 볼지 정해 주는 거예요",
@@ -12413,7 +15200,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 414
+    "order": 492
    }
   ],
   "short": "요소 사이의 빈 공간이에요",
@@ -12443,7 +15230,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 415
+    "order": 493
    }
   ],
   "short": "관련 있는 것끼리 가까이 두면 한 묶음으로 보이는 원리예요",
@@ -12473,7 +15260,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 416
+    "order": 494
    }
   ],
   "short": "요소들의 끝이나 가운데를 한 줄로 맞추는 거예요",
@@ -12503,7 +15290,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 417
+    "order": 495
    }
   ],
   "short": "같은 기능은 어디서나 같은 모양, 같은 자리, 같은 이름으로 두는 거예요",
@@ -12533,7 +15320,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 418
+    "order": 496
    }
   ],
   "short": "글이 얼마나 읽기 쉬운지예요",
@@ -12563,7 +15350,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 419
+    "order": 497
    }
   ],
   "short": "한 번에 생각해야 하는 양이에요",
@@ -12593,7 +15380,7 @@
    {
     "group": "ux",
     "sub": "보기 쉽게",
-    "order": 420
+    "order": 498
    }
   ],
   "short": "처음엔 꼭 필요한 것만 보여 주고, 더 필요하면 펼쳐 보게 하는 거예요",
@@ -12622,7 +15409,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 421
+    "order": 499
    }
   ],
   "short": "생김새만 보고도 \"눌러도 되겠다\"를 알 수 있게 하는 거예요",
@@ -12651,7 +15438,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 422
+    "order": 500
    }
   ],
   "short": "누르거나 입력하면 바로 반응을 보여 주는 거예요",
@@ -12681,7 +15468,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 423
+    "order": 501
    }
   ],
   "short": "손가락으로 누를 수 있는 범위예요",
@@ -12711,7 +15498,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 424
+    "order": 502
    }
   ],
   "short": "버튼이 크고 가까울수록 빠르고 정확하게 누를 수 있다는 법칙이에요",
@@ -12741,7 +15528,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 425
+    "order": 503
    }
   ],
   "short": "고를 게 많을수록 고르는 데 오래 걸린다는 법칙이에요",
@@ -12773,7 +15560,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 426
+    "order": 504
    }
   ],
   "short": "처음부터 골라져 있는 값이에요",
@@ -12809,7 +15596,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 427
+    "order": 505
    }
   ],
   "short": "실수하기 전에 막는 거예요",
@@ -12839,7 +15626,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 428
+    "order": 506
    }
   ],
   "short": "실수해도 원래대로 돌아갈 수 있게 하는 거예요",
@@ -12869,7 +15656,7 @@
    {
     "group": "ux",
     "sub": "쓰기 쉽게",
-    "order": 429
+    "order": 507
    }
   ],
   "short": "사용자를 속여서 원하지 않는 걸 고르게 만드는 나쁜 설계예요",
@@ -12898,7 +15685,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 430
+    "order": 508
    }
   ],
   "short": "얼마나 쉽고 빠르고 실수 없이 쓸 수 있는지예요",
@@ -12927,7 +15714,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 431
+    "order": 509
    }
   ],
   "short": "이 앱을 쓸 대표 사용자를 한 사람처럼 그려 본 가상 인물이에요",
@@ -12957,7 +15744,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 432
+    "order": 510
    }
   ],
   "short": "사용자가 처음 알게 된 순간부터 다 쓸 때까지 겪는 일의 흐름이에요",
@@ -12987,7 +15774,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 433
+    "order": 511
    }
   ],
   "short": "메뉴와 내용을 어떻게 나누고 묶을지 정한 지도예요",
@@ -13017,7 +15804,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 434
+    "order": 512
    }
   ],
   "short": "실제 사용자가 써 보는 모습을 보며 불편한 곳을 찾는 거예요",
@@ -13047,7 +15834,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 435
+    "order": 513
    }
   ],
   "short": "두 가지 안을 나눠 보여 주고 어느 쪽이 더 나은지 비교하는 거예요",
@@ -13077,7 +15864,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 436
+    "order": 514
    }
   ],
   "short": "어려운 낱말 대신 짧고 쉬운 말로 안내하는 거예요",
@@ -13107,7 +15894,7 @@
    {
     "group": "ux",
     "sub": "사용자 이해하기",
-    "order": 437
+    "order": 515
    }
   ],
   "short": "처음부터 누구나 쓸 수 있게 만드는 설계예요",
@@ -13136,7 +15923,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 438
+    "order": 516
    }
   ],
   "short": "화면 크기에 맞춰 배치가 알아서 바뀌는 거예요",
@@ -13166,7 +15953,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 439
+    "order": 517
    }
   ],
   "short": "배치가 바뀌는 화면 너비 기준이에요",
@@ -13196,7 +15983,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 440
+    "order": 518
    }
   ],
   "short": "지금 화면에 실제로 보이는 영역이에요",
@@ -13228,7 +16015,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 441
+    "order": 519
    }
   ],
   "short": "화면을 이루는 가장 작은 점이에요",
@@ -13259,7 +16046,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 442
+    "order": 520
    }
   ],
   "short": "휴대폰 화면부터 먼저 만들고 큰 화면으로 넓혀 가는 방식이에요",
@@ -13289,7 +16076,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 443
+    "order": 521
    }
   ],
   "short": "기기를 눕혔을 때와 세웠을 때 화면 방향이에요",
@@ -13319,7 +16106,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 444
+    "order": 522
    }
   ],
   "short": "스크롤해도 화면의 같은 자리에 딱 붙어 있는 거예요",
@@ -13352,7 +16139,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 445
+    "order": 523
    }
   ],
   "short": "평소엔 같이 움직이다가 끝에 닿으면 그 자리에 붙는 거예요",
@@ -13385,7 +16172,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 446
+    "order": 524
    }
   ],
   "short": "요소가 겹칠 때 무엇이 위에 올라올지 정하는 순서예요",
@@ -13415,7 +16202,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 447
+    "order": 525
    }
   ],
   "short": "내용이 상자보다 커서 밖으로 삐져나오는 거예요",
@@ -13445,7 +16232,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 448
+    "order": 526
    }
   ],
   "short": "요소를 가로·세로 한가운데에 놓는 거예요",
@@ -13475,7 +16262,7 @@
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 449
+    "order": 527
    }
   ],
   "short": "브라우저 메뉴까지 숨기고 화면 전체를 쓰는 모드예요",
@@ -13500,12 +16287,14 @@
   "id": "safe-area",
   "ko": "안전 영역",
   "en": "Safe Area",
-  "aliases": [],
+  "aliases": [
+   "세이프 에어리어"
+  ],
   "groups": [
    {
     "group": "size",
     "sub": "반응형과 위치",
-    "order": 450
+    "order": 528
    }
   ],
   "short": "휴대폰 노치나 아래 막대에 가리지 않는 안쪽 영역이에요",
@@ -13514,8 +16303,8 @@
   "prompt": "아이폰 노치와 아래 막대에 가리지 않게 위아래 안전 영역만큼 여백을 띄워줘",
   "related": [
    "home-indicator",
-   "fullscreen",
-   "center-alignment"
+   "indicator",
+   "fullscreen"
   ],
   "anim": {
    "type": "ResizeFrame",
@@ -13535,7 +16324,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 451
+    "order": 529
    }
   ],
   "short": "크롬, 사파리, 엣지 어디서나 똑같이 보이고 작동하는지예요",
@@ -13564,7 +16353,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 452
+    "order": 530
    }
   ],
   "short": "컴퓨터에서 휴대폰·태블릿 크기로 미리 보는 기능이에요",
@@ -13594,7 +16383,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 453
+    "order": 531
    }
   ],
   "short": "교실 큰 화면용이에요",
@@ -13624,7 +16413,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 454
+    "order": 532
    }
   ],
   "short": "웹앱을 휴대폰 홈 화면에 아이콘으로 깔아 앱처럼 쓰는 거예요",
@@ -13654,7 +16443,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 455
+    "order": 533
    }
   ],
   "short": "인터넷이 끊겨도 일부 기능을 쓸 수 있게 하는 거예요",
@@ -13684,7 +16473,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 456
+    "order": 534
    }
   ],
   "short": "종이로 뽑을 때만 버튼을 숨기고 A4에 맞추는 꾸밈이에요",
@@ -13714,7 +16503,7 @@
    {
     "group": "size",
     "sub": "기기와 브라우저",
-    "order": 457
+    "order": 535
    }
   ],
   "short": "활동하는 동안 화면이 저절로 꺼지지 않게 하는 거예요",
@@ -13743,7 +16532,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 458
+    "order": 536
    }
   ],
   "short": "웹페이지를 만드는 세 언어예요",
@@ -13772,7 +16561,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 459
+    "order": 537
    }
   ],
   "short": "사용자가 보고 만지는 화면 쪽이에요",
@@ -13804,7 +16593,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 460
+    "order": 538
    }
   ],
   "short": "화면 뒤에서 저장하고 처리하는 쪽이에요",
@@ -13837,7 +16626,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 461
+    "order": 539
    }
   ],
   "short": "버튼, 카드처럼 여러 번 다시 쓰는 화면 조각이에요",
@@ -13868,7 +16657,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 462
+    "order": 540
    }
   ],
   "short": "화면이 지금 기억하는 값이에요",
@@ -13898,7 +16687,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 463
+    "order": 541
    }
   ],
   "short": "값을 담아 두는 이름 붙은 상자예요",
@@ -13928,7 +16717,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 464
+    "order": 542
    }
   ],
   "short": "여러 번 쓰는 일을 묶어 이름 붙인 거예요",
@@ -13958,7 +16747,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 465
+    "order": 543
    }
   ],
   "short": "누르기, 입력하기, 스크롤처럼 사용자가 한 행동이에요",
@@ -13988,7 +16777,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 466
+    "order": 544
    }
   ],
   "short": "\"만약 ~이면 이렇게, 아니면 저렇게\"처럼 상황에 따라 다르게 하는 코드예요",
@@ -14018,7 +16807,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 467
+    "order": 545
    }
   ],
   "short": "같은 일을 여러 번 되풀이하는 코드예요",
@@ -14048,7 +16837,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 468
+    "order": 546
    }
   ],
   "short": "여러 값을 순서대로 담은 목록이에요",
@@ -14078,7 +16867,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 469
+    "order": 547
    }
   ],
   "short": "데이터를 \"이름: 값\" 짝으로 적는 형식이에요",
@@ -14108,7 +16897,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 470
+    "order": 548
    }
   ],
   "short": "코드 안에 사람 보라고 적어 두는 메모예요",
@@ -14138,7 +16927,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 471
+    "order": 549
    }
   ],
   "short": "데이터를 기다리는 동안에도 화면이 멈추지 않게 하는 방식이에요",
@@ -14168,7 +16957,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 472
+    "order": 550
    }
   ],
   "short": "아무거나 무작위로 뽑는 기능이에요",
@@ -14198,7 +16987,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 473
+    "order": 551
    }
   ],
   "short": "앱을 만드는 틀과 규칙을 통째로 주는 도구예요",
@@ -14231,7 +17020,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 474
+    "order": 552
    }
   ],
   "short": "필요한 기능만 골라 가져다 쓰는 코드 묶음이에요",
@@ -14266,7 +17055,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 475
+    "order": 553
    }
   ],
   "short": "화면, 꾸밈, 기능을 파일 하나에 다 넣은 간단한 웹앱이에요",
@@ -14302,7 +17091,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 476
+    "order": 554
    }
   ],
   "short": "화면과 기능을 여러 파일(컴포넌트)로 나눠 만드는 앱이에요",
@@ -14338,7 +17127,7 @@
    {
     "group": "build",
     "sub": "코드 기본",
-    "order": 477
+    "order": 555
    }
   ],
   "short": "다른 사람이 만든 코드 묶음을 내 프로젝트로 내려받는 거예요",
@@ -14368,7 +17157,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 478
+    "order": 556
    }
   ],
   "short": "프로젝트 파일을 어떤 폴더에 나눠 담았는지예요",
@@ -14397,7 +17186,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 479
+    "order": 557
    }
   ],
   "short": "파일이 있는 위치 주소예요",
@@ -14427,7 +17216,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 480
+    "order": 558
    }
   ],
   "short": "파일 이름 끝의 .html, .png 같은 부분이에요",
@@ -14457,7 +17246,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 481
+    "order": 559
    }
   ],
   "short": "파일 이름은 영어 소문자, 숫자, 하이픈(-)만 써요",
@@ -14488,7 +17277,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 482
+    "order": 560
    }
   ],
   "short": "사이트에 들어오면 가장 먼저 열리는 첫 파일이에요",
@@ -14518,7 +17307,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 483
+    "order": 561
    }
   ],
   "short": "이 프로젝트가 무엇이고 어떻게 쓰는지 적은 설명서 파일이에요",
@@ -14548,7 +17337,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 484
+    "order": 562
    }
   ],
   "short": "코드를 쓰고 고치는 프로그램이에요",
@@ -14578,7 +17367,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 485
+    "order": 563
    }
   ],
   "short": "글자 명령어로 컴퓨터에 일을 시키는 검은 창이에요",
@@ -14608,7 +17397,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 486
+    "order": 564
    }
   ],
   "short": "브라우저에서 F12로 여는 점검 도구예요",
@@ -14638,7 +17427,7 @@
    {
     "group": "build",
     "sub": "파일과 도구",
-    "order": 487
+    "order": 565
    }
   ],
   "short": "편집기나 브라우저에 기능을 더해 주는 추가 프로그램이에요",
@@ -14668,7 +17457,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 488
+    "order": 566
    }
   ],
   "short": "정보를 표처럼 쌓아 두고 꺼내 쓰는 저장소예요",
@@ -14704,7 +17493,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 489
+    "order": 567
    }
   ],
   "short": "데이터로 하는 네 가지 일이에요",
@@ -14734,7 +17523,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 490
+    "order": 568
    }
   ],
   "short": "데이터베이스의 표예요",
@@ -14764,7 +17553,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 491
+    "order": 569
    }
   ],
   "short": "표에 어떤 칸이 있고 무엇을 넣을지 정한 설계도예요",
@@ -14794,7 +17583,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 492
+    "order": 570
    }
   ],
   "short": "내 브라우저 안에 작게 저장하는 곳이에요",
@@ -14830,7 +17619,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 493
+    "order": 571
    }
   ],
   "short": "사진이나 파일을 올려 두는 창고예요",
@@ -14860,7 +17649,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 494
+    "order": 572
    }
   ],
   "short": "구글 시트를 데이터베이스처럼 쓰는 방법이에요",
@@ -14890,7 +17679,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 495
+    "order": 573
    }
   ],
   "short": "쉼표로 칸을 나눈 표 파일이에요",
@@ -14920,7 +17709,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 496
+    "order": 574
    }
   ],
   "short": "다른 서비스와 데이터를 주고받는 창구예요",
@@ -14938,6 +17727,12 @@
     "variant": "api"
    }
   },
+  "vs": [
+   "webhook"
+  ],
+  "vsNote": {
+   "webhook": "API는 내가 필요할 때 물어보는 것, 웹훅은 일이 생겼을 때 저쪽에서 먼저 알려 주는 것."
+  },
   "more": "다른 서비스와 데이터를 주고받는 정해진 창구예요. // 식당 주문 창구처럼, 정해진 방식으로 주문하면(날씨 알려 줘) 그 서비스가 결과를 돌려줘요(오늘 맑음). // 날씨, 번역, 지도, AI 같은 기능을 내 앱에 붙일 때 API를 써요.",
   "draft": true
  },
@@ -14950,7 +17745,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 497
+    "order": 575
    }
   ],
   "short": "API를 쓸 수 있게 해 주는 비밀 열쇠예요",
@@ -14980,7 +17775,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 498
+    "order": 576
    }
   ],
   "short": "API 키 같은 비밀 값을 코드 밖 금고에 따로 두는 방법이에요",
@@ -15010,7 +17805,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 499
+    "order": 577
    }
   ],
   "short": "들어온 사람이 누구인지 확인하는 기능이에요",
@@ -15040,7 +17835,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 500
+    "order": 578
    }
   ],
   "short": "다른 사람이 바꾼 내용이 새로고침 없이 바로 보이는 거예요",
@@ -15070,7 +17865,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 501
+    "order": 579
    }
   ],
   "short": "데이터를 따로 복사해 두는 거예요",
@@ -15080,7 +17875,7 @@
   "related": [
    "sync",
    "realtime",
-   "authentication"
+   "webhook"
   ],
   "anim": {
    "type": "FlowDiagram",
@@ -15100,7 +17895,7 @@
    {
     "group": "build",
     "sub": "데이터와 저장",
-    "order": 502
+    "order": 580
    }
   ],
   "short": "컴퓨터와 휴대폰처럼 여러 기기의 내용을 똑같이 맞추는 거예요",
@@ -15108,8 +17903,9 @@
   "easy": "컴퓨터와 휴대폰처럼 여러 기기의 내용을 똑같이 맞추는 거예요.",
   "prompt": "교실 컴퓨터에서 한 기록이 집 휴대폰에서도 보이게 동기화해줘",
   "related": [
+   "webhook",
    "backup",
-   "realtime"
+   "serverless-function"
   ],
   "anim": {
    "type": "FlowDiagram",
@@ -15121,6 +17917,72 @@
   "draft": true
  },
  {
+  "id": "webhook",
+  "ko": "웹훅",
+  "en": "Webhook",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "build",
+    "sub": "데이터와 저장",
+    "order": 581
+   }
+  ],
+  "short": "어떤 일이 생기면 다른 서비스가 내 앱에 저절로 알려 주는 방식이에요",
+  "meaning": "어떤 일이 생기면 다른 서비스가 내 앱에 자동으로 알려 주는 방식.",
+  "easy": "어떤 일이 생기면 다른 서비스가 내 앱에 저절로 알려 주는 방식이에요.",
+  "prompt": "설문이 새로 제출되면 웹훅으로 우리 학년 메신저 방에 \"새 답변이 왔어요\"라고 알려 주게 해줘",
+  "related": [
+   "serverless-function",
+   "sync",
+   "backup"
+  ],
+  "anim": {
+   "type": "FlowDiagram",
+   "params": {
+    "variant": "webhook"
+   }
+  },
+  "vs": [
+   "api"
+  ],
+  "vsNote": {
+   "api": "API는 내가 필요할 때 물어보는 것, 웹훅은 일이 생겼을 때 저쪽에서 먼저 알려 주는 것."
+  },
+  "more": "어떤 일이 생기면 다른 서비스가 내 앱에 저절로 알려 주는 방식이에요. // API가 내가 가게에 전화해서 \"나왔어요?\" 하고 묻는 거라면, 웹훅은 가게가 \"나왔어요!\" 하고 먼저 전화해 주는 거예요. // 설문이 제출되면 메신저로 알림 보내기 같은 일에 써요.",
+  "draft": true
+ },
+ {
+  "id": "serverless-function",
+  "ko": "서버리스 함수",
+  "en": "Serverless Function",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "build",
+    "sub": "데이터와 저장",
+    "order": 582
+   }
+  ],
+  "short": "서버를 따로 돌보지 않아도, 부를 때만 잠깐 일하고 쉬는 뒤쪽 코드예요",
+  "meaning": "서버를 따로 관리하지 않고, 필요할 때만 잠깐 실행되는 백엔드 코드.",
+  "easy": "서버를 따로 돌보지 않아도, 부를 때만 잠깐 일하고 쉬는 뒤쪽 코드예요.",
+  "prompt": "API 키가 브라우저에 보이지 않게, AI에게 물어보는 부분은 서버리스 함수로 옮겨줘",
+  "related": [
+   "code",
+   "run",
+   "backend"
+  ],
+  "anim": {
+   "type": "FlowDiagram",
+   "params": {
+    "variant": "serverless-function"
+   }
+  },
+  "more": "서버를 따로 돌보지 않아도, 부를 때만 잠깐 일하고 쉬는 뒤쪽 코드예요. // 하루 종일 켜 둔 가게가 아니라, 주문이 올 때만 문을 여는 가게 같아요. // API 키처럼 화면 코드에 두면 안 되는 비밀을 숨겨 두고 대신 일을 시킬 때 많이 써요.",
+  "draft": true
+ },
+ {
   "id": "personal-information",
   "ko": "개인정보",
   "en": "Personal Information",
@@ -15129,7 +17991,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 503
+    "order": 583
    }
   ],
   "short": "이름, 얼굴, 연락처처럼 누구인지 알 수 있는 정보예요",
@@ -15158,7 +18020,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 504
+    "order": 584
    }
   ],
   "short": "실명 대신 번호나 별명으로 바꿔 누구인지 모르게 하는 거예요",
@@ -15188,7 +18050,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 505
+    "order": 585
    }
   ],
   "short": "주소창의 자물쇠 표시예요",
@@ -15218,7 +18080,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 506
+    "order": 586
    }
   ],
   "short": "누가 보고 누가 고칠 수 있는지 정하는 거예요",
@@ -15248,7 +18110,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 507
+    "order": 587
    }
   ],
   "short": "데이터베이스에서 각자 자기 기록만 보게 막는 규칙이에요",
@@ -15278,7 +18140,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 508
+    "order": 588
    }
   ],
   "short": "비밀 열쇠(API 키)를 공개된 곳에 올려 남이 쓸 수 있게 되는 사고예요",
@@ -15310,7 +18172,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 509
+    "order": 589
    }
   ],
   "short": "누구나 코드를 볼 수 있는 저장소예요",
@@ -15346,7 +18208,7 @@
    {
     "group": "build",
     "sub": "보안과 개인정보",
-    "order": 510
+    "order": 590
    }
   ],
   "short": "나와 초대한 사람만 볼 수 있는 저장소예요",
@@ -15354,6 +18216,8 @@
   "easy": "나와 초대한 사람만 볼 수 있는 저장소예요.",
   "prompt": "학생 정보가 들어 있으니 깃허브에 비공개 저장소로 만드는 방법을 단계별로 알려줘",
   "related": [
+   "rate-limiting",
+   "gitignore",
    "secret-leak"
   ],
   "anim": {
@@ -15372,6 +18236,68 @@
   "draft": true
  },
  {
+  "id": "rate-limiting",
+  "ko": "요청 횟수 제한",
+  "en": "Rate Limiting",
+  "aliases": [
+   "레이트 리밋"
+  ],
+  "groups": [
+   {
+    "group": "build",
+    "sub": "보안과 개인정보",
+    "order": 591
+   }
+  ],
+  "short": "짧은 시간에 너무 여러 번 요청하지 못하게 막는 거예요",
+  "meaning": "짧은 시간에 너무 많이 요청하지 못하게 막는 것.",
+  "easy": "짧은 시간에 너무 여러 번 요청하지 못하게 막는 거예요.",
+  "prompt": "AI에게 물어보는 기능에 한 사람이 1분에 5번까지만 쓸 수 있도록 요청 횟수 제한을 넣고, 넘으면 \"잠시 뒤에 다시 해 주세요\"라고 보여줘",
+  "related": [
+   "gitignore",
+   "private-repository",
+   "public-repository"
+  ],
+  "anim": {
+   "type": "FlowDiagram",
+   "params": {
+    "variant": "rate-limiting"
+   }
+  },
+  "more": "짧은 시간에 너무 여러 번 요청하지 못하게 막는 거예요. \"1분에 10번까지\"처럼 정해요. // 누가 버튼을 마구 누르거나 나쁜 마음으로 계속 부르면 요금이 많이 나오거나 앱이 느려질 수 있어요. // AI 기능처럼 쓸 때마다 돈이 드는 곳에는 꼭 넣어 두는 게 좋아요.",
+  "draft": true
+ },
+ {
+  "id": "gitignore",
+  "ko": ".gitignore",
+  "en": "Gitignore",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "build",
+    "sub": "보안과 개인정보",
+    "order": 592
+   }
+  ],
+  "short": "깃허브에 올리지 말아야 할 파일 이름을 적어 두는 목록이에요",
+  "meaning": "깃허브에 올리지 않을 파일 이름을 적어 두는 파일.",
+  "easy": "깃허브에 올리지 말아야 할 파일 이름을 적어 두는 목록이에요.",
+  "prompt": "깃허브에 올리기 전에 .env 파일과 node_modules 폴더가 올라가지 않도록 .gitignore 파일을 만들어줘",
+  "related": [
+   "github",
+   "rate-limiting",
+   "private-repository"
+  ],
+  "anim": {
+   "type": "FlowDiagram",
+   "params": {
+    "variant": "gitignore"
+   }
+  },
+  "more": "깃허브에 올리지 말아야 할 파일 이름을 적어 두는 목록이에요. 이름 앞의 점까지가 파일 이름이에요. // 비밀 키가 든 .env 파일을 여기에 적어 두면 실수로 올라가는 걸 막아 줘요. // 이미 올린 파일은 나중에 적어도 사라지지 않으니, 처음 만들 때 적어 두는 게 좋아요.",
+  "draft": true
+ },
+ {
   "id": "console",
   "ko": "콘솔",
   "en": "Console",
@@ -15380,7 +18306,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 511
+    "order": 593
    }
   ],
   "short": "오류 메시지가 쌓이는 점검 창이에요",
@@ -15411,7 +18337,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 512
+    "order": 594
    }
   ],
   "short": "무엇이 잘못됐는지 알려 주는 글이에요",
@@ -15442,7 +18368,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 513
+    "order": 595
    }
   ],
   "short": "만든 의도와 다르게 작동하는 문제예요",
@@ -15472,7 +18398,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 514
+    "order": 596
    }
   ],
   "short": "버그가 왜 생겼는지 찾아서 고치는 과정이에요",
@@ -15502,7 +18428,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 515
+    "order": 597
    }
   ],
   "short": "빨리 열려고 브라우저에 저장해 둔 예전 파일이에요",
@@ -15532,7 +18458,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 516
+    "order": 598
    }
   ],
   "short": "예전 파일(캐시)을 무시하고 새로 불러오는 거예요",
@@ -15542,7 +18468,7 @@
   "related": [
    "cache",
    "localhost",
-   "debugging"
+   "cors-error"
   ],
   "anim": {
    "type": "FlowDiagram",
@@ -15562,7 +18488,7 @@
    {
     "group": "build",
     "sub": "문제 해결",
-    "order": 517
+    "order": 599
    }
   ],
   "short": "인터넷에 올리기 전에 내 컴퓨터에서만 열어 보는 주소예요",
@@ -15572,7 +18498,7 @@
   "related": [
    "url",
    "deploy",
-   "hard-refresh"
+   "cors-error"
   ],
   "anim": {
    "type": "FlowDiagram",
@@ -15584,6 +18510,67 @@
   "draft": true
  },
  {
+  "id": "cors-error",
+  "ko": "CORS 오류",
+  "en": "CORS Error",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "build",
+    "sub": "문제 해결",
+    "order": 600
+   }
+  ],
+  "short": "다른 사이트의 데이터를 허락 없이 가져오려 할 때 브라우저가 막는 오류예요",
+  "meaning": "브라우저가 다른 주소의 데이터를 허락 없이 가져오지 못하게 막아서 나는 오류.",
+  "easy": "다른 사이트의 데이터를 허락 없이 가져오려 할 때 브라우저가 막는 오류예요.",
+  "prompt": "콘솔에 CORS 오류가 떠. 데이터를 주는 서버 쪽에서 내 사이트 주소를 허락하도록 고쳐줘",
+  "related": [
+   "browser",
+   "url",
+   "timeout"
+  ],
+  "anim": {
+   "type": "FlowDiagram",
+   "params": {
+    "variant": "cors-error"
+   }
+  },
+  "more": "다른 사이트의 데이터를 허락 없이 가져오려 할 때 브라우저가 막는 오류예요. // 다른 반 교실에 들어가려면 그 반 선생님의 허락이 필요한 것과 비슷해요. // 내 화면 코드가 아니라 데이터를 주는 쪽에서 허락해야 풀려요. 콘솔에 CORS라는 글자가 보이면 이 문제예요.",
+  "draft": true
+ },
+ {
+  "id": "timeout",
+  "ko": "시간 초과",
+  "en": "Timeout",
+  "aliases": [
+   "타임아웃"
+  ],
+  "groups": [
+   {
+    "group": "build",
+    "sub": "문제 해결",
+    "order": 601
+   }
+  ],
+  "short": "정해 둔 시간 안에 답이 오지 않아서 기다리기를 멈추는 거예요",
+  "meaning": "정해 둔 시간 안에 답이 오지 않아 기다리기를 멈추는 것.",
+  "easy": "정해 둔 시간 안에 답이 오지 않아서 기다리기를 멈추는 거예요.",
+  "prompt": "데이터를 불러올 때 10초가 지나면 시간 초과로 멈추고, \"다시 시도\" 버튼을 보여줘",
+  "related": [
+   "cors-error",
+   "localhost"
+  ],
+  "anim": {
+   "type": "FlowDiagram",
+   "params": {
+    "variant": "timeout"
+   }
+  },
+  "more": "정해 둔 시간 안에 답이 오지 않아서 기다리기를 멈추는 거예요. // 전화를 걸었는데 계속 안 받으면 끊는 것과 같아요. // 인터넷이 느리거나 일이 너무 클 때 생겨요. 끝없이 기다리게 하지 말고 \"다시 시도\" 버튼을 보여 주면 좋아요.",
+  "draft": true
+ },
+ {
   "id": "github",
   "ko": "깃허브",
   "en": "GitHub",
@@ -15592,7 +18579,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 518
+    "order": 602
    }
   ],
   "short": "코드를 저장하고, 바뀐 기록을 남기고, 함께 작업하는 사이트예요",
@@ -15623,7 +18610,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 519
+    "order": 603
    }
   ],
   "short": "프로젝트 파일과 바뀐 기록을 모아 둔 보관함이에요",
@@ -15653,7 +18640,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 520
+    "order": 604
    }
   ],
   "short": "지금까지 바꾼 내용을 기록으로 저장하는 거예요",
@@ -15683,7 +18670,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 521
+    "order": 605
    }
   ],
   "short": "내 컴퓨터의 커밋을 깃허브에 올리는 거예요",
@@ -15713,7 +18700,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 522
+    "order": 606
    }
   ],
   "short": "깃허브의 최신 내용을 내 컴퓨터로 가져오는 거예요",
@@ -15743,7 +18730,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 523
+    "order": 607
    }
   ],
   "short": "깃허브 저장소 전체를 내 컴퓨터로 복사해 오는 거예요",
@@ -15773,7 +18760,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 524
+    "order": 608
    }
   ],
   "short": "남의 저장소를 내 계정으로 복사해서 따로 고치는 거예요",
@@ -15803,7 +18790,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 525
+    "order": 609
    }
   ],
   "short": "원본은 그대로 두고 갈래를 나눠 실험하는 거예요",
@@ -15833,7 +18820,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 526
+    "order": 610
    }
   ],
   "short": "나눴던 갈래(브랜치)를 원본에 합치는 거예요",
@@ -15863,7 +18850,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 527
+    "order": 611
    }
   ],
   "short": "\"제가 고친 것 합쳐 주세요\" 하고 검토를 부탁하는 거예요",
@@ -15893,7 +18880,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 528
+    "order": 612
    }
   ],
   "short": "두 사람이 같은 곳을 다르게 고쳐서 자동으로 못 합치는 상황이에요",
@@ -15923,7 +18910,7 @@
    {
     "group": "build",
     "sub": "버전 관리",
-    "order": 529
+    "order": 613
    }
   ],
   "short": "고칠 점이나 할 일을 적어 두는 게시글이에요",
@@ -15952,7 +18939,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 530
+    "order": 614
    }
   ],
   "short": "만든 웹앱을 인터넷에 올려 누구나 주소로 열 수 있게 하는 거예요",
@@ -15983,7 +18970,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 531
+    "order": 615
    }
   ],
   "short": "쓴 코드를 인터넷에 올릴 수 있는 최종 파일로 포장하는 과정이에요",
@@ -16013,7 +19000,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 532
+    "order": 616
    }
   ],
   "short": "포장하다가 실패한 거예요",
@@ -16043,7 +19030,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 533
+    "order": 617
    }
   ],
   "short": "정식 주소 말고 시험용 주소로 먼저 올려 보는 거예요",
@@ -16073,7 +19060,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 534
+    "order": 618
    }
   ],
   "short": "진짜 사용자가 쓰는 최종 주소에 올린 상태예요",
@@ -16103,7 +19090,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 535
+    "order": 619
    }
   ],
   "short": "웹사이트 파일을 인터넷에 올려 두는 서비스예요",
@@ -16133,7 +19120,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 536
+    "order": 620
    }
   ],
   "short": "서버 처리 없이 파일만으로 보이는 사이트예요",
@@ -16163,7 +19150,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 537
+    "order": 621
    }
   ],
   "short": "웹사이트 이름 주소예요",
@@ -16193,7 +19180,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 538
+    "order": 622
    }
   ],
   "short": "vercel.app 같은 기본 주소 대신 내 주소를 연결하는 거예요",
@@ -16223,7 +19210,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 539
+    "order": 623
    }
   ],
   "short": "브라우저 탭에 보이는 작은 아이콘이에요",
@@ -16253,7 +19240,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 540
+    "order": 624
    }
   ],
   "short": "카톡에 주소를 보내면 뜨는 그림과 제목이에요",
@@ -16283,7 +19270,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 541
+    "order": 625
    }
   ],
   "short": "카메라로 찍으면 주소로 이동하는 네모 무늬예요",
@@ -16313,7 +19300,7 @@
    {
     "group": "build",
     "sub": "배포와 공유",
-    "order": 542
+    "order": 626
    }
   ],
   "short": "남이 만든 코드나 디자인을 어디까지 써도 되는지 정한 약속이에요",
@@ -16343,7 +19330,7 @@
    {
     "group": "build",
     "sub": "속도",
-    "order": 543
+    "order": 627
    }
   ],
   "short": "사이트가 열리는 데 걸리는 시간이에요",
@@ -16372,7 +19359,7 @@
    {
     "group": "build",
     "sub": "속도",
-    "order": 544
+    "order": 628
    }
   ],
   "short": "화질은 지키면서 그림 파일 크기를 줄이는 거예요",
@@ -16402,7 +19389,7 @@
    {
     "group": "build",
     "sub": "속도",
-    "order": 545
+    "order": 629
    }
   ],
   "short": "그림을 화면에 보일 때가 돼서야 불러오는 거예요",
@@ -16432,7 +19419,7 @@
    {
     "group": "build",
     "sub": "속도",
-    "order": 546
+    "order": 630
    }
   ],
   "short": "파일 크기예요",
@@ -16461,7 +19448,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 547
+    "order": 631
    }
   ],
   "short": "AI에게 주는 요청 글이에요",
@@ -16491,7 +19478,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 548
+    "order": 632
    }
   ],
   "short": "누가 쓰는지, 무엇을 만들지, 어떤 모양인지, 무엇은 하지 말지를 넣어 요청하는 거예요",
@@ -16524,7 +19511,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 549
+    "order": 633
    }
   ],
   "short": "무엇을, 누구를 위해, 어떤 기능으로 만들지 정리한 기획서예요",
@@ -16554,7 +19541,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 550
+    "order": 634
    }
   ],
   "short": "색 없이 상자와 선으로만 그린 화면 뼈대예요",
@@ -16587,7 +19574,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 551
+    "order": 635
    }
   ],
   "short": "색과 글꼴까지 입혀 진짜처럼 보이게 만든 멈춘 그림이에요",
@@ -16620,7 +19607,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 552
+    "order": 636
    }
   ],
   "short": "눌러 볼 수 있게 이어 놓은 시험용 화면이에요",
@@ -16653,7 +19640,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 553
+    "order": 637
    }
   ],
   "short": "원하는 느낌을 보여 주는 참고 그림이나 사이트예요",
@@ -16683,7 +19670,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 554
+    "order": 638
    }
   ],
   "short": "색, 글꼴, 버튼 모양을 정해 둔 규칙 모음이에요",
@@ -16713,7 +19700,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 555
+    "order": 639
    }
   ],
   "short": "디자인 규칙 값에 붙인 이름이에요",
@@ -16743,7 +19730,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 556
+    "order": 640
    }
   ],
   "short": "사용자가 첫 화면부터 목표까지 거치는 화면 순서예요",
@@ -16773,7 +19760,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 557
+    "order": 641
    }
   ],
   "short": "장애가 있거나 환경이 달라도 누구나 쓸 수 있게 만드는 거예요",
@@ -16803,7 +19790,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 558
+    "order": 642
    }
   ],
   "short": "그림을 볼 수 없는 사람에게 읽어 주는 그림 설명이에요",
@@ -16833,7 +19820,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 559
+    "order": 643
    }
   ],
   "short": "\"이런 식으로\" 하고 원하는 결과의 예를 같이 보여 주는 거예요",
@@ -16863,7 +19850,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 560
+    "order": 644
    }
   ],
   "short": "\"버튼은 3개까지\"처럼 꼭 지켜야 할 조건을 함께 말하는 거예요",
@@ -16893,7 +19880,7 @@
    {
     "group": "ai",
     "sub": "기획과 요청",
-    "order": 561
+    "order": 645
    }
   ],
   "short": "다 됐는지 확인할 기준 목록이에요",
@@ -16922,7 +19909,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 562
+    "order": 646
    }
   ],
   "short": "바로 만들지 말고 계획을 먼저 보여 달라고 해서 방향을 맞추는 거예요",
@@ -16951,7 +19938,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 563
+    "order": 647
    }
   ],
   "short": "한 번에 다 시키지 말고 화면 하나, 기능 하나씩 부탁하는 거예요",
@@ -16981,7 +19968,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 564
+    "order": 648
    }
   ],
   "short": "만들고, 보고, 고치기를 되풀이하는 방식이에요",
@@ -17011,7 +19998,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 565
+    "order": 649
    }
   ],
   "short": "화면을 찍어서 \"여기 이 부분\"을 짚어 고쳐 달라고 하는 방법이에요",
@@ -17041,7 +20028,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 566
+    "order": 650
    }
   ],
   "short": "오류가 나면 설명하지 말고 에러 메시지를 통째로 붙여 넣는 거예요",
@@ -17072,7 +20059,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 567
+    "order": 651
    }
   ],
   "short": "잘 작동할 때마다 따로 저장해 두는 거예요",
@@ -17103,7 +20090,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 568
+    "order": 652
    }
   ],
   "short": "문제가 생기면 잘 되던 예전 버전으로 돌아가는 거예요",
@@ -17134,7 +20121,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 569
+    "order": 653
    }
   ],
   "short": "겉모습과 기능은 그대로 두고 코드만 깔끔하게 정리하는 거예요",
@@ -17164,7 +20151,7 @@
    {
     "group": "ai",
     "sub": "작업 흐름",
-    "order": 570
+    "order": 654
    }
   ],
   "short": "대화가 너무 길어 AI가 헷갈리면 요약을 들고 새 대화에서 이어가는 거예요",
@@ -17195,7 +20182,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 571
+    "order": 655
    }
   ],
   "short": "AI가 코드를 답으로 주면, 내가 복사해서 파일에 붙여 넣는 방식이에요",
@@ -17230,7 +20217,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 572
+    "order": 656
    }
   ],
   "short": "AI가 파일을 직접 만들고 고치고 실행까지 하는 방식이에요",
@@ -17266,7 +20253,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 573
+    "order": 657
    }
   ],
   "short": "파일을 읽고 고치고 실행까지 스스로 이어서 하는 AI예요",
@@ -17296,7 +20283,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 574
+    "order": 658
    }
   ],
   "short": "AI의 두뇌 종류예요",
@@ -17326,7 +20313,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 575
+    "order": 659
    }
   ],
   "short": "AI가 글을 읽고 쓰는 조각 단위예요",
@@ -17356,7 +20343,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 576
+    "order": 660
    }
   ],
   "short": "AI가 지금 대화에서 기억하고 참고하는 내용이에요",
@@ -17386,7 +20373,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 577
+    "order": 661
    }
   ],
   "short": "매번 말하지 않아도 AI가 늘 지키는 규칙이에요",
@@ -17404,6 +20391,12 @@
     "variant": "project-instructions"
    }
   },
+  "vs": [
+   "skill"
+  ],
+  "vsNote": {
+   "skill": "프로젝트 지침은 늘 읽는 규칙, 스킬은 그 일을 할 때만 꺼내 보는 설명서."
+  },
   "more": "매번 말하지 않아도 AI가 그 프로젝트에서 늘 지키는 규칙이에요. // \"말투는 ~해요, 색은 파란색 계열, 학생 이름은 저장하지 않기\"처럼 적어 두면 새 대화에서도 알아서 지켜요. // 이 사전의 CLAUDE.md 파일이 바로 프로젝트 지침이에요.",
   "draft": true
  },
@@ -17416,7 +20409,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 578
+    "order": 662
    }
   ],
   "short": "글뿐 아니라 그림, 화면 캡처, 파일도 함께 알아듣는 AI예요",
@@ -17446,7 +20439,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 579
+    "order": 663
    }
   ],
   "short": "AI가 노션, 피그마 같은 다른 서비스에 연결해 일하게 하는 통로예요",
@@ -17456,7 +20449,7 @@
   "related": [
    "hallucination",
    "multimodal",
-   "project-instructions"
+   "skill"
   ],
   "anim": {
    "type": "ChatFlow",
@@ -17476,7 +20469,7 @@
    {
     "group": "ai",
     "sub": "AI 도구 이해하기",
-    "order": 580
+    "order": 664
    }
   ],
   "short": "AI가 없는 사실이나 기능을 그럴듯하게 지어내는 거예요",
@@ -17484,8 +20477,9 @@
   "easy": "AI가 없는 사실이나 기능을 그럴듯하게 지어내는 거예요.",
   "prompt": "없는 기능을 지어내는 할루시네이션일 수 있으니, 방금 말한 기능이 정말 있는지 공식 문서로 확인해줘",
   "related": [
+   "skill",
    "connector-mcp",
-   "multimodal"
+   "subagent"
   ],
   "anim": {
    "type": "ChatFlow",
@@ -17494,6 +20488,131 @@
    }
   },
   "more": "AI가 없는 사실이나 없는 기능을 진짜처럼 그럴듯하게 지어내는 거예요. // 자신 있게 말해도 틀릴 수 있어서, \"이 도구에 그런 기능이 있어?\"처럼 중요한 건 직접 확인해요. // 특히 사람 이름, 날짜, 출처, 버튼 위치 같은 구체적인 내용은 한 번 더 확인해요.",
+  "draft": true
+ },
+ {
+  "id": "skill",
+  "ko": "스킬",
+  "en": "Skill",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "ai",
+    "sub": "AI 도구 이해하기",
+    "order": 665
+   }
+  ],
+  "short": "어떤 일을 하는 방법을 적어 두면 AI가 필요할 때 꺼내 보는 설명서예요",
+  "meaning": "특정한 일을 하는 방법을 적어 두고 AI가 필요할 때 꺼내 쓰게 하는 설명서.",
+  "easy": "어떤 일을 하는 방법을 적어 두면 AI가 필요할 때 꺼내 보는 설명서예요.",
+  "prompt": "방금 학습지를 만든 순서와 규칙을 스킬로 정리해서, 다음에도 똑같은 모양으로 만들 수 있게 해줘",
+  "related": [
+   "subagent",
+   "hallucination",
+   "slash-command"
+  ],
+  "anim": {
+   "type": "ChatFlow",
+   "params": {
+    "variant": "skill"
+   }
+  },
+  "vs": [
+   "project-instructions"
+  ],
+  "vsNote": {
+   "project-instructions": "프로젝트 지침은 늘 읽는 규칙, 스킬은 그 일을 할 때만 꺼내 보는 설명서."
+  },
+  "more": "어떤 일을 하는 방법을 적어 두면 AI가 필요할 때 꺼내 보는 설명서예요. // 프로젝트 지침은 늘 읽는 학급 규칙이고, 스킬은 그 일을 할 때만 펴 보는 활동 안내서 같아요. // \"학습지는 이런 모양으로 만들기\"처럼 자주 시키는 일을 한 번 적어 두면 매번 설명하지 않아도 돼요.",
+  "draft": true
+ },
+ {
+  "id": "subagent",
+  "ko": "서브에이전트",
+  "en": "Subagent",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "ai",
+    "sub": "AI 도구 이해하기",
+    "order": 666
+   }
+  ],
+  "short": "AI가 일을 나누어 맡기는 또 다른 도우미 AI예요",
+  "meaning": "큰 일을 나누어 맡아 따로 일하고 결과만 알려 주는 도우미 AI.",
+  "easy": "AI가 일을 나누어 맡기는 또 다른 도우미 AI예요.",
+  "prompt": "화면 다섯 개를 서브에이전트에게 하나씩 나눠서 점검하게 하고, 찾은 문제를 한 표로 모아줘",
+  "related": [
+   "slash-command",
+   "skill",
+   "knowledge-cutoff"
+  ],
+  "anim": {
+   "type": "ChatFlow",
+   "params": {
+    "variant": "subagent"
+   }
+  },
+  "more": "AI가 일을 나누어 맡기는 또 다른 도우미 AI예요. 모둠장이 모둠원에게 할 일을 나눠 주는 것과 같아요. // 여러 곳을 한꺼번에 조사하거나, 서로 상관없는 일을 같이 할 때 빨라요. // 대신 사용량이 더 많이 들 수 있어서 작은 일에는 필요 없어요.",
+  "draft": true
+ },
+ {
+  "id": "slash-command",
+  "ko": "슬래시 명령어",
+  "en": "Slash Command",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "ai",
+    "sub": "AI 도구 이해하기",
+    "order": 667
+   }
+  ],
+  "short": "\"/\"로 시작하는 짧은 말로 정해진 일을 바로 시키는 방법이에요",
+  "meaning": "/로 시작하는 짧은 말을 입력해 정해진 일을 바로 시키는 방법.",
+  "easy": "\"/\"로 시작하는 짧은 말로 정해진 일을 바로 시키는 방법이에요.",
+  "prompt": "배포하기 전에 늘 하는 점검 순서를 /점검 이라는 슬래시 명령어로 만들어줘",
+  "related": [
+   "knowledge-cutoff",
+   "subagent",
+   "skill"
+  ],
+  "anim": {
+   "type": "ChatFlow",
+   "params": {
+    "variant": "slash-command"
+   }
+  },
+  "more": "\"/\"로 시작하는 짧은 말로 정해진 일을 바로 시키는 방법이에요. // 긴 설명 대신 단축 번호를 누르는 것과 같아요. // 입력창에 /만 쳐 보면 쓸 수 있는 명령어 목록이 나오는 도구가 많아요. 도구마다 명령어가 달라요.",
+  "draft": true
+ },
+ {
+  "id": "knowledge-cutoff",
+  "ko": "지식 기준일",
+  "en": "Knowledge Cutoff",
+  "aliases": [],
+  "groups": [
+   {
+    "group": "ai",
+    "sub": "AI 도구 이해하기",
+    "order": 668
+   }
+  ],
+  "short": "AI가 어느 날짜까지의 내용을 배웠는지를 말해요",
+  "meaning": "AI가 배운 내용이 어느 날짜까지인지를 나타내는 날.",
+  "easy": "AI가 어느 날짜까지의 내용을 배웠는지를 말해요. 그 뒤의 일은 모를 수 있어요.",
+  "prompt": "네 지식 기준일 뒤에 바뀌었을 수 있으니, 이 도구의 지금 사용법을 인터넷에서 찾아보고 알려줘",
+  "related": [
+   "slash-command",
+   "subagent"
+  ],
+  "anim": {
+   "type": "ChatFlow",
+   "params": {
+    "variant": "knowledge-cutoff"
+   }
+  },
+  "more": "AI가 어느 날짜까지의 내용을 배웠는지를 말해요. 그 뒤의 일은 모를 수 있어요. // 작년에 찍은 교과서에 올해 일이 없는 것과 같아요. // 새로 나온 도구나 요금처럼 자주 바뀌는 건 \"인터넷에서 찾아보고 알려 줘\"라고 해요.",
   "draft": true
  }
 ]

@@ -1,0 +1,160 @@
+.ic { position: absolute; display: block; }
+.ic > svg { display: block; width: 100%; height: 100%; }
+.svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+.run { animation: run 3s infinite both; }
+@keyframes run { 0%, 10% { transform: none; } 70%, 100% { transform: translateX(63em); } }
+
+/* 아이콘 움직임 */
+.pop { animation: pop 2.6s infinite both; }
+@keyframes pop { 0%, 12% { transform: scale(0); } 24% { transform: scale(1.22); } 32% { transform: scale(0.94); } 38%, 90% { transform: none; opacity: 1; } 100% { transform: none; opacity: 0; } }
+.fill { animation: fill 3s var(--ease) infinite both; }
+@keyframes fill { 0%, 15% { clip-path: inset(100% 0 0 0); } 55%, 90% { clip-path: inset(0); opacity: 1; } 100% { clip-path: inset(0); opacity: 0; } }
+.burstC { animation: burstC 2.4s infinite both; }
+@keyframes burstC { 0%, 14% { transform: scale(0.7); } 24% { transform: scale(1.12); } 34%, 100% { transform: none; } }
+.ray { position: absolute; left: 50em; top: 45em; width: 0; height: 0; }
+.ray i { position: absolute; left: -1em; top: -18em; width: 2em; height: 7em; border-radius: 1em; background: var(--blue); animation: ray 2.4s ease-out infinite both; }
+@keyframes ray { 0%, 18% { transform: translateY(6em) scaleY(0); opacity: 1; } 34% { transform: translateY(-3em); opacity: 1; } 50%, 100% { transform: translateY(-9em) scaleY(0.2); opacity: 0; } }
+.draw svg * { stroke-dasharray: 60 200; animation: draw 3.4s ease-in-out infinite both; }
+@keyframes draw { 0%, 5% { stroke-dashoffset: 60; } 60%, 92% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+.flyOut { animation: flyOut 2.8s infinite both; }
+@keyframes flyOut { 0%, 25% { transform: none; opacity: 1; } 34% { transform: translate(-3em, 3em); } 58% { transform: translate(52em, -52em) scale(0.6); opacity: 1; } 59%, 78% { transform: translate(52em, -52em); opacity: 0; } 80% { transform: scale(0.8); opacity: 0; } 90%, 100% { transform: none; opacity: 1; } }
+.spin { animation: spin 2.4s cubic-bezier(0.5, 0, 0.2, 1) infinite both; }
+@keyframes spin { 0%, 20% { transform: none; } 70%, 100% { transform: rotate(360deg); } }
+.flip { position: absolute; left: 33em; top: 24em; width: 34em; height: 42em; transform-style: preserve-3d; animation: flip 3.6s var(--ease) infinite both; }
+@keyframes flip { 0%, 20% { transform: perspective(160em); } 45%, 70% { transform: perspective(160em) rotateY(180deg); } 95%, 100% { transform: perspective(160em) rotateY(360deg); } }
+.face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.faceB { transform: rotateY(180deg); }
+.swapA { animation: swapA 3.6s var(--ease) infinite both; }
+.swapB { animation: swapB 3.6s var(--ease) infinite both; }
+@keyframes swapA { 0%, 25% { transform: none; opacity: 1; } 40%, 75% { transform: rotate(120deg) scale(0.3); opacity: 0; } 76% { transform: rotate(-120deg) scale(0.3); opacity: 0; } 90%, 100% { transform: none; opacity: 1; } }
+@keyframes swapB { 0%, 25% { transform: rotate(-120deg) scale(0.3); opacity: 0; } 40%, 75% { transform: none; opacity: 1; } 90%, 100% { transform: rotate(120deg) scale(0.3); opacity: 0; } }
+.nudge { animation: nudge 2.4s ease-in-out infinite both; }
+@keyframes nudge { 0%, 20%, 40%, 60%, 100% { transform: none; } 30%, 50% { transform: translateX(4em); } }
+.squash { transform-origin: 50% 100%; animation: squash 1.5s infinite both; }
+@keyframes squash { 0%, 100% { transform: scale(1.35, 0.65); animation-timing-function: cubic-bezier(0.1, 0.6, 0.4, 1); } 18% { transform: translateY(-16em) scale(0.82, 1.22); } 50% { transform: translateY(-40em); animation-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4); } 88% { transform: translateY(-4em) scale(0.84, 1.2); } }
+.beat { animation: beat 1.4s ease-in-out infinite both; }
+@keyframes beat { 0%, 40%, 100% { transform: none; } 10% { transform: scale(1.18); } 20% { transform: none; } 30% { transform: scale(1.14); } }
+.blink { animation: blink 1.6s steps(1) infinite; }
+@keyframes blink { 0% { opacity: 1; } 55%, 100% { opacity: 0.1; } }
+.slashW, .slashL { fill: none; stroke-linecap: round; stroke-dasharray: 100 200; animation: slash 3.2s var(--ease) infinite both; }
+.slashW { stroke: var(--glass-bg-strong); stroke-width: 8; }
+.slashL { stroke: var(--blue); stroke-width: 3; }
+@keyframes slash { 0%, 20% { stroke-dashoffset: 104; } 40%, 80% { stroke-dashoffset: 0; } 95%, 100% { stroke-dashoffset: 104; } }
+.eq { transform-origin: 50% 100%; animation: eq 1.1s ease-in-out infinite; }
+@keyframes eq { 0%, 100% { transform: scaleY(0.25); } 35% { transform: scaleY(1); } 60% { transform: scaleY(0.5); } 80% { transform: scaleY(0.8); } }
+.cue { animation: cue 1.5s ease-in-out infinite; }
+@keyframes cue { 0%, 100% { transform: none; opacity: 0.4; } 50% { transform: translateY(5em); opacity: 1; } }
+.drop { animation: drop 2.8s infinite both; }
+@keyframes drop { 0%, 10% { transform: translateY(-65em); animation-timing-function: cubic-bezier(0.6, 0, 1, 0.6); } 36% { transform: none; animation-timing-function: ease-out; } 45% { transform: translateY(-7em); animation-timing-function: ease-in; } 54%, 92% { transform: none; opacity: 1; } 100% { transform: none; opacity: 0; } }
+.shadow { animation: shadow 2.8s infinite both; }
+@keyframes shadow { 0%, 10% { transform: scale(0.2); opacity: 0; } 36%, 92% { transform: none; opacity: 0.8; } 100% { opacity: 0; } }
+
+/* 움직임 · 글자 */
+.rubber { position: absolute; inset: 0; }
+.rubRow { animation: rub 3.2s infinite both; }
+@keyframes rub { 0%, 12% { transform: none; } 45% { transform: translateY(calc(8em + var(--i) * 2.4em)); animation-timing-function: cubic-bezier(0.2, 1, 0.3, 1); } 70%, 100% { transform: none; } }
+.rubFinger { left: 28.8em; animation: rubF 3.2s infinite both; }
+@keyframes rubF { 0% { top: 24em; opacity: 0; } 12% { top: 24em; opacity: 1; } 45% { top: 50em; opacity: 1; } 52%, 100% { top: 50em; opacity: 0; } }
+.roll { position: absolute; inset: 0; animation: roll 4s var(--ease) infinite both; }
+@keyframes roll { 0%, 15% { transform: none; } 27%, 40% { transform: translateY(-26em); } 52%, 65% { transform: translateY(-52em); } 77%, 100% { transform: translateY(-78em); } }
+.particle { animation: particle 4s var(--ease) infinite both; }
+@keyframes particle { 0%, 5% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0.3; } 45%, 75% { transform: none; opacity: 1; } 100% { transform: translate(var(--dx), var(--dy)) scale(0.5); opacity: 0.3; } }
+.board { position: absolute; left: 0; right: 0; top: 30em; display: flex; justify-content: center; gap: 2em; }
+.flapBox { position: relative; width: 20em; height: 30em; perspective: 90em; }
+.half { position: absolute; left: 0; right: 0; height: 14.7em; overflow: hidden; background: var(--ink); color: #fff; }
+.half b { position: absolute; left: 0; right: 0; height: 30em; display: grid; place-items: center; }
+.half b span { font-size: 19em; font-weight: 700; line-height: 1; }
+.top { top: 0; border-radius: 3em 3em 0 0; }
+.top b { top: 0; }
+.bot { bottom: 0; border-radius: 0 0 3em 3em; }
+.bot b { bottom: 0; }
+.flapDown, .flapUp { position: absolute; inset: 0; transform-origin: 50% 50%; }
+/* 위 판이 앞으로 접혀 내려가면(3 → 2), 이어서 아래 판이 펴짐 */
+.flapDown { animation: flapDown 3s infinite both; }
+.flapUp { animation: flapUp 3s infinite both; }
+@keyframes flapDown { 0%, 30% { transform: none; visibility: visible; animation-timing-function: ease-in; } 42% { transform: rotateX(-90deg); visibility: visible; } 42.1%, 100% { transform: rotateX(-90deg); visibility: hidden; } }
+@keyframes flapUp { 0%, 41.9% { transform: rotateX(90deg); visibility: hidden; } 42% { transform: rotateX(90deg); visibility: visible; animation-timing-function: ease-out; } 54%, 100% { transform: none; visibility: visible; } }
+.shiny { position: absolute; left: 0; right: 0; top: 34em; text-align: center; }
+.shiny span { font-size: 15em; font-weight: 700; line-height: 1.2; color: transparent; background: linear-gradient(110deg, var(--blue) 40%, #cdeaff 50%, var(--blue) 60%) 100% 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; animation: shiny 2.6s linear infinite; }
+@keyframes shiny { to { background-position: 0 0; } }
+
+/* 로딩 */
+.shim { background: linear-gradient(100deg, var(--gray-2) 0 38%, #fbfcfd 50%, var(--gray-2) 62% 100%) no-repeat; background-size: 120em 100%; animation: shim 1.8s linear infinite; }
+@keyframes shim { from { background-position: calc(var(--x) - 80em) 0; } to { background-position: calc(var(--x) + 20em) 0; } }
+.dotJump { animation: dotJump 1.2s ease-in-out infinite; }
+@keyframes dotJump { 0%, 60%, 100% { transform: none; opacity: 0.45; } 30% { transform: translateY(-55%); opacity: 1; } }
+.indet { animation: indet 1.7s cubic-bezier(0.5, 0.1, 0.5, 0.9) infinite; }
+@keyframes indet { from { transform: translateX(-27em); } to { transform: translateX(73em); } }
+.grow { transform-origin: 0 50%; animation: grow 4s linear infinite; }
+@keyframes grow { from { transform: scaleX(0); } 85%, 100% { transform: none; } }
+
+/* 생김새 */
+.stack { animation: stack 4s var(--ease) infinite both; }
+@keyframes stack { 0%, 6% { opacity: 0; transform: translateY(3em); } 18%, 84% { opacity: 1; transform: none; } 92%, 100% { opacity: 0; transform: none; } }
+.cols { position: absolute; left: 14em; right: 14em; top: 22em; height: 46em; display: flex; background: repeating-linear-gradient(45deg, #cbe9ff 0 1em, var(--blue-soft) 1em 2em); animation: cols 3.4s ease-in-out infinite; }
+.cols i { flex: 1; border-radius: 0; background: var(--blue); }
+@keyframes cols { 0%, 10%, 100% { gap: 1em; } 50%, 65% { gap: 9em; } }
+.sections { position: absolute; left: 24em; right: 24em; top: 10em; height: 66em; display: flex; flex-direction: column; justify-content: center; animation: sections 3.6s ease-in-out infinite; }
+.sections > span { display: grid; gap: 2.4em; }
+.sections b { height: 4em; width: 22em; border-radius: 2em; background: var(--blue); }
+.sections > span > span { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4em; }
+.sections i { height: 13em; border-radius: 2em; background: var(--gray-3); }
+@keyframes sections { 0%, 10%, 100% { gap: 2.4em; } 50%, 70% { gap: 18em; } }
+.screen { position: absolute; top: 22em; height: 44em; left: 50%; translate: -50% 0; display: grid; justify-items: center; align-items: center; border: 1em solid var(--gray-3); border-radius: 3em; background: #fff; animation: screenW 4s ease-in-out infinite; }
+.screen > span { width: 90%; max-width: 40em; height: 34em; display: grid; gap: 2em; align-content: center; padding: 2em; border-radius: 2em; background: var(--blue-soft); box-sizing: border-box; }
+.screen i { height: 4em; border-radius: 2em; background: var(--blue); }
+.screen i:last-child { width: 60%; }
+@keyframes screenW { 0%, 10%, 100% { width: 34em; } 50%, 68% { width: 90em; } }
+.glow { animation: beatSoft 2s ease-in-out infinite; }
+@keyframes beatSoft { 50% { transform: scale(1.06); } }
+
+/* 누르면 바뀜 (4초 중 32%에 눌림) */
+.on { animation: on 4s infinite both; }
+@keyframes on { 0%, 31% { transform: scale(0); } 38% { transform: scale(1.25); } 44%, 94% { transform: none; opacity: 1; } 100% { transform: none; opacity: 0; } }
+.before { animation: before 4s steps(1) infinite both; }
+.after { animation: after 4s steps(1) infinite both; }
+@keyframes before { 0% { opacity: 1; } 55%, 96% { opacity: 0; } 97%, 100% { opacity: 1; } }
+@keyframes after { 0% { opacity: 0; } 55%, 96% { opacity: 1; } 97%, 100% { opacity: 0; } }
+.wish { animation: wish 4s var(--ease) infinite both; }
+@keyframes wish { 0%, 25% { transform: scale(0); } 32%, 38% { transform: scale(1.2); opacity: 1; } 54% { transform: translate(26em, -18em) scale(0.8); opacity: 1; } 56%, 100% { transform: translate(26em, -18em); opacity: 0; } }
+.scrollUp { position: absolute; inset: 0; animation: scrollUp 4s ease-in-out infinite; }
+@keyframes scrollUp { 0%, 12%, 100% { transform: none; } 50%, 65% { transform: translateY(-50em); } }
+.hscroll { position: absolute; inset: 0; animation: hscroll 4s var(--ease) infinite; }
+@keyframes hscroll { 0%, 12% { transform: none; } 38%, 48% { transform: translateX(-30em); } 72%, 88% { transform: translateX(-60em); } 100% { transform: none; } }
+.hFinger { top: 41em; animation: hFinger 4s var(--ease) infinite; }
+@keyframes hFinger { 0% { left: 44em; opacity: 0; } 12% { left: 44em; opacity: 1; } 34% { left: 14em; opacity: 1; } 40% { left: 14em; opacity: 0; } 44% { left: 44em; opacity: 0; } 48% { left: 44em; opacity: 1; } 68% { left: 14em; opacity: 1; } 74%, 100% { left: 14em; opacity: 0; } }
+.spark { fill: none; stroke: var(--blue); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 100 200; animation: spark 3.4s ease-out infinite both; }
+@keyframes spark { 0%, 8% { stroke-dashoffset: 101; } 60%, 100% { stroke-dashoffset: 0; } }
+.rise { transform-origin: 50% 100%; animation: rise 4.4s var(--ease) infinite both; }
+@keyframes rise { 0%, 6% { opacity: 0; transform: translateY(-6em); } 18%, 84% { opacity: 1; transform: none; } 92%, 100% { opacity: 0; } }
+
+/* 입력 */
+.write { position: absolute; inset: 0; animation: write 3.4s steps(6) infinite both; }
+@keyframes write { 0%, 10% { clip-path: inset(0 100% 0 0); } 60%, 100% { clip-path: inset(0 40% 0 0); } }
+.pwDot { animation: pwDot 3.6s steps(1) infinite both; }
+@keyframes pwDot { 0% { opacity: 0; } 8%, 78% { opacity: 1; } 79%, 100% { opacity: 0; } }
+.cleared { position: absolute; inset: 0; animation: cleared 4s steps(1) infinite both; }
+@keyframes cleared { 0%, 46% { opacity: 1; } 47%, 90% { opacity: 0; } 91%, 100% { opacity: 1; } }
+.stop { position: absolute; inset: 0; animation: stop 3.6s infinite both; }
+@keyframes stop { 0%, 41% { opacity: 0; } 42%, 50%, 58%, 78% { opacity: 1; transform: none; } 46%, 54% { transform: translateX(1em); } 62%, 66% { transform: none; } 79%, 100% { opacity: 0; } }
+.keyboard { position: absolute; left: 0; top: 42em; width: 57.6em; height: 46em; animation: keyboard 4s var(--ease) infinite both; }
+@keyframes keyboard { 0%, 14% { transform: translateY(48em); } 28%, 88% { transform: none; } 100% { transform: translateY(48em); } }
+.pulse { animation: beatSoft 1.8s ease-in-out infinite; }
+
+/* 알림 · 로그인 */
+.alert { animation: alert 4s var(--ease) infinite both; }
+@keyframes alert { 0%, 6% { opacity: 0; transform: scale(0.8); } 16%, 90% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+.heart { filter: drop-shadow(0 1em 2em rgba(0, 60, 110, 0.35)); animation: heart 3.6s infinite both; }
+@keyframes heart { 0%, 30% { transform: scale(0); } 40% { transform: scale(1.2); } 47%, 66% { transform: none; opacity: 1; } 78%, 100% { transform: scale(1.1); opacity: 0; } }
+.scan { animation: scan 4s linear infinite both; }
+@keyframes scan { 0%, 10% { clip-path: inset(0 0 100% 0); } 55%, 96% { clip-path: inset(0); } 97%, 100% { clip-path: inset(0 0 100% 0); } }
+.mail { animation: mail 4s var(--ease) infinite both; }
+@keyframes mail { 0%, 5% { opacity: 0; transform: translateY(-16em); } 20%, 88% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.key2 { animation: key2 4s var(--ease) infinite both; }
+@keyframes key2 { 0%, 18% { transform: translateX(-4em) scale(0.4); opacity: 0; } 28% { transform: none; opacity: 1; } 52% { transform: translateX(30em); opacity: 1; } 56%, 100% { transform: translateX(30em); opacity: 0; } }
+.phoneIn { position: absolute; left: 58em; top: 36em; width: 30em; height: 30em; color: var(--ink); animation: phoneIn 4s var(--ease) infinite both; }
+.phoneIn svg { width: 100%; height: 100%; }
+@keyframes phoneIn { 0% { transform: translate(14em, 14em); opacity: 0; } 20%, 90% { transform: none; opacity: 1; } 100% { opacity: 0; } }
+.beam { box-shadow: 0 0 3em var(--blue); animation: beam 4s ease-in-out infinite both; }
+@keyframes beam { 0%, 22% { transform: none; opacity: 0; } 26% { opacity: 1; } 48% { transform: translateY(29em); } 68% { transform: none; opacity: 1; } 72%, 100% { opacity: 0; } }
