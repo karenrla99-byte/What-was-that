@@ -6,7 +6,12 @@ type FirebaseConfig = { apiKey: string; authDomain: string; projectId: string; a
 type Officer = { name: string; contact: string };
 
 /** Firebase 콘솔 > 프로젝트 설정 > 내 앱에 나오는 값 */
-const FIREBASE = null as FirebaseConfig | null;
+const FIREBASE: FirebaseConfig | null = {
+  apiKey: 'AIzaSyAiYmnn-xREPuL2nU36_PQj0bO8udeodMU',
+  authDomain: 'what-was-that-81b47.firebaseapp.com',
+  projectId: 'what-was-that-81b47',
+  appId: '1:135463310451:web:1890fec69fe3eab4da8606',
+};
 
 /** 개인정보 처리방침에 적는 개인정보 보호책임자. contact는 이메일처럼 실제로 연락되는 곳 */
 const OFFICER = null as Officer | null;
