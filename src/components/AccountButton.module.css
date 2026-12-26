@@ -63,5 +63,8 @@
 }
 
 @media (max-width: 479px) {
-  .btn svg { display: none; }
+  .out svg { display: none; }
+  /* 로그인한 뒤: 사람 모양만 (검색창 자리를 넓게) */
+  .in { justify-content: center; width: 48px; padding: 0; }
+  .in span { display: none; }
 }

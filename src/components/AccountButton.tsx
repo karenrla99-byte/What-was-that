@@ -20,9 +20,9 @@ export default function AccountButton() {
   const out = status === 'out';
   return (
     <div className={s.wrap}>
-      <button type="button" className={`${s.btn} ${out ? s.out : ''}`} aria-describedby="account-tip" onClick={openAccount}>
+      <button type="button" className={`${s.btn} ${out ? s.out : s.in}`} aria-label={out ? '로그인' : '내 계정'} aria-describedby="account-tip" onClick={openAccount}>
         <UserRound size={19} strokeWidth={2.3} aria-hidden="true" />
-        {out ? '로그인' : '내 계정'}
+        <span>{out ? '로그인' : '내 계정'}</span>
       </button>
       <div id="account-tip" role="tooltip" className={s.tip}>
         {out ? (

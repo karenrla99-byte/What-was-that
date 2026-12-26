@@ -1,13 +1,21 @@
-import { useRef } from 'react';
+import { useRef, useSyncExternalStore } from 'react';
 import { Menu, Search, X } from 'lucide-react';
 import AccountButton from './AccountButton';
 import GlassPill from './GlassPill';
 import s from './SearchBar.module.css';
 
+// 좁은 화면에서는 안내 글이 잘리지 않게 짧게
+const narrow = window.matchMedia('(max-width: 599px)');
+const watchNarrow = (f: () => void) => {
+  narrow.addEventListener('change', f);
+  return () => narrow.removeEventListener('change', f);
+};
+
 type Props = { value: string; onChange: (text: string) => void; onMenu: () => void };
 
 /** 위에 고정된 검색창. 한글·영어·초성·설명에서 찾음 */
 export default function SearchBar({ value, onChange, onMenu }: Props) {
+  const short = useSyncExternalStore(watchNarrow, () => narrow.matches);
   const input = useRef<HTMLInputElement>(null);
   return (
     <div className={s.bar} role="search">
@@ -29,7 +37,7 @@ export default function SearchBar({ value, onChange, onMenu }: Props) {
               onChange('');
             }
           }}
-          placeholder="그거… 뭐였더라? (예: 아래서 올라오는 창)"
+          placeholder={short ? '그거 뭐였더라?' : '그거… 뭐였더라? (예: 아래서 올라오는 창)'}
           autoComplete="off"
           spellCheck={false}
           enterKeyHint="search"
