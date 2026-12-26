@@ -68,8 +68,3 @@
   .in { justify-content: center; width: 48px; padding: 0; }
   .in span { display: none; }
 }
-
-/* 메뉴 단추가 있는 화면: 버튼은 오른쪽 끝, 검색창과는 조금 띄움 */
-@media (max-width: 1023px) {
-  .wrap { margin-left: auto; padding-left: 6px; }
-}

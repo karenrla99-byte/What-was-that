@@ -77,9 +77,16 @@
   background-color: rgba(255, 255, 255, 0.9) !important;
 }
 
+/* 메뉴와 계정 버튼은 양 끝, 검색창은 그 사이를 같은 간격으로 채움 */
 @media (max-width: 1023px) {
+  .bar {
+    gap: 12px;
+  }
   .menu {
     display: flex;
+  }
+  .search {
+    max-width: none;
   }
 }
 
@@ -98,9 +105,6 @@
 }
 
 @media (max-width: 479px) {
-  .bar {
-    gap: 8px;
-  }
   .menu {
     width: 48px;
   }
