@@ -1,7 +1,6 @@
 import { NavLink } from 'react-router-dom';
-import { Bookmark, LayoutGrid, UserRound } from 'lucide-react';
+import { Bookmark, LayoutGrid } from 'lucide-react';
 import { GROUPS, subId, type GroupKey } from '../data/groups';
-import { openAccount, useAccount } from '../lib/account';
 import { savedTerms, useSavedIds } from '../lib/saved';
 import GlassCard from './GlassCard';
 import s from './Sidebar.module.css';
@@ -15,7 +14,6 @@ type Props = {
 };
 
 export default function Sidebar({ current, activeSub, open, onClose }: Props) {
-  const { status, email } = useAccount();
   const savedCount = savedTerms(useSavedIds()).length;
   const goSub = (sub: string) => {
     document.getElementById(subId(sub))?.scrollIntoView({ block: 'start' });
@@ -82,12 +80,6 @@ export default function Sidebar({ current, activeSub, open, onClose }: Props) {
             })}
           </ul>
         </nav>
-        {status !== 'off' && (
-          <button type="button" className={`${s.item} ${s.account}`} onClick={() => { onClose(); openAccount(); }}>
-            <UserRound size={18} strokeWidth={2.2} aria-hidden="true" />
-            <span>{status === 'out' ? '로그인' : '내 계정'}{email && <small>{email}</small>}</span>
-          </button>
-        )}
       </GlassCard>
     </>
   );

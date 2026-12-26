@@ -166,22 +166,3 @@
   font-weight: 600;
   color: var(--blue-text);
 }
-
-.account {
-  flex: none;
-  margin: 8px 12px 12px;
-  text-align: left;
-  background: var(--gray-1);
-}
-
-.account span { min-width: 0; line-height: 1.25; }
-
-.account small {
-  display: block;
-  font-size: 12px;
-  font-weight: 400;
-  color: var(--ink-sub);
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}

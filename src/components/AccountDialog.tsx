@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Check, X } from 'lucide-react';
 import { closeAccount, inAppBrowser, leave, login, loginReady, logout, useAccount } from '../lib/account';
 import { useSavedIds } from '../lib/saved';
+import { LoginPerks } from './AccountButton';
 import s from './AccountDialog.module.css';
 
 /** 로그인 · 내 계정 창 */
@@ -49,7 +50,7 @@ export default function AccountDialog() {
         ) : (
           <>
             <h2 id="account-title" className={s.title}>로그인</h2>
-            <p className={s.text}>로그인하면 저장한 용어를 다른 기기에서도 볼 수 있어요.{savedCount > 0 && ` 이 브라우저에 저장한 ${savedCount}개도 계정으로 옮겨져요.`}</p>
+            <LoginPerks />
             {inAppBrowser ? (
               <p className={s.warn}>앱 안에서 연 화면에서는 구글 로그인이 안 돼요. 메뉴에서 ‘다른 브라우저로 열기’를 눌러 크롬이나 사파리로 열어 주세요.</p>
             ) : (

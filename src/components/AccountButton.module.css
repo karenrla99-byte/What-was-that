@@ -1,0 +1,67 @@
+.wrap { position: relative; flex: none; }
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 52px;
+  padding: 0 20px;
+  border-radius: var(--r-pill);
+  background: #fff;
+  box-shadow: var(--shadow-pill);
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color var(--dur) var(--ease);
+}
+
+.btn svg { color: var(--blue); }
+.btn:hover { background: var(--blue-soft); }
+
+.out, .out:hover { background: var(--blue-text); color: #fff; }
+.out:hover { background: var(--blue-deep); }
+.out svg { color: #fff; }
+
+/* 말풍선: 마우스를 올리거나 키보드로 왔을 때 */
+.tip {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 300px;
+  display: grid;
+  gap: 10px;
+  padding: 16px 18px;
+  border-radius: var(--r-card);
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(28, 28, 30, 0.05), 0 12px 36px rgba(28, 28, 30, 0.18);
+  font-size: 14px;
+  line-height: 1.5;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.2s var(--ease), transform 0.2s var(--ease), visibility 0.2s;
+}
+
+/* 버튼에서 말풍선으로 마우스를 옮겨도 닫히지 않게 */
+.tip::before { content: ''; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }
+.tip b { font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+.tip p { color: var(--ink-sub); }
+
+.btn:focus-visible + .tip { visibility: visible; opacity: 1; transform: none; }
+
+@media (hover: hover) {
+  .wrap:hover .tip { visibility: visible; opacity: 1; transform: none; }
+}
+
+.perks { display: grid; gap: 7px; }
+.perks li { display: flex; gap: 8px; line-height: 1.5; }
+.perks svg { flex: none; margin-top: 2px; color: var(--blue); }
+
+@media (max-width: 767px) {
+  .btn { gap: 5px; padding: 0 13px; font-size: 15px; }
+}
+
+@media (max-width: 479px) {
+  .btn svg { display: none; }
+}

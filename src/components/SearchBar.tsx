@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { Menu, Search, X } from 'lucide-react';
+import AccountButton from './AccountButton';
 import GlassPill from './GlassPill';
 import s from './SearchBar.module.css';
 
@@ -48,6 +49,7 @@ export default function SearchBar({ value, onChange, onMenu }: Props) {
           </button>
         )}
       </GlassPill>
+      <AccountButton />
     </div>
   );
 }
