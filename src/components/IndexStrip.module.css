@@ -50,3 +50,10 @@
     font-size: 12px;
   }
 }
+
+/* 오른쪽 끝 계정 버튼과 닿지 않게 조금 아래로 */
+@media (max-width: 1023px) and (min-height: 480px) {
+  .strip {
+    top: calc(50% + 12px);
+  }
+}

@@ -81,3 +81,17 @@
     font-size: 22px;
   }
 }
+
+/* 휴대폰·태블릿: 검색 줄은 색인 띠 자리까지 넓혀서 계정 버튼을 오른쪽 끝에 맞춤.
+   세로가 아주 짧은 화면은 색인 띠와 겹치므로 그대로 둠 */
+@media (max-width: 1023px) and (min-height: 480px) {
+  .withIndex > :first-child {
+    margin-right: -44px;
+  }
+}
+
+@media (max-width: 767px) and (min-height: 480px) {
+  .withIndex > :first-child {
+    margin-right: calc(var(--edge) - 38px);
+  }
+}
