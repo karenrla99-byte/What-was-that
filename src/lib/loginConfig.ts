@@ -16,8 +16,9 @@ const FIREBASE: FirebaseConfig | null = {
 /** 개인정보 처리방침에 적는 개인정보 보호책임자. contact는 이메일처럼 실제로 연락되는 곳 */
 const OFFICER: Officer | null = { name: '김정은', contact: 'karenrla99@gmail.com' };
 
-/** 의견 보내기 메일을 받는 곳 (비어 있으면 의견 보내기 버튼도 안 보임) */
-export const CONTACT: string | null = OFFICER?.contact ?? null;
+/** 의견을 메일로 보내 주는 Apps Script 주소(…/exec). 만드는 법은 feedback/Code.gs. 비어 있으면 의견 보내기 버튼이 안 보임 */
+const FEEDBACK_URL: string | null = null;
+export const FEEDBACK: string | null = import.meta.env.VITE_FEEDBACK_URL || FEEDBACK_URL;
 
 /** 시험할 때만: 가짜 구글 서버(에뮬레이터)로 연결 (.env.local에 VITE_FIREBASE_EMULATOR=1) */
 export const EMULATOR = import.meta.env.VITE_FIREBASE_EMULATOR === '1';

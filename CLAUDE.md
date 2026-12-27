@@ -17,6 +17,7 @@
 ## 기술 스택
 - **Vite + React + TypeScript**, 스타일은 CSS Modules + CSS 변수(디자인 토큰)로 통일
 - **로그인(선택)**: Firebase 구글 로그인 + Firestore `users/{uid}`(저장한 용어·동의한 때만). 로그인할 때만 불러옴. 설정은 `src/lib/loginConfig.ts`(비어 있으면 로그인 버튼이 안 보임), 상태는 `src/lib/account.ts`, 규칙은 `firestore.rules`(느슨하게 풀지 않기), 처리방침은 `/privacy`(모으는 정보가 바뀌면 같이 고치기). 만 14세 이상만
+- **의견 보내기**: `FeedbackDialog.tsx` → Apps Script(`feedback/Code.gs`, 만든 사람의 구글 계정에 따로 올림) → Gmail. 주소는 `loginConfig.ts`의 `FEEDBACK_URL`(비어 있으면 버튼이 안 보임). `Code.gs`를 고치면 Apps Script에서도 다시 배포
 - 용어는 **`src/data/terms.json`** 하나로 관리 (정적 사이트)
 - 라우팅: React Router — `/` (전체), `/c/:group` (큰 묶음), `/saved` (저장한 용어), `/t/:id` (상세, 모달처럼 열리되 주소가 바뀌어 공유 가능)
 - 애니메이션: CSS 애니메이션 + SVG 우선. 필요할 때만 Framer Motion (카드 확장 전환 등)

@@ -3,7 +3,7 @@ import { SearchX } from 'lucide-react';
 import type { Term } from '../data/terms';
 import { GROUP_MAP } from '../data/groups';
 import type { Hit } from '../lib/search';
-import { CONTACT } from '../lib/loginConfig';
+import { FEEDBACK } from '../lib/loginConfig';
 import CardGrid from './CardGrid';
 import { openFeedback } from './FeedbackDialog';
 import Mark from './Mark';
@@ -44,7 +44,7 @@ export default function SearchResults({ query, hits, suggestions, onPick }: Prop
         ) : (
           <p className={s.emptyText}>생김새나 움직임을 풀어서 써 보세요. (예: 아래서 올라오는 창, 옆으로 넘기는)</p>
         )}
-        {CONTACT && (
+        {FEEDBACK && (
           <button type="button" className={s.ask} onClick={() => openFeedback('용어 추가', `‘${query.trim().slice(0, 60)}’ 용어를 추가해 주세요.`)}>
             이 용어 추가해 달라고 하기
           </button>
